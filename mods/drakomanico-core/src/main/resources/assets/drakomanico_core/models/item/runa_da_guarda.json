@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "drakomanico_core:item/runa_da_guarda"
+  }
+}

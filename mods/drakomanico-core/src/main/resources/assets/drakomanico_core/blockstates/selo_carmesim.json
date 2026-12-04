@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "drakomanico_core:block/selo_carmesim",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "drakomanico_core:block/selo_carmesim",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "drakomanico_core:block/selo_carmesim",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "drakomanico_core:block/selo_carmesim",
+      "y": 270
+    }
+  }
+}

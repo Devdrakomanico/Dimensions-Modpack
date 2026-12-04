@@ -1,0 +1,17 @@
+{
+  "replace": true,
+  "values": [
+    "slu:hollow",
+    "slu:armed_hollow",
+    "slu:hollow_soldier_spear",
+    "slu:hollow_soldier_sword",
+    "slu:knight",
+    "slu:dark_knight",
+    "wom:hollow",
+    "wom:lycanth",
+    "minecraft:zombie",
+    "minecraft:skeleton",
+    "minecraft:spider",
+    "minecraft:enderman"
+  ]
+}

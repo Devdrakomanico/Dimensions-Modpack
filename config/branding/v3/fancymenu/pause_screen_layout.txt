@@ -1,0 +1,39 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = pause_screen
+  render_custom_elements_behind_vanilla = true
+  is_enabled = true
+  widget_identifier_revision = 2
+  layout_index = 0
+}
+
+menu_background {
+  instance_identifier = drakomanico-v2-background-pause_screen
+  image_path = config/fancymenu/assets/drakomanico-v2/menus.png
+  background_type = image
+  show_background = true
+  slide = false
+  repeat_texture = false
+  parallax = false
+}
+
+element {
+  element_type = image
+  instance_identifier = drakomanico-v2-portrait-pause_screen
+  source = config/fancymenu/assets/drakomanico-v3/drako-ruptura-v1.gif
+  anchor_point = top-right
+  sticky_anchor = false
+  x = -100
+  y = 40
+  width = 92
+  height = 92
+  is_hidden = false
+  auto_sizing = false
+  stay_on_screen = true
+  base_opacity = 1.0
+  rotation_degrees = 0.0
+  restart_animated_on_menu_load = true
+  repeat_texture = false
+  image_tint = #FFFFFF
+}

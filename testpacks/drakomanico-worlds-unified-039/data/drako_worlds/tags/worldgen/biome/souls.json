@@ -1,0 +1,8 @@
+{
+  "replace": true,
+  "values": [
+    "drako_worlds:souls_woodland",
+    "drako_worlds:souls_marches",
+    "drako_worlds:souls_moors"
+  ]
+}

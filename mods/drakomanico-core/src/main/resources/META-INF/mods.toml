@@ -1,0 +1,38 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+[[mods]]
+modId="drakomanico_core"
+version="${file.jarVersion}"
+displayName="Drakomanico Core"
+authors="Drakomanico"
+description='''Núcleo experimental de personagens e progressão de Crônicas da Ruptura. Dados deste protótipo pertencem ao save; transferência entre mundos e troca de personagens ainda não implementadas.'''
+[[dependencies.drakomanico_core]]
+modId="forge"
+mandatory=true
+versionRange="[47.4.28,48)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.drakomanico_core]]
+modId="jei"
+mandatory=false
+versionRange="[15.56.0.205,16)"
+ordering="AFTER"
+side="CLIENT"
+[[dependencies.drakomanico_core]]
+modId="journeymap"
+mandatory=false
+versionRange="[1.20.1-6.0.8]"
+ordering="AFTER"
+side="CLIENT"
+[[dependencies.drakomanico_core]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1]"
+ordering="NONE"
+side="BOTH"
+
+
+
+

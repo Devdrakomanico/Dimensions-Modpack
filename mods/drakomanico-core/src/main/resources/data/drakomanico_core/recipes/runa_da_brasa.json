@@ -1,0 +1,23 @@
+{
+  "key": {
+    "B": {
+      "item": "minecraft:quartz"
+    },
+    "C": {
+      "item": "drakomanico_core:pedra_do_legado"
+    },
+    "A": {
+      "item": "minecraft:blaze_powder"
+    }
+  },
+  "result": {
+    "count": 1,
+    "item": "drakomanico_core:runa_da_brasa"
+  },
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " A ",
+    "BCB",
+    " A "
+  ]
+}

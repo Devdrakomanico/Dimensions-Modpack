@@ -1,0 +1,986 @@
+{
+  "date": "2026-11-28",
+  "scope": "Current client integration baseline, not whole archive or server approval",
+  "minecraft": "1.20.1",
+  "forge": "47.4.28",
+  "epicFight": "20.14.17",
+  "metadataGatePassed": true,
+  "resourceGatePassed": false,
+  "playerTestsDeferred": true,
+  "activeArtifacts": [
+    {
+      "sha256": "46c7e1276bc77a0843267a6aeee381af61f16bedc7949447fff49eeb7aeb7917",
+      "registeredMetadata": [
+        {
+          "id": "amendments",
+          "version": "1.20-2.2.6",
+          "name": "Amendments"
+        }
+      ],
+      "file": "amendments-1.20-2.2.6.jar"
+    },
+    {
+      "sha256": "218b471d0b8a1f6cda14cfc1beb9eeb0df54304500acc6c5613d9b88ec65d9af",
+      "registeredMetadata": [
+        {
+          "id": "architectury",
+          "version": "9.2.14",
+          "name": "Architectury"
+        }
+      ],
+      "file": "architectury-9.2.14-forge.jar"
+    },
+    {
+      "sha256": "fbf8a5a9355c8ac6989d2efb78925017728fcb25e11731a0eec71dab36fba28e",
+      "registeredMetadata": [
+        {
+          "id": "ares_hud",
+          "version": "2.2.0",
+          "name": "Ares HUD"
+        }
+      ],
+      "file": "ares_hud-2.2.0-forge-1.20.1.jar"
+    },
+    {
+      "sha256": "d9e5413bab156b00896c780272ff00bc5dbdc7b3c8fb3ebc70696272b300afe4",
+      "registeredMetadata": [
+        {
+          "id": "artifacts",
+          "version": "9.5.20",
+          "name": "Artifacts"
+        }
+      ],
+      "file": "artifacts-forge-9.5.20.jar"
+    },
+    {
+      "sha256": "de229df65070cf1c219b8158c7a9627d234c7f918e0e9594c1cebf3bdde158a2",
+      "registeredMetadata": [
+        {
+          "id": "ascended_arts",
+          "version": "0.3-1.20.1",
+          "name": "Ascended_arts"
+        }
+      ],
+      "file": "AscendedArts-0.3-1.20.1.jar"
+    },
+    {
+      "sha256": "64eec9cffb8847a459536096ac396b135ffb07c7d9d13c6a47d9cd7b251276ab",
+      "registeredMetadata": [
+        {
+          "id": "athena",
+          "version": "3.1.2",
+          "name": "Athena"
+        }
+      ],
+      "file": "athena-forge-1.20.1-3.1.2.jar"
+    },
+    {
+      "sha256": "8c61087aa483f90861451682519582e03fa76e773d855e35180a8ed3428938bc",
+      "registeredMetadata": [
+        {
+          "id": "block_factorys_bosses",
+          "version": "2.1.2",
+          "name": "Bosses'Rise"
+        }
+      ],
+      "file": "block_factorys_bosses-2.1.2-forge-1.20.1.jar"
+    },
+    {
+      "sha256": "43cabe35f0618c0bd01af02e7568ca6f15fd32bb6a90d04c9898bb01e8dc1e81",
+      "registeredMetadata": [
+        {
+          "id": "caelus",
+          "version": "3.2.0+1.20.1",
+          "name": "Caelus API"
+        }
+      ],
+      "file": "caelus-forge-3.2.0+1.20.1.jar"
+    },
+    {
+      "sha256": "300e02535342b710fb34409821de9d097b0d8b17f56a57a17d75d05c4c1c5b63",
+      "registeredMetadata": [
+        {
+          "id": "chipped",
+          "version": "3.0.7",
+          "name": "Chipped"
+        }
+      ],
+      "file": "chipped-forge-1.20.1-3.0.7.jar"
+    },
+    {
+      "sha256": "1e895e85cf5b1e1905ef3178ec155c8badfe22a1577b92c09143a5aa1f4ce0f2",
+      "registeredMetadata": [
+        {
+          "id": "cloth_config",
+          "version": "11.1.136",
+          "name": "Cloth Config v10 API"
+        }
+      ],
+      "file": "cloth-config-11.1.136-forge.jar"
+    },
+    {
+      "sha256": "1e817919a35b37cf30524aaec73f0ca5130452f23f168f844854df282eb8e51f",
+      "registeredMetadata": [
+        {
+          "id": "curios",
+          "version": "5.14.1+1.20.1",
+          "name": "Curios API"
+        }
+      ],
+      "file": "curios-forge-5.14.1+1.20.1.jar"
+    },
+    {
+      "sha256": "2edbc47d4cb378d4cab9a7968b578e9f9dd4aad1dcb7400a9b7af29eda89bd3f",
+      "registeredMetadata": [
+        {
+          "id": "customskinloader",
+          "version": "14.28",
+          "name": "CustomSkinLoader"
+        }
+      ],
+      "file": "CustomSkinLoader_ForgeV2-14.28.jar"
+    },
+    {
+      "sha256": "19bc47b32258dd703b808f76e7b89da1746ecddaec4ad2bd5eaa356c0d2b3d87",
+      "registeredMetadata": [
+        {
+          "id": "decorative_blocks",
+          "version": "4.1.3",
+          "name": "Decorative Blocks"
+        }
+      ],
+      "file": "decorative_blocks-forge-1.20.1-4.1.3.jar"
+    },
+    {
+      "sha256": "acfe7336548ba72946d944069ef7b2c00222674675fa11a9246873c7b2e3b810",
+      "registeredMetadata": [
+        {
+          "id": "drakomanico_core",
+          "version": "0.12.0",
+          "name": "Drakomanico Core"
+        }
+      ],
+      "file": "drakomanico-core-0.12.0.jar"
+    },
+    {
+      "sha256": "3213b0a5ae3b487360bc2cafd036a11f35c4e1465122e18e218968c0771ddc42",
+      "registeredMetadata": [
+        {
+          "id": "drippyloadingscreen",
+          "version": "3.1.5",
+          "name": "Drippy Loading Screen"
+        }
+      ],
+      "file": "drippyloadingscreen_forge_3.1.5_MC_1.20.1.jar"
+    },
+    {
+      "sha256": "f8f1254dbe7ed7c1d5403f20361a36f0d0587c82b71313e3f427c7f1ce7c8a90",
+      "registeredMetadata": [
+        {
+          "id": "dungeons_arise",
+          "version": "2.1.58-1.20.x",
+          "name": "When Dungeons Arise"
+        }
+      ],
+      "file": "DungeonsArise-1.20.x-2.1.58-release.jar"
+    },
+    {
+      "sha256": "2ba5913026e2e4296f97aceee5fbd6ed332ed916bd84de68bda2e67742ec5ce4",
+      "registeredMetadata": [
+        {
+          "id": "dungeons_arise_seven_seas",
+          "version": "1.0.2",
+          "name": "When Dungeons Arise: Seven Seas"
+        }
+      ],
+      "file": "DungeonsAriseSevenSeas-1.19.2-1.0.2-forge.jar"
+    },
+    {
+      "sha256": "c5eef935e534139209e5bf002685c885662bc809d1c4e05ad1309bda8eea07ab",
+      "registeredMetadata": [
+        {
+          "id": "efiscompat",
+          "version": "2.6.0",
+          "name": "Epic Fight & Iron's Spellbook animation compat"
+        }
+      ],
+      "file": "efiscompat-2.6.0.jar"
+    },
+    {
+      "sha256": "18fb690a84288e0a9a5862046621b4481884b861519bf095248b56082f07b5bb",
+      "registeredMetadata": [
+        {
+          "id": "efr_patch",
+          "version": "1.4.1",
+          "name": "EFR Fix Patch"
+        }
+      ],
+      "file": "efr_patch-1.4.1.jar"
+    },
+    {
+      "sha256": "d7f7a0405ff5b1c859513ff4baf54238b18542fb43d7d3a84a1629f4ec328aca",
+      "registeredMetadata": [
+        {
+          "id": "efs_iss",
+          "version": "1.0.3",
+          "name": "Epic Fight Skill - Iron's Spells 'n Spellbooks"
+        }
+      ],
+      "file": "efs_iss-1.0.3.jar"
+    },
+    {
+      "sha256": "eed3d1325f2acc2fd4e69bb495e5ccb91d962126ac5330f0582ebc2a3daf47fb",
+      "registeredMetadata": [
+        {
+          "id": "embeddium",
+          "version": "0.3.31+mc1.20.1",
+          "name": "Embeddium"
+        },
+        {
+          "id": "rubidium",
+          "version": "0.7.1",
+          "name": "Rubidium (Embeddium)"
+        }
+      ],
+      "file": "embeddium-0.3.31+mc1.20.1.jar"
+    },
+    {
+      "sha256": "69566cf70ae2d91d3f2564c608f014c87e290cef6215c2a27719851165485f73",
+      "registeredMetadata": [
+        {
+          "id": "epicfight",
+          "version": "20.14.17",
+          "name": "Epic Fight"
+        }
+      ],
+      "file": "epic-fight-20.14.17-mc1.20.1-forge.jar"
+    },
+    {
+      "sha256": "0017db1a54bca5ac90ac7e4010e3a59a93ab287ad2a6b68b6781dd5beabf31ed",
+      "registeredMetadata": [
+        {
+          "id": "invincible",
+          "version": "20.14.8.2",
+          "name": "Epic Fight - Invincible"
+        }
+      ],
+      "file": "epic-fight-invincible-lib-20.14.8.2-mc1.20.1-forge.jar"
+    },
+    {
+      "sha256": "44f8892e62824148e1484b3e5a250f2e0f8cf1ce9a88cd1bc7a8e2b8ceef7818",
+      "registeredMetadata": [
+        {
+          "id": "efn",
+          "version": "3.4.2",
+          "name": "EpicFight Nightfall"
+        }
+      ],
+      "file": "EpicFight Nightfall-3.4.2-all.jar"
+    },
+    {
+      "sha256": "707cf39eb71456f8a4d4b8192fb1c7b340748b06d861b747a8cc686fa6301d88",
+      "registeredMetadata": [
+        {
+          "id": "cdmoveset",
+          "version": "2.0",
+          "name": "EpicFight-Resurrection"
+        }
+      ],
+      "file": "EpicFight-Resurrection-forge1.20.1-0.20.12.2.jar"
+    },
+    {
+      "sha256": "12981480a6eb8c0a47d0c7f0da4e594349587def9b7fc7e0fdba91e79cb1fe8f",
+      "registeredMetadata": [
+        {
+          "id": "epicskills",
+          "version": "20.2.9",
+          "name": "Epic Fight: Skill Tree"
+        }
+      ],
+      "file": "epicfight-skilltree-forge-20.2.9-1.20.1.jar"
+    },
+    {
+      "sha256": "49097a49d0142ac337d268008f598e190224588bac66d5a0399a1b6450d9c12c",
+      "registeredMetadata": [
+        {
+          "id": "epicspellsnwizards",
+          "version": "1.0.1",
+          "name": "Epic Spells 'n Wizards!"
+        }
+      ],
+      "file": "epicspellsnwizards-1.0.1.jar"
+    },
+    {
+      "sha256": "2520f6e9693ba81faf8ab6083f1bd98bef9658886578482a6896ec7e4029939e",
+      "registeredMetadata": [
+        {
+          "id": "epic_fight_avalon",
+          "version": "20.12.6.5",
+          "name": "Epic fight - Avalon"
+        }
+      ],
+      "file": "epic_fight_avalon-20.12.6.5.jar"
+    },
+    {
+      "sha256": "0776f936c81bef17ba3657d0f5692f6d7dbc425439c2e83a10528d9ad1657cc7",
+      "registeredMetadata": [
+        {
+          "id": "epicsanji",
+          "version": "20.14.16-compat-beta15-serverfix",
+          "name": "Epic Sanji Fork"
+        }
+      ],
+      "file": "epic_sanji_fork-20.14.16-beta17.jar"
+    },
+    {
+      "sha256": "c1f7c3ba5873bb4797d2124c57bab3189acdb62d02f63217db1456d232dac20f",
+      "registeredMetadata": [
+        {
+          "id": "expandability",
+          "version": "9.0.4",
+          "name": "ExpandAbility"
+        }
+      ],
+      "file": "expandability-9.0.4.jar"
+    },
+    {
+      "sha256": "c24fe00352e6e5ddcc8b5997d108dc1b8aa72c728612310de2c8d0f88c4c97be",
+      "registeredMetadata": [
+        {
+          "id": "fancymenu",
+          "version": "3.11.0",
+          "name": "FancyMenu"
+        }
+      ],
+      "file": "fancymenu_forge_3.11.0_MC_1.20.1.jar"
+    },
+    {
+      "sha256": "9c2c9396a49e796d88497758caa4637d2bcbb433c318e2dd9cebcffbaf0f6c54",
+      "registeredMetadata": [
+        {
+          "id": "ferritecore",
+          "version": "6.0.1",
+          "name": "Ferrite Core"
+        }
+      ],
+      "file": "ferritecore-6.0.1-forge.jar"
+    },
+    {
+      "sha256": "385b8888d7c739f554e3aa33855aa7f8d5f984cbb484fabc82d94d38f2c478fa",
+      "registeredMetadata": [
+        {
+          "id": "geckolib",
+          "version": "4.8.5",
+          "name": "GeckoLib 4"
+        }
+      ],
+      "file": "geckolib-forge-1.20.1-4.8.5.jar"
+    },
+    {
+      "sha256": "82db19cc65b5c11a444498fb4b8cbcb0393c043e794cb5bf368631a0af765035",
+      "registeredMetadata": [
+        {
+          "id": "immediatelyfast",
+          "version": "1.5.5+1.20.4",
+          "name": "ImmediatelyFast"
+        }
+      ],
+      "file": "ImmediatelyFast-Forge-1.5.5+1.20.4.jar"
+    },
+    {
+      "sha256": "b0cd4972818744df88a37fedd0d8e490430f20d947b06dfda194c73f337a84cd",
+      "registeredMetadata": [
+        {
+          "id": "irons_spellbooks_epicfight_armor_compat",
+          "version": "1.6.3",
+          "name": "Iron's Spells x Epic Fight Armor Compat"
+        }
+      ],
+      "file": "irons-spells-epicfight-armor-compat-1.6.3-mc1.20.1-forge.jar"
+    },
+    {
+      "sha256": "61cd9edddb7838365dcddb9bd0cfafd0d4361de89ea9abbfe6f5d54c6b69a70d",
+      "registeredMetadata": [
+        {
+          "id": "irons_lib",
+          "version": "1.20.1-2.4.0",
+          "name": "Iron's Lib"
+        }
+      ],
+      "file": "irons_lib-1.20.1-2.4.0.jar"
+    },
+    {
+      "sha256": "fcb035bb4041d4d9b0288da31ee770535c51aa6fa1f79476428e50a116dba20c",
+      "registeredMetadata": [
+        {
+          "id": "irons_spellbooks",
+          "version": "1.20.1-3.16.4",
+          "name": "Iron's Spells 'n Spellbooks"
+        }
+      ],
+      "file": "irons_spellbooks-1.20.1-3.16.4.jar"
+    },
+    {
+      "sha256": "6b251e60a4719c874da89d750af97aa6498f6f4475e3ae79cb1288c7bf0cb65c",
+      "registeredMetadata": [
+        {
+          "id": "jei",
+          "version": "15.56.0.205",
+          "name": "Just Enough Items"
+        }
+      ],
+      "file": "jei-1.20.1-forge-15.56.0.205.jar"
+    },
+    {
+      "sha256": "8339f7215bfb7de44f90cac02dafdbb65d0cf2e0cc024638e1db1afcdfa591bd",
+      "registeredMetadata": [
+        {
+          "id": "journeymap",
+          "version": "1.20.1-6.0.8",
+          "name": "Journeymap"
+        }
+      ],
+      "file": "journeymap-forge-1.20.1-6.0.8.jar"
+    },
+    {
+      "sha256": "22ba0cad97472e143312aa76f241ebdccd31ded3310abddbdd7d367358b6a56e",
+      "registeredMetadata": [
+        {
+          "id": "killshatter",
+          "version": "0.1.0",
+          "name": "Kill Shatter"
+        }
+      ],
+      "file": "killshatter-forge-1.20.1-0.1.0.jar"
+    },
+    {
+      "sha256": "e78686b92c3761ec26eb9d3c53efdd3d6ca77981cbd3723995e1163b7103ae0b",
+      "registeredMetadata": [
+        {
+          "id": "konkrete",
+          "version": "1.8.0",
+          "name": "Konkrete"
+        }
+      ],
+      "file": "konkrete_forge_1.8.0_MC_1.20-1.20.1.jar"
+    },
+    {
+      "sha256": "d2fdaf7e9bc53fde7da4a86ab17018a3ed6c16fc2d46de5054e5a83e2bef7871",
+      "registeredMetadata": [
+        {
+          "id": "lionfishapi",
+          "version": "3.0",
+          "name": "LionfishAPI"
+        }
+      ],
+      "file": "lionfishapi-3.0.jar"
+    },
+    {
+      "sha256": "c29dcf940168208517b72f2d9965828b106a6b94cbea55d5001558c69a27b362",
+      "registeredMetadata": [
+        {
+          "id": "cataclysm",
+          "version": "3.31",
+          "name": "cataclysm"
+        }
+      ],
+      "file": "L_Enders_Cataclysm-3.31.jar"
+    },
+    {
+      "sha256": "e975bdd5ed1d680e37fb2a6cda4f4eb5c42a837fa24b0cddabe7688df42c10af",
+      "registeredMetadata": [
+        {
+          "id": "mcwdoors",
+          "version": "1.1.5",
+          "name": "Macaw's Doors"
+        }
+      ],
+      "file": "mcw-doors-1.1.5-mc1.20.1forge.jar"
+    },
+    {
+      "sha256": "9f068315ac5ae7c4b76a6ac0679cde9be59d5cbf37488a477f13b95fe1cbc37d",
+      "registeredMetadata": [
+        {
+          "id": "mcwfurnitures",
+          "version": "3.4.1",
+          "name": "Macaw's Furniture"
+        }
+      ],
+      "file": "mcw-furniture-3.4.1-mc1.20.1forge.jar"
+    },
+    {
+      "sha256": "174437555ff8b3938b5af8fa3f6efcc528fc101e90e35b89570323e4a3726f0a",
+      "registeredMetadata": [
+        {
+          "id": "mcwlights",
+          "version": "1.1.5",
+          "name": "Macaw's Lights and Lamps"
+        }
+      ],
+      "file": "mcw-lights-1.1.5-mc1.20.1forge.jar"
+    },
+    {
+      "sha256": "10deb617769e9674a767a3991af4c46afd081b5de42cee326f71ef2700a14313",
+      "registeredMetadata": [
+        {
+          "id": "mcwfences",
+          "version": "1.2.1",
+          "name": "Macaw's Fences and Walls"
+        }
+      ],
+      "file": "mcw-mcwfences-1.2.1-mc1.20.1forge.jar"
+    },
+    {
+      "sha256": "7674d829d5a38d91ca68061e087fded92e976e3e461edcf75117e37a257e8f10",
+      "registeredMetadata": [
+        {
+          "id": "mcwwindows",
+          "version": "2.4.2",
+          "name": "Macaw's Windows"
+        }
+      ],
+      "file": "mcw-mcwwindows-2.4.2-mc1.20.1forge.jar"
+    },
+    {
+      "sha256": "3554317ad8d082a3d9fb5d8b387f5206e545323b4387ed1b93b7b3bf889def3f",
+      "registeredMetadata": [
+        {
+          "id": "mcwroofs",
+          "version": "2.3.2",
+          "name": "Macaw's Roofs"
+        }
+      ],
+      "file": "mcw-roofs-2.3.2-mc1.20.1forge.jar"
+    },
+    {
+      "sha256": "933e2a7e79c4594f965f7f7d00b1f28a98ec2a180ad8f9f90310a266fe5cf5d8",
+      "registeredMetadata": [
+        {
+          "id": "melody",
+          "version": "1.0.2",
+          "name": "Melody"
+        }
+      ],
+      "file": "melody_forge_1.0.3_MC_1.20.1-1.20.4.jar"
+    },
+    {
+      "sha256": "8b3c59be672687a2f33609afcd30f9eaae0a448c9cdfd8354af8baafe2a5aa31",
+      "registeredMetadata": [
+        {
+          "id": "modernfix",
+          "version": "5.28.8+mc1.20.1",
+          "name": "ModernFix"
+        }
+      ],
+      "file": "modernfix-forge-5.28.8+mc1.20.1.jar"
+    },
+    {
+      "sha256": "b8488c5004906c8d16f764dd121eaf1c01c7ef614a3f8d6b029f05c9bbcd7754",
+      "registeredMetadata": [
+        {
+          "id": "moonlight",
+          "version": "1.20-2.16.39",
+          "name": "Moonlight Library"
+        }
+      ],
+      "file": "moonlight-1.20-2.16.39-forge.jar"
+    },
+    {
+      "sha256": "e8ce1768cda6f1e1fadd2321c92921b473bd0cee45ba4b8387fb30f8326cb31c",
+      "registeredMetadata": [
+        {
+          "id": "mowziesmobs",
+          "version": "1.8.2",
+          "name": "Mowzie's Mobs"
+        }
+      ],
+      "file": "mowziesmobs-1.8.2.jar"
+    },
+    {
+      "sha256": "1a29bcdd7d0f489c795aa17718134dd105cb04fb3028ffb7d4e0813f6226d868",
+      "registeredMetadata": [
+        {
+          "id": "nameless_trinkets",
+          "version": "1.20.1-1.8.5",
+          "name": "Nameless Trinkets"
+        }
+      ],
+      "file": "Nameless Trinkets-1.20.1-1.9.0.jar"
+    },
+    {
+      "sha256": "a079ae0561c6526c89ead33211c04df3518d6e038e27d80f23cee88ac9d5b69d",
+      "registeredMetadata": [
+        {
+          "id": "p1nero_ec",
+          "version": "20.14.0.9",
+          "name": "P1nero's Epic Cataclysm"
+        }
+      ],
+      "file": "p1nero_ec-20.14.0.9.jar"
+    },
+    {
+      "sha256": "12f96ecb8e61e0b3d3f0ca5701f479904904501dd251aa7bb60205afdf6bc2ce",
+      "registeredMetadata": [
+        {
+          "id": "packetfixer",
+          "version": "3.3.2",
+          "name": "PacketFixer"
+        }
+      ],
+      "file": "packetfixer-3.3.2-1.18-1.20.4-merged.jar"
+    },
+    {
+      "sha256": "7f424a90fc94617f54af748163bf0fdc33293d9640922499c4d34b8ad681eef9",
+      "registeredMetadata": [
+        {
+          "id": "pet_vault",
+          "version": "1.8.0",
+          "name": "Pet Vault"
+        }
+      ],
+      "file": "pet_vault-mc1.20.1-v1.8.0-forge.jar"
+    },
+    {
+      "sha256": "90d9965cb9efdbda29fdc5610be3914cf7008bf5c392ff34f7ab25f96a852691",
+      "registeredMetadata": [
+        {
+          "id": "playeranimator",
+          "version": "1.0.2-rc1+1.20",
+          "name": "Player Animator"
+        }
+      ],
+      "file": "player-animation-lib-forge-1.0.2-rc1+1.20.jar"
+    },
+    {
+      "sha256": "357f572809551e4b095c538fc4dfabe78a2391d33953dbab7e86493471447a18",
+      "registeredMetadata": [
+        {
+          "id": "refm",
+          "version": "0.3.11-1.20.1",
+          "name": "Rapier For EpicFightMod"
+        }
+      ],
+      "file": "refm-0.3.11-1.20.1.jar"
+    },
+    {
+      "sha256": "b13afb95231d88e1caea5a045967e0fc291b29020b0d26ad39e6f9e9a551fee8",
+      "registeredMetadata": [
+        {
+          "id": "resourcefullib",
+          "version": "2.1.29",
+          "name": "Resourceful Lib"
+        }
+      ],
+      "file": "resourcefullib-forge-1.20.1-2.1.29.jar"
+    },
+    {
+      "sha256": "289f353515928b888dda0eebd2a67da0c0ebaacdd317f5f27b1548ea7ba9fdd5",
+      "registeredMetadata": [
+        {
+          "id": "saintsdragons",
+          "version": "0.9.88",
+          "name": "Saint's Dragons"
+        }
+      ],
+      "file": "saintsdragons-0.9.88+forge-1.20.1.jar"
+    },
+    {
+      "sha256": "7e269058cb656df24ecaae2164dced27ed450afe7df66287b4288102d596587a",
+      "registeredMetadata": [
+        {
+          "id": "shouldersurfing",
+          "version": "1.20.1-5.3.1",
+          "name": "Shoulder Surfing Reloaded"
+        }
+      ],
+      "file": "ShoulderSurfing-Forge-1.20.1-5.3.1.jar"
+    },
+    {
+      "sha256": "1fdc8ff5816fd07d2021ab36ae4190ef27aff75efc3cb3c00317d3e9f423470b",
+      "registeredMetadata": [
+        {
+          "id": "slu",
+          "version": "9982.3.1.20.1",
+          "name": "souls like universe"
+        }
+      ],
+      "file": "slu_9990.3.1.20.1-remade.jar"
+    },
+    {
+      "sha256": "a0c6411fbc481b7e234727544b0f1fad820e8c35fc91d70e71b9891d8aedceda",
+      "registeredMetadata": [
+        {
+          "id": "sophisticatedbackpacks",
+          "version": "3.26.22.2264",
+          "name": "Sophisticated Backpacks"
+        }
+      ],
+      "file": "sophisticatedbackpacks-1.20.1-3.26.22.2264.jar"
+    },
+    {
+      "sha256": "502eafb47d917ddd898aca0325e517f51bec4b6c33dd1471cf0da7e6028b7d22",
+      "registeredMetadata": [
+        {
+          "id": "sophisticatedcore",
+          "version": "1.5.41.2500",
+          "name": "Sophisticated Core"
+        }
+      ],
+      "file": "sophisticatedcore-1.20.1-1.5.41.2500.jar"
+    },
+    {
+      "sha256": "eba275ba9bb0cb5b542913c3138c6eeff6a752898266d63d125d185f26ac99ed",
+      "registeredMetadata": [
+        {
+          "id": "spark",
+          "version": "1.10.53",
+          "name": "spark"
+        }
+      ],
+      "file": "spark-1.10.53-forge.jar"
+    },
+    {
+      "sha256": "120608f1a43a63701ba24f42f3d3fe2baa9e846b22d2483a5c5b3614c4e3bdca",
+      "registeredMetadata": [
+        {
+          "id": "supplementaries",
+          "version": "1.20-3.1.45",
+          "name": "Supplementaries"
+        }
+      ],
+      "file": "supplementaries-1.20-3.1.45-forge.jar"
+    },
+    {
+      "sha256": "d5ee19a0fc32d350354ae3b221cf53c011ef021470332f1a03fcfdda853f8ab3",
+      "registeredMetadata": [
+        {
+          "id": "swem",
+          "version": "1.1.4",
+          "name": "SWEM Lite"
+        }
+      ],
+      "file": "swemlite-1.20.1-1.1.4.jar"
+    },
+    {
+      "sha256": "05117e1e4247af963621930d69d6f5bd90c1fe8c7c738835ad5af31e19e987d3",
+      "registeredMetadata": [
+        {
+          "id": "sword_soaring",
+          "version": "20.14.2.8",
+          "name": "Epic Fight - Sword Soaring"
+        }
+      ],
+      "file": "sword_soaring-20.14.2.8-mc1.20.1-forge.jar"
+    },
+    {
+      "sha256": "9dc14661ab2604dfc68c233b928519ed111aa0eda26d2b45627a2a858cff4e4c",
+      "registeredMetadata": [
+        {
+          "id": "wom",
+          "version": "2.0.171",
+          "name": "Weapons of miracle"
+        }
+      ],
+      "file": "WeaponsOfMiracles-2.0.171-mc1.20.1-forge.jar"
+    },
+    {
+      "sha256": "78aba74552825bc92a8036136d74c7a79876c27b95302dd69f6f43eb2d5f01e5",
+      "registeredMetadata": [
+        {
+          "id": "wukong",
+          "version": "1.0.0",
+          "name": "Epic Fight - Wukong Moveset"
+        }
+      ],
+      "file": "wukong_compact-forge-1.20.1-1.0.0.jar"
+    },
+    {
+      "sha256": "101c30d01d0cf9d86190f578eb1e43bd06b64092e95662a00ef52946f472c7b1",
+      "registeredMetadata": [
+        {
+          "id": "yungsapi",
+          "version": "1.20-Forge-4.0.6",
+          "name": "YUNG's API"
+        }
+      ],
+      "file": "YungsApi-1.20-Forge-4.0.6.jar"
+    },
+    {
+      "sha256": "5a74294725232c665b908af6e25224d111550cf69d74613e415b9f48ff150d16",
+      "registeredMetadata": [
+        {
+          "id": "betterdeserttemples",
+          "version": "1.20-Forge-3.0.3",
+          "name": "YUNG's Better Desert Temples"
+        }
+      ],
+      "file": "YungsBetterDesertTemples-1.20-Forge-3.0.3.jar"
+    },
+    {
+      "sha256": "93c24e4075c51da0866f3fc92322bdb60e590ac2cd78dce275460839c54c36f5",
+      "registeredMetadata": [
+        {
+          "id": "betterdungeons",
+          "version": "1.20-Forge-4.0.4",
+          "name": "YUNG's Better Dungeons"
+        }
+      ],
+      "file": "YungsBetterDungeons-1.20-Forge-4.0.4.jar"
+    },
+    {
+      "sha256": "05c2f43a67116f0bbca32d903b55ce1655b9319ed6554080de02bd1d0c232a83",
+      "registeredMetadata": [
+        {
+          "id": "betterendisland",
+          "version": "1.20-Forge-2.0.6",
+          "name": "YUNG's Better End Island"
+        }
+      ],
+      "file": "YungsBetterEndIsland-1.20-Forge-2.0.6.jar"
+    },
+    {
+      "sha256": "728c0a807742356887edf7d4f736b3870b7c84007ec9c495c27da1dc0b61078d",
+      "registeredMetadata": [
+        {
+          "id": "betterjungletemples",
+          "version": "1.20-Forge-2.0.5",
+          "name": "YUNG's Better Jungle Temples"
+        }
+      ],
+      "file": "YungsBetterJungleTemples-1.20-Forge-2.0.5.jar"
+    },
+    {
+      "sha256": "6632e7bcc58325098e85bcb755483de7cb3af92a5ea548f3b5c0162cbf0dc1dc",
+      "registeredMetadata": [
+        {
+          "id": "bettermineshafts",
+          "version": "1.20-Forge-4.0.4",
+          "name": "YUNG's Better Mineshafts"
+        }
+      ],
+      "file": "YungsBetterMineshafts-1.20-Forge-4.0.4.jar"
+    },
+    {
+      "sha256": "12cffc99dccca69d294ba5bc39c331367794b339061572a6f3773620303a2f51",
+      "registeredMetadata": [
+        {
+          "id": "betterfortresses",
+          "version": "1.20-Forge-2.0.6",
+          "name": "YUNG's Better Nether Fortresses"
+        }
+      ],
+      "file": "YungsBetterNetherFortresses-1.20-Forge-2.0.6.jar"
+    },
+    {
+      "sha256": "bea2640c4afeb5231362a756d886ca4f246c7951175c91348272b3ce5d483bae",
+      "registeredMetadata": [
+        {
+          "id": "betteroceanmonuments",
+          "version": "1.20-Forge-3.0.4",
+          "name": "YUNG's Better Ocean Monuments"
+        }
+      ],
+      "file": "YungsBetterOceanMonuments-1.20-Forge-3.0.4.jar"
+    },
+    {
+      "sha256": "054b0a1be86510ed6bd05de66a29200f13f5603c0c9eb7e62074ddc3d19cb0e4",
+      "registeredMetadata": [
+        {
+          "id": "betterstrongholds",
+          "version": "1.20-Forge-4.0.3",
+          "name": "YUNG's Better Strongholds"
+        }
+      ],
+      "file": "YungsBetterStrongholds-1.20-Forge-4.0.3.jar"
+    },
+    {
+      "sha256": "24b3bdc844755e8a39571b5000d8dd829543f7b150d154016ccd926e47d06a71",
+      "registeredMetadata": [
+        {
+          "id": "betterwitchhuts",
+          "version": "1.20-Forge-3.0.3",
+          "name": "YUNG's Better Witch Huts"
+        }
+      ],
+      "file": "YungsBetterWitchHuts-1.20-Forge-3.0.3.jar"
+    },
+    {
+      "sha256": "728e49e81a088291c75835130f59357fe772d77c1f2de91c63872579d5485f6c",
+      "registeredMetadata": [
+        {
+          "id": "yungsbridges",
+          "version": "1.20-Forge-4.0.3",
+          "name": "YUNG's Bridges"
+        }
+      ],
+      "file": "YungsBridges-1.20-Forge-4.0.3.jar"
+    },
+    {
+      "sha256": "3def0d66debef6185df82f6b777ec382a59dc66da47c8f081e69cc059da1d98d",
+      "registeredMetadata": [
+        {
+          "id": "yungsextras",
+          "version": "1.20-Forge-4.0.3",
+          "name": "YUNG's Extras"
+        }
+      ],
+      "file": "YungsExtras-1.20-Forge-4.0.3.jar"
+    }
+  ],
+  "authoringPolicy": "Resolve items/attributes by registry IDs. Preserve external base attributes; use distinct own modifiers and server authority. No per-weapon manual damage gate.",
+  "pending": [
+    "efn:animmodels/animations/biped/falchion/falchion_walk.json",
+    "efn:animmodels/animations/biped/sekiro/kusabimaru/kusabimaru_run.json",
+    "efn:animmodels/animations/biped/sekiro/kusabimaru/kusabimaru_walk.json",
+    "efn:animmodels/animations/effect/crimson_slash_anti.json",
+    "Invalid frame index on sprite slu:block/white_flame_sword frame 7",
+    "Texture slu:block/ashen_shield size 200x200 lowers mip level 4 to 3",
+    "Item skin refers to unregistered slu:aaa_big_weapon",
+    "Item skin refers to unregistered slu:aaa_small_weapon",
+    "Dedicated modern client/server startup",
+    "Modern LAN and gameplay deferred to players",
+    "Epic Bosses Rise adapter: missing epicfight_dd and inactive epicfightx",
+    "Mowzie compat datapack: unresolved efdg/giveme_a_efdg references and legacy schema; not activated",
+    "Boss fights, entity rendering, structure/worldgen and LAN not validated",
+    "Magic missing-item adapter references: reports/magic-adapter-triage.local.json; casting/armor rendering/balance/LAN deferred",
+    "Decorative Blocks blockstate_copy_item missing inventory model; all decoration variants/recipes and multiplayer remain unvalidated. See decoration-18-19 report."
+  ],
+  "activeStage": "20-atlas-construction",
+  "coreVersion": "0.7.0",
+  "loadedAnimationCounts": {
+    "registered": 1981,
+    "resolved": 1964,
+    "compositeWithoutDirectClip": 13,
+    "missingResources": 4
+  },
+  "localCompatibilityPack": "Drakomanico Compat 1",
+  "resourceWarningInterpretation": "Constructor scanner candidates are not a count of proven broken registered skills. Historical stage 13 and stage 14 counts differ; retained logs are the evidence.",
+  "skinLoader": "CustomSkinLoader ForgeV2 14.28, client only",
+  "skin": "assets/skins/protagonista/hd-escolhida/drakomanico-protagonista-classic-hd256.png",
+  "loadedItems": 3043,
+  "sluLoadedItems": 836,
+  "loadedRegistryEvidence": "reports/loaded-registry.local.json (2026-11-25 19:02:03)",
+  "creatureIntegrationEvidence": "reports/modern-12b-creatures-curios.local.json",
+  "resourceOverlapPolicy": "15 byte overlaps: 13 JSON-equivalent, two Nightfall trail metadata pinned by Compat 1",
+  "loadedAttributes": 71,
+  "magicIntegrationEvidence": "reports/modern-13-magic.local.json",
+  "coreRpgEvidence": "reports/core-0.2.0.local.json",
+  "loadedRegistryScope": "Registry counts remain historical from stage 13; not freshly measured after decoration.",
+  "titleMenuEvidence": "reports/title-menu-alignment.local.json",
+  "compactHudEvidence": "reports/hud-compact.local.json",
+  "firstAdventureEvidence": "reports/first-rift.local.json",
+  "explorationEvidence": "reports/exploration-15-16.local.json",
+  "accessoriesEvidence": "reports/accessories-17.local.json",
+  "decorationEvidence": "reports/decoration-18-19.local.json",
+  "inventoryHubEvidence": "docs/INVENTARIO_HUB_0.4.0.txt; reports/inventory-hub-0.4.0.local.json; final local visual/magic selection validated; fixture fully restored",
+  "uiIntegrationEvidence": "docs/INTERFACE_INTEGRADA_0.4.1.txt; reports/ui-integration-0.4.1.local.json; final local UI/control rollback verified, screenshots saved",
+  "artRefinementEvidence": "docs/REFINAMENTO_ARTISTICO_0.5.0.txt; reports/art-refinement-0.5.0.local.json; first candidate observed, final in-world visual validation pending",
+  "atlasConstructionEvidence": "docs/MAPA_CONSTRUCOES_0.6.0.txt; reports/atlas-construction-0.6.0.local.json; final menu/JourneyMap bridge initialized, isolated Core server started/stopped, new UI in world pending",
+  "nucleiEvidence": "docs/NUCLEOS_RUNTIME_0.7.0.txt; reports/nuclei-runtime-0.7.0.local.json; configured and installed, exploration/balance deferred to alpha",
+  "currentActiveJarCount": 79,
+  "aresHudEvidence": "docs/ARES_HUD_INTEGRACAO.txt; reports/ares-hud-0.7.2.local.json; installed/static checks passed, manual runtime pending",
+  "atlasRefinementEvidence": "reports/atlas-refinement-0.7.1.local.json; changes retained in0.7.2, manual visual review pending",
+  "catalogEvidence": "reports/catalog-0.7.3.local.json; installed both clients/31tests; manual item/category/JEI review pending",
+  "companionsEvidence": "reports/companions-install-0.8.0.local.json",
+  "companionsLoadoutEvidence": "reports/companions-loadout-install-0.8.1.local.json"
+}

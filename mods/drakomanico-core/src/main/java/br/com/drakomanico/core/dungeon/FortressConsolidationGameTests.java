@@ -1,0 +1,41 @@
+package br.com.drakomanico.core.dungeon;
+import java.util.*;
+import br.com.drakomanico.core.profile.ProfileStore;
+import com.mojang.authlib.GameProfile;
+import net.minecraft.gametest.framework.*;
+import net.minecraft.nbt.*;
+import net.minecraft.network.*;
+import net.minecraft.network.protocol.*;
+import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.server.network.ServerGamePacketListenerImpl;
+import net.minecraft.world.entity.*;
+import net.minecraft.world.item.*;
+import net.minecraft.world.level.GameType;
+import net.minecraftforge.event.TickEvent;
+import net.minecraftforge.event.entity.living.*;
+import net.minecraftforge.gametest.*;
+@GameTestHolder("pet_vault") @PrefixGameTestTemplate(false)
+public final class FortressConsolidationGameTests {
+ private static ServerPlayer player(GameTestHelper h,String name){var p=new ServerPlayer(h.getLevel().getServer(),h.getLevel().getServer().overworld(),new GameProfile(UUID.nameUUIDFromBytes(name.getBytes(java.nio.charset.StandardCharsets.UTF_8)),name));p.connection=new ServerGamePacketListenerImpl(p.server,new Connection(PacketFlow.SERVERBOUND){@Override public boolean isConnected(){return true;}@Override public void send(Packet<?> packet){}@Override public void send(Packet<?> packet,net.minecraft.network.PacketSendListener l){}},p){@Override public void send(Packet<?> packet){}};p.setGameMode(GameType.SURVIVAL);p.setPos(48.5,65,84.5);return p;}
+ private static int command(GameTestHelper h,String c){return h.getLevel().getServer().getCommands().performPrefixedCommand(h.getLevel().getServer().createCommandSourceStack(),c);}
+ private static void fails(Runnable r,GameTestHelper h){boolean fail=false;try{r.run();}catch(IllegalStateException|IllegalArgumentException ex){fail=true;}h.assertTrue(fail,"Invalid action accepted");}
+ private static List<Mob> enemies(GameTestHelper h,String role){var out=new ArrayList<Mob>();for(var e:h.getLevel().getServer().overworld().getAllEntities())if(e instanceof Mob m&&m.getTags().contains("drako_fort_"+role))out.add(m);return out;}
+ private static void kill(GameTestHelper h,Mob mob,boolean cancelled){mob.setHealth(0);var event=new LivingDeathEvent(mob,h.getLevel().damageSources().genericKill());event.setCanceled(cancelled);FortressLabBridge.death(event);FortressLabBridge.tick(new TickEvent.ServerTickEvent(TickEvent.Phase.END,()->true,h.getLevel().getServer()));if(!cancelled)mob.discard();}
+ @GameTest(template="pet_vault.empty",timeoutTicks=220)
+ public void drako_fortress_normal_hard_full_flow(GameTestHelper h){
+  if(Boolean.getBoolean("drako.fortress.resume")){resume(h);return;}
+  var server=h.getLevel().getServer();var data=server.overworld().getDataStorage();var original=FortressLabStore.get(server);var retained=original;boolean loot=server.overworld().getGameRules().getBoolean(net.minecraft.world.level.GameRules.RULE_DOMOBLOOT);
+  try{for(var mode:FortressRules.Mode.values()){
+   data.set(FortressLabStore.KEY,new FortressLabStore());command(h,"kill @e[tag=drako_fort_enemy]");h.assertTrue(command(h,"function drakofort:build")>0,"Pack build failed");var a=player(h,"Fort036A"+mode);var b=player(h,"Fort036B"+mode);var late=player(h,"Fort036Late");var pending=player(h,"Fort036Pending"+mode);fails(()->FortressLabBridge.start(server,List.of(a,b)),h);FortressLabBridge.choose(a,mode);FortressLabBridge.choose(b,mode==FortressRules.Mode.NORMAL?FortressRules.Mode.DIFICIL:FortressRules.Mode.NORMAL);fails(()->FortressLabBridge.start(server,List.of(a,b)),h);FortressLabBridge.choose(b,mode);FortressLabBridge.choose(pending,mode);FortressLabBridge.start(server,List.of(a,b,pending));command(h,"scoreboard players set #started drkfort 1");var state=FortressLabStore.get(server);var plan=state.plan();fails(()->FortressLabBridge.choose(a,FortressRules.Mode.NORMAL),h);fails(()->FortressLabBridge.claim(a),h);
+   command(h,"function drakofort:spawn_correntes");command(h,"function drakofort:spawn_runas");var c=enemies(h,"c");var r=enemies(h,"r");h.assertTrue(c.size()==plan.chains()&&r.size()==plan.runes(),"Native pack spawned wrong counts");var guard=c.get(0);float health=guard.getMaxHealth();h.assertTrue(Math.abs(health-20*plan.health())<.01,"Guard HP mismatch");FortressLabBridge.bind(guard,"c");h.assertTrue(guard.getMaxHealth()==health,"Repeated bind multiplied HP");var healthAttribute=guard.getAttribute(net.minecraft.world.entity.ai.attributes.Attributes.MAX_HEALTH);var otherHealth=UUID.randomUUID();healthAttribute.addTransientModifier(new net.minecraft.world.entity.ai.attributes.AttributeModifier(otherHealth,"External health",10,net.minecraft.world.entity.ai.attributes.AttributeModifier.Operation.ADDITION));h.assertTrue(Math.abs(guard.getMaxHealth()-30*plan.health())<.01,"Difficulty did not preserve the external health baseline");healthAttribute.removeModifier(otherHealth);var hit=new LivingHurtEvent(a,server.overworld().damageSources().mobAttack(guard),10);FortressLabBridge.hurt(hit);h.assertTrue(Math.abs(hit.getAmount()-10*plan.damage())<.01,"Guard damage mismatch");
+   kill(h,guard,true);h.assertTrue(state.kills("c")==0,"Cancelled death advanced encounter");guard.setHealth(health);for(var m:c)kill(h,m,false);for(var m:r)kill(h,m,false);h.assertTrue(state.kills("c")==plan.chains()&&state.kills("r")==plan.runes(),"Confirmed kills not counted");
+   // Serialization stands in for the server restart; runtime restart proof is separate.
+   data.set(FortressLabStore.KEY,FortressLabStore.load(state.save(new CompoundTag())));state=FortressLabStore.get(server);h.assertTrue(state.plan().equals(plan),"Mode lost on reload");
+   var before=a.getInventory().save(new ListTag());a.giveExperienceLevels(24);var profile=ProfileStore.get(server);long xp=profile.getOrCreate(a.getUUID(),a.getGameProfile().getName()).xp();
+   command(h,"fill 48 65 106 50 70 110 minecraft:stone");fails(()->FortressLabBridge.leave(b),h);h.assertTrue(b.getZ()==84.5,"Blocked exit moved player");command(h,"fill 48 65 106 50 70 110 minecraft:air");command(h,"fill 48 64 106 50 64 110 minecraft:polished_blackstone_bricks");FortressLabBridge.leave(b);
+   for(String key:List.of("#cseal","#rseal","#gate"))command(h,"scoreboard players set "+key+" drkfort 1");command(h,"function drakofort:spawn_boss");var bosses=enemies(h,"boss");h.assertTrue(bosses.size()==1,"Boss absent/duplicated");server.overworld().getGameRules().getRule(net.minecraft.world.level.GameRules.RULE_DOMOBLOOT).set(false,server);kill(h,bosses.get(0),false);h.assertTrue(state.completed(),"Boss with mob loot disabled did not finish");h.assertTrue(FortressLabBridge.claim(a)&&!FortressLabBridge.claim(a),"Reward duplicated");h.assertTrue(profile.getOrCreate(a.getUUID(),a.getGameProfile().getName()).xp()==xp+plan.reward(),"Frozen reward amount mismatch");fails(()->FortressLabBridge.claim(b),h);fails(()->FortressLabBridge.claim(late),h);FortressLabBridge.leave(a);h.assertTrue(a.getZ()>100&&a.experienceLevel==24&&a.getInventory().save(new ListTag()).equals(before),"Return changed XP/inventory or failed");
+   var copy=FortressLabStore.load(state.save(new CompoundTag()));data.set(FortressLabStore.KEY,copy);h.assertTrue(!FortressLabBridge.claim(a),"Serialized reward replayed");retained=copy;
+  }h.succeed();}finally{data.set(FortressLabStore.KEY,retained);data.save();server.overworld().getGameRules().getRule(net.minecraft.world.level.GameRules.RULE_DOMOBLOOT).set(loot,server);}
+ }
+ private static void resume(GameTestHelper h){var s=FortressLabStore.get(h.getLevel().getServer());h.assertTrue(s.completed()&&s.plan().mode()==FortressRules.Mode.DIFICIL&&s.encountersDone(),"Frozen hard run not persisted across real restart");var a=player(h,"Fort036ADIFICIL");var pending=player(h,"Fort036PendingDIFICIL");var profiles=ProfileStore.get(a.server);long before=profiles.getOrCreate(pending.getUUID(),pending.getGameProfile().getName()).xp();h.assertTrue(!FortressLabBridge.claim(a),"Claim replayed after restart");h.assertTrue(FortressLabBridge.claim(pending)&&!FortressLabBridge.claim(pending),"Pending claim lost/duplicated after restart");h.assertTrue(profiles.getOrCreate(pending.getUUID(),pending.getGameProfile().getName()).xp()==before+100,"Restart reward not from frozen plan");h.succeed();}
+}

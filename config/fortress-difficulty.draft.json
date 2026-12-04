@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "status": "authoring-draft-not-runtime",
+  "revision": "fortress-difficulty-alpha-1",
+  "dungeon": "fortaleza_dos_quatro_selos",
+  "regionResolver": "pending-server-region-integration",
+  "baseLevelSource": "explicit-authoring-fixture-only",
+  "levelRange": [1, 100],
+  "partyRange": [1, 4],
+  "partyScaling": "none-until-solo-and-lan-validation",
+  "baseline": {
+    "correntes": {"minecraft:husk": 2, "minecraft:skeleton": 1},
+    "runas": {"minecraft:husk": 2, "minecraft:skeleton": 2},
+    "boss": "mowziesmobs:ferrous_wroughtnaut",
+    "bossCount": 1,
+    "completionXp": 80
+  },
+  "modes": {
+    "normal": {
+      "label": "Normal",
+      "levelOffset": 0,
+      "commonHealthMultiplier": 1.0,
+      "commonAttackMultiplier": 1.0,
+      "extraHusksPerWing": 0,
+      "completionXp": 80,
+      "description": "A dificuldade base do local; encontros atuais da Fortaleza."
+    },
+    "hard": {
+      "label": "Difícil",
+      "levelOffset": 5,
+      "commonHealthMultiplier": 1.15,
+      "commonAttackMultiplier": 1.10,
+      "extraHusksPerWing": 1,
+      "completionXp": 100,
+      "description": "Dois reforços no total e aumento moderado dos atributos dos guardas."
+    }
+  },
+  "constraints": {
+    "maxCommonEnemies": 9,
+    "maxCommonEnemiesPerWing": 5,
+    "infiniteRespawn": false,
+    "bossStatScaling": "unchanged-pending-native-combat-validation",
+    "extraEquipmentRewards": "not-enabled",
+    "freezeOnStart": ["mode", "regionId", "baseLevel", "recommendedLevel", "party", "encounters", "completionXp", "revision"],
+    "normalXpRuntime": "Lab0.2 currently grants 80 XP",
+    "hardXpRuntime": "100 XP is a proposal, not an active reward"
+  }
+}

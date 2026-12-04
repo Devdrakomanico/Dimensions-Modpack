@@ -1,0 +1,13 @@
+[camera.offset]
+ offset_x = -0.75
+ offset_y = 0.15
+ offset_z = 3.25
+[perspective]
+ default_perspective = "SHOULDER_SURFING"
+ remember_last_perspective = false
+ replace_default_perspective = true
+ first_person_enabled = true
+ third_person_front_enabled = true
+ third_person_back_enabled = true
+[integrations.epicfight]
+ decoupled_camera_lock_on = false

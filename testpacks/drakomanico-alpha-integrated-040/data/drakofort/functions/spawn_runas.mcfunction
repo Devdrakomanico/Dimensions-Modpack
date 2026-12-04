@@ -1,0 +1,8 @@
+summon minecraft:husk 76.5 65 40.5 {Tags:["drako_fort_enemy","drako_fort_r"],DeathLootTable:"drakofort:r_husk",PersistenceRequired:1b,CanPickUpLoot:0b,CustomName:'{"text":"Guardião das Runas","color":"gray"}',HandItems:[{id:"minecraft:stone_sword",Count:1b},{}],HandDropChances:[0.0f,0.0f]}
+summon minecraft:husk 76.5 65 56.5 {Tags:["drako_fort_enemy","drako_fort_r"],DeathLootTable:"drakofort:r_husk",PersistenceRequired:1b,CanPickUpLoot:0b,CustomName:'{"text":"Guardião das Runas","color":"gray"}',HandItems:[{id:"minecraft:stone_sword",Count:1b},{}],HandDropChances:[0.0f,0.0f]}
+summon minecraft:skeleton 82.5 65 44.5 {Tags:["drako_fort_enemy","drako_fort_r"],DeathLootTable:"drakofort:r_skeleton",PersistenceRequired:1b,CanPickUpLoot:0b,CustomName:'{"text":"Guardião das Runas","color":"gray"}',HandItems:[{id:"minecraft:bow",Count:1b},{}],HandDropChances:[0.0f,0.0f]}
+summon minecraft:skeleton 82.5 65 52.5 {Tags:["drako_fort_enemy","drako_fort_r"],DeathLootTable:"drakofort:r_skeleton",PersistenceRequired:1b,CanPickUpLoot:0b,CustomName:'{"text":"Guardião das Runas","color":"gray"}',HandItems:[{id:"minecraft:bow",Count:1b},{}],HandDropChances:[0.0f,0.0f]}
+scoreboard players set #rspawn drkfort 1
+
+execute if score #hard drkfort matches 1 run summon minecraft:husk 79.5 65 49.5 {Tags:["drako_fort_enemy","drako_fort_r"],DeathLootTable:"drakofort:r_husk",PersistenceRequired:1b,CanPickUpLoot:0b,CustomName:'{"text":"Guardião das Runas","color":"gray"}',HandItems:[{id:"minecraft:stone_sword",Count:1b},{}],HandDropChances:[0.0f,0.0f]}
+execute as @e[tag=drako_fort_r,tag=!drako_fort_bound] run drako_fortress_bind r

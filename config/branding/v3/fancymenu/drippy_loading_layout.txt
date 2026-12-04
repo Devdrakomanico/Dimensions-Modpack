@@ -1,0 +1,44 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = drippy_loading_overlay
+  render_custom_elements_behind_vanilla = true
+  is_enabled = true
+  widget_identifier_revision = 2
+  layout_index = 0
+}
+
+menu_background {
+  instance_identifier = drakomanico-v2-background-drippy_loading_overlay
+  image_path = config/fancymenu/assets/drakomanico-v2/menus.png
+  background_type = image
+  show_background = true
+  slide = false
+  repeat_texture = false
+  parallax = false
+}
+
+element {
+  element_type = image
+  instance_identifier = drakomanico-v2-portrait-drippy_loading_overlay
+  source = config/fancymenu/assets/drakomanico-v3/selo-draconico-v1.gif
+  anchor_point = mid-centered
+  sticky_anchor = false
+  x = -72
+  y = -92
+  width = 144
+  height = 144
+  is_hidden = false
+  auto_sizing = false
+  stay_on_screen = true
+  base_opacity = 1.0
+  rotation_degrees = 0.0
+  restart_animated_on_menu_load = true
+  repeat_texture = false
+  image_tint = #FFFFFF
+}
+vanilla_button {
+  instance_identifier = mojang_logo
+  element_type = vanilla_button
+  is_hidden = true
+}

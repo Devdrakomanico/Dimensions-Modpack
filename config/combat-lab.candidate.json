@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "status": "expanded-coop-candidate-lan-two-clients-connected-gameplay-pending",
+  "reviewedOn": "2026-11-24",
+  "purpose": "Laboratorio legado minimo para diagnosticar Epic Fight e Infernal Gainer; nao fixa a versao final do modpack.",
+  "instanceName": "Drakomanico DEV - Legado",
+  "minecraft": "1.20.1",
+  "javaMajor": 17,
+  "loader": {
+    "name": "forge",
+    "version": "47.2.20",
+    "source": "https://files.minecraftforge.net/net/minecraftforge/forge/index_1.20.1.html",
+    "sha256": "83d75d99ca19abc94142df526b3e5e3fce87f539ee84a8a54ebbbaa9e942f731",
+    "installed": true,
+    "installScope": "local/forge-client",
+    "xmclRegistered": true,
+    "gameLaunched": true
+  },
+  "stages": [
+    {
+      "id": "01-forge-only",
+      "mods": [],
+      "gameplayTested": true,
+      "validationScope": "Menu, create disposable world, save and reenter; no combat, building, performance or multiplayer validation"
+    },
+    {
+      "id": "02-epic-fight",
+      "add": {
+        "name": "Epic Fight",
+        "version": "20.6.5",
+        "file": "EpicFight-20.6.5.jar",
+        "source": "https://www.curseforge.com/minecraft/mc-mods/epic-fight-mod/files/5064418",
+        "recommendationSource": "https://modrinth.com/mod/epic-fight/version/20.6.5",
+        "sha256": "f152373e23d2714d30bd1e5a3024bb6e77a946ed976a53e09a233f43a023bbf9",
+        "internalDependenciesReviewed": true,
+        "installedInActiveModsFolder": true
+      },
+      "gameplayTested": true,
+      "validationScope": "Menu, disposable arena, diamond sword attack measured: target 200 -> 193.112 HP; full skills and multiplayer unvalidated"
+    },
+    {
+      "id": "03-infernal-gainer",
+      "add": {
+        "name": "Infernal Gainer",
+        "version": "20.1.8",
+        "file": "InfernalGainer-20.1.8.jar",
+        "source": "https://www.curseforge.com/minecraft/mc-mods/epic-fight-infernal-gainer/files/5093617",
+        "sha256": "e0c8dcf09906597dffee125a6406e1723d3732a362762b4f716fbbf68dc2d695",
+        "internalDependenciesReviewed": true,
+        "installedInActiveModsFolder": false,
+        "findings": [
+          "Epic Fight dependency section uses efig while declared modId is infernal; loader behavior untested",
+          "Internal license All rights reserved differs from project page GPLv3; redistribution unresolved",
+          "Singleplayer target 200 -> 194.096 HP; dedicated server fails loading client RenderItemBase; quarantined on client and server"
+        ]
+      },
+      "gameplayTested": true,
+      "validationScope": "Singleplayer basic hit only. Dedicated server initialization FAILED. Not active in coop candidate."
+    }
+  ],
+  "dedicatedServerTested": false,
+  "multiplayerTested": true,
+  "excludedFromFirstLab": [
+    "Epic Sanji: requisito exato de Epic Fight pendente",
+    "Weapons of Miracles: revisar a linha especifica separadamente",
+    "Wukong original e Compact: linhas diferentes do laboratorio legado",
+    "Warriors of World e WoW2: identidade e conjunto de dependencias precisam de revisao separada"
+  ],
+  "dedicatedServerFilesInstalled": true,
+  "dedicatedServerStartupTested": true,
+  "multiplayerValidationScope": "LAN join with Drakomanico and DrakoLabGuest on the same PC; combat, reconnect and dedicated multiplayer remain unvalidated. See config/lab-pack.json and docs/B2_TEST_RESULTS.md."
+}

@@ -1,0 +1,49 @@
+plugins {
+    id 'java'
+    id 'net.minecraftforge.gradle' version '6.0.54'
+}
+group = 'br.com.drakomanico'
+version = providers.gradleProperty('drakoVersion').getOrElse('0.16.0')
+base { archivesName = 'drakomanico-core' }
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+minecraft {
+    mappings channel: 'official', version: '1.20.1'
+    copyIdeResources = true
+    runs {
+        configureEach {
+            workingDirectory file('../../local/core-dev-run')
+            mods { drakomanico_core { source sourceSets.main } }
+        }
+        server { workingDirectory file('../../local/core-server-probe'); args '--nogui' }
+    }
+}
+repositories { mavenCentral() }
+dependencies {
+    compileOnly files('../../local/travel-coop-048/downloads/balm-forge-1.20.1-7.3.44.jar')
+    compileOnly files('../../local/travel-coop-048/downloads/waystones-forge-1.20.1-14.1.21.jar')
+    minecraft 'net.minecraftforge:forge:1.20.1-47.4.28'
+    // Compile against public APIs only; neither third-party mod is bundled in our JAR.
+    compileOnly files('../../local/map-construction/jei-1.20.1-forge-15.56.0.205.jar')
+    compileOnly files('../../local/map-construction/journeymap-api-forge-1.20.1-2.0.0.jar')
+    // Optional martial adapter. Exact local public APIs, never embedded or distributed.
+    compileOnly files('../../local/interface-review-client/mods/epic-fight-20.14.17-mc1.20.1-forge.jar')
+    compileOnly files('../../local/martial-research-032/zenith-arts/zenitharts-1.20.1-0.1.1.jar')
+    testImplementation platform('org.junit:junit-bom:5.10.3')
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+tasks.named('test', Test) { useJUnitPlatform() }
+tasks.withType(JavaExec).configureEach { if (name == 'runServer') standardInput = System.in }
+tasks.named('jar', Jar).configure {
+    manifest.attributes('Implementation-Version': project.version, 'MixinConfigs': 'drakomanico_core.mixins.json')
+    finalizedBy 'reobfJar'
+}
+
+
+
+
+
+
+
+

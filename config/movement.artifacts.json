@@ -1,0 +1,25 @@
+{
+  "artifacts": [
+    {
+      "runtimeTested": false,
+      "url": "https://cdn.modrinth.com/data/Fsvx2bdR/versions/MaD724Ko/ParCool-1.20.1-4.0.2.0.jar",
+      "sha256": "b7bea183d472a36d8a99a55574240a0179f168fb01eb0cf4cb75b28078ecb5cd",
+      "publisherHashMatched": true,
+      "file": "ParCool-1.20.1-4.0.2.0.jar",
+      "license": "LGPL-3.0-only",
+      "modId": "parcool",
+      "sourcePath": "local/parcool/ParCool-1.20.1-4.0.2.0.jar",
+      "id": "parcool",
+      "scope": "Forge47.4.28/EpicFight20.14.17 bootstrap passed; real movement, GUI and LAN pending",
+      "side": "BOTH",
+      "serverBootstrapTested": true,
+      "source": "https://modrinth.com/mod/parcool/version/MaD724Ko",
+      "size": 1286966,
+      "authored": false,
+      "sha512": "fd402857bd8b134228b47f5661045265b21df2a814d37192d4e7701668d9779e821dbab53775646e594ab09133bdea956b44b20b09ddcba64a0a09a215d2d4ab",
+      "version": "4.0.2.0"
+    }
+  ],
+  "scope": "Movement integration; preserve player bindings",
+  "schemaVersion": 1
+}

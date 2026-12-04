@@ -1,0 +1,23 @@
+{
+  "key": {
+    "B": {
+      "item": "minecraft:snowball"
+    },
+    "C": {
+      "item": "drakomanico_core:pedra_do_legado"
+    },
+    "A": {
+      "item": "minecraft:prismarine_crystals"
+    }
+  },
+  "result": {
+    "count": 1,
+    "item": "drakomanico_core:runa_do_gelo"
+  },
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " A ",
+    "BCB",
+    " A "
+  ]
+}

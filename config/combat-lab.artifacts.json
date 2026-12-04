@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-11-23",
+  "scope": "Downloaded artifacts only; not a compatibility certification or complete runtime lock",
+  "artifacts": [
+    {
+      "file": "forge-1.20.1-47.2.20-installer.jar",
+      "source": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.20.1-47.2.20/forge-1.20.1-47.2.20-installer.jar",
+      "sha256": "83d75d99ca19abc94142df526b3e5e3fce87f539ee84a8a54ebbbaa9e942f731",
+      "publisherHashAlgorithm": "SHA1",
+      "publisherHash": "4266b58662d26244956c1becaefeb2963fcbde55",
+      "publisherHashMatched": true
+    },
+    {
+      "file": "EpicFight-20.6.5.jar",
+      "source": "https://cdn.modrinth.com/data/vu3NZ5Ma/versions/JjdJjLFY/EpicFight-20.6.5.jar",
+      "sha256": "f152373e23d2714d30bd1e5a3024bb6e77a946ed976a53e09a233f43a023bbf9",
+      "publisherHashAlgorithm": "SHA512",
+      "publisherHash": "4887a2b98c71f2f8d06b2ee829434d6c301b64833012ef7fead296c0b0e05a7eae69e328f3d3a7cf2551f15dec5285ab2a0792ec890467bdd6a2cb9d6d4eafa3",
+      "publisherHashMatched": true
+    },
+    {
+      "file": "InfernalGainer-20.1.8.jar",
+      "source": "https://www.curseforge.com/api/v1/mods/950270/files/5093617/download",
+      "sha256": "e0c8dcf09906597dffee125a6406e1723d3732a362762b4f716fbbf68dc2d695",
+      "publisherHashAlgorithm": null,
+      "publisherHash": null,
+      "publisherHashMatched": null,
+      "note": "Downloaded from official CurseForge endpoint. SHA256 is a local integrity baseline; no independent publisher hash was obtained."
+    },
+    {
+      "project": "modernfix",
+      "version": "5.28.0+mc1.20.1",
+      "file": "modernfix-forge-5.28.0+mc1.20.1.jar",
+      "source": "https://cdn.modrinth.com/data/nmDcB62a/versions/WGwPXD1c/modernfix-forge-5.28.0%2Bmc1.20.1.jar",
+      "sha256": "bf470a500fdb4d9ec83e7efef32a8202fb9dd80ce6eeeb09fa51d948206619fd",
+      "publisherHashAlgorithm": "SHA512",
+      "publisherHash": "0d02b6e457743a06db3108465dda14fe0b6f49f92fec42b325b442726c5466c87cd6a1db1eab63de3da2ac213a126939cc5d6b9c22a8c3e49b9a6a8af867397b",
+      "publisherHashMatched": true
+    },
+    {
+      "project": "ferrite-core",
+      "version": "6.0.1",
+      "file": "ferritecore-6.0.1-forge.jar",
+      "source": "https://cdn.modrinth.com/data/uXXizFIs/versions/DG5Fn9Sz/ferritecore-6.0.1-forge.jar",
+      "sha256": "9c2c9396a49e796d88497758caa4637d2bcbb433c318e2dd9cebcffbaf0f6c54",
+      "publisherHashAlgorithm": "SHA512",
+      "publisherHash": "a1960a7c03dc32d4ccaccaf28afdd9b078758bbd62d15a91d4039a83fa9397a098e89b69591f6bd5190254d9ee97e502504154b9aec764adb8c65f000b75ba2c",
+      "publisherHashMatched": true
+    },
+    {
+      "project": "embeddium",
+      "version": "0.3.31+mc1.20.1",
+      "file": "embeddium-0.3.31+mc1.20.1.jar",
+      "source": "https://cdn.modrinth.com/data/sk9rgfiA/versions/UTbfe5d1/embeddium-0.3.31%2Bmc1.20.1.jar",
+      "sha256": "eed3d1325f2acc2fd4e69bb495e5ccb91d962126ac5330f0582ebc2a3daf47fb",
+      "publisherHashAlgorithm": "SHA512",
+      "publisherHash": "ffbf2da4685260a4d5c14c621708bd20722563f084f042d3dfb0a7b87f048e39299648c854a93939129da0d23a15a91ec628560d601e76074b08e275f6e132e9",
+      "publisherHashMatched": true
+    },
+    {
+      "project": "spark",
+      "version": "1.10.53-forge",
+      "file": "spark-1.10.53-forge.jar",
+      "source": "https://cdn.modrinth.com/data/l6YH9Als/versions/4FXHDE9F/spark-1.10.53-forge.jar",
+      "sha256": "eba275ba9bb0cb5b542913c3138c6eeff6a752898266d63d125d185f26ac99ed",
+      "publisherHashAlgorithm": "SHA512",
+      "publisherHash": "15c6a3753dcba380624643a1e19c856240e8f6bed280f908e1be12c6154a86284ac86405c806273842975e0b7270af93ea9b1db5cf575a3853e54e1088cf7343",
+      "publisherHashMatched": true
+    },
+    {
+      "project": "epic-fight-impactful",
+      "version": "20.6.4",
+      "file": "impactful-20.6.4.jar",
+      "source": "https://cdn.modrinth.com/data/CKnwEDfl/versions/ipP5tleN/impactful-20.6.4.jar",
+      "sha256": "c1013f8f2ff7b649e80755c3b49e52e242ab124e613005372faa7b49a6ff674a",
+      "publisherHashAlgorithm": "SHA512",
+      "publisherHash": "b63f9b521a7d50c51c284cc14103a34fd57289c625ea6861acb15d145feda3d6ee725b444616146ac8ec97eca84b75aa078545d6b7ab984c6cf06f7a4beee574",
+      "publisherHashMatched": true
+    },
+    {
+      "project": "epic-sanji",
+      "version": "20.1.6.1",
+      "file": "EpicSanji-20.1.6.1.jar",
+      "source": "https://www.curseforge.com/api/v1/mods/690400/files/5107570/download",
+      "sha256": "a05ad3a6603e50dec38b5c673b68491669b7a35936a16ff233c98a441c013347",
+      "publisherHashAlgorithm": null,
+      "publisherHash": null,
+      "publisherHashMatched": null
+    }
+  ]
+}

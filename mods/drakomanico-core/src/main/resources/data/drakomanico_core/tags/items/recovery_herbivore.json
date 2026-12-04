@@ -1,0 +1,10 @@
+{
+  "values": [
+    "minecraft:wheat",
+    "minecraft:hay_block",
+    "minecraft:apple",
+    "minecraft:carrot",
+    "minecraft:golden_carrot"
+  ],
+  "replace": false
+}

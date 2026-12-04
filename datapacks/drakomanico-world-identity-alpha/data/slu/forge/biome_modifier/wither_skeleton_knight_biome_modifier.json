@@ -1,0 +1,12 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": [
+    "minecraft:soul_sand_valley"
+  ],
+  "spawners": {
+    "type": "slu:wither_skeleton_knight",
+    "weight": 1,
+    "minCount": 1,
+    "maxCount": 1
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "scope": "Client HUD, bounded LAN payload fix and cosmetic death effects; runtime evidence is separate",
+  "artifacts": [
+    {
+      "id": "ares-hud",
+      "file": "ares_hud-2.2.0-forge-1.20.1.jar",
+      "version": "2.2.0",
+      "sourcePath": "local/ares-hud/ares_hud-2.2.0-forge-1.20.1.jar",
+      "url": "https://mediafilez.forgecdn.net/files/9480/646/ares_hud-2.2.0-forge-1.20.1.jar",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/ares-hud/files/9480646",
+      "sha256": "fbf8a5a9355c8ac6989d2efb78925017728fcb25e11731a0eec71dab36fba28e",
+      "size": 1553525,
+      "authored": false,
+      "license": "All Rights Reserved",
+      "runtimeTested": false,
+      "publisherHashMatched": false
+    },
+    {
+      "id": "packetfixer",
+      "file": "packetfixer-3.3.2-1.18-1.20.4-merged.jar",
+      "version": "3.3.2",
+      "sourcePath": "local/packetfixer/packetfixer-3.3.2-1.18-1.20.4-merged.jar",
+      "url": "https://cdn.modrinth.com/data/c7m1mi73/versions/9F4NGhGR/packetfixer-3.3.2-1.18-1.20.4-merged.jar",
+      "source": "https://modrinth.com/mod/packet-fixer/version/9F4NGhGR",
+      "sha256": "12f96ecb8e61e0b3d3f0ca5701f479904904501dd251aa7bb60205afdf6bc2ce",
+      "publisherSHA512": "916501acefab2a33f7b5438375dec0c3d523975d82c807c98496227c107c1efd57c95d9e1501d657513324a9ad617eb8ef7e963921263389af896da55dc707a9",
+      "publisherHashMatched": true,
+      "size": 188661,
+      "authored": false,
+      "license": "MIT",
+      "runtimeTested": true
+    },
+    {
+      "runtimeTested": false,
+      "sourcePath": "local/kill-shatter/killshatter-forge-1.20.1-0.1.0.jar",
+      "file": "killshatter-forge-1.20.1-0.1.0.jar",
+      "authored": false,
+      "side": "CLIENT",
+      "version": "0.1.0",
+      "id": "kill-shatter",
+      "modId": "killshatter",
+      "license": "MIT",
+      "size": 225206,
+      "publisherHashMatched": false,
+      "url": "https://mediafilez.forgecdn.net/files/9353/628/killshatter-forge-1.20.1-0.1.0.jar",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/kill-shatter-mob-death-animations-kill-effects/files/9353628",
+      "sha256": "22ba0cad97472e143312aa76f241ebdccd31ded3310abddbdd7d367358b6a56e",
+      "configParserVerified": true
+    }
+  ]
+}

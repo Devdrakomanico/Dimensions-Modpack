@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "br.com.drakomanico.core.compat",
+  "plugin": "br.com.drakomanico.core.compat.RecoveryMixinPlugin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": ["PetVaultRecoveryMixin", "PetVaultInvocationMixin", "JeiServerAccessMixin"],
+  "client": ["JeiToggleAccessMixin", "JeiConfigAccessMixin", "JeiConfigChromeMixin", "SluHitParticleMixin", "EpicFightShatterCaptureMixin"],
+  "injectors": {"defaultRequire": 1}
+}
+

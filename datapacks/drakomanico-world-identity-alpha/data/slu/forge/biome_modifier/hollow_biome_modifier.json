@@ -1,0 +1,13 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": [
+    "minecraft:plains",
+    "minecraft:sunflower_plains"
+  ],
+  "spawners": {
+    "type": "slu:hollow",
+    "weight": 1,
+    "minCount": 1,
+    "maxCount": 1
+  }
+}

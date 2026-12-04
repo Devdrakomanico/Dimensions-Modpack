@@ -1,0 +1,19 @@
+{
+  "structures": [
+    {
+      "structure": "saintsdragons:draconian_nucleus",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 30,
+    "separation": 16,
+    "spread_type": "triangular",
+    "salt": 17384629,
+    "exclusion_zone": {
+      "other_set": "dungeons_arise:major_structures",
+      "chunk_count": 8
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": [
+    "drako_worlds:souls_moors"
+  ],
+  "spawners": {
+    "type": "slu:dark_knight",
+    "weight": 1,
+    "minCount": 1,
+    "maxCount": 1
+  }
+}

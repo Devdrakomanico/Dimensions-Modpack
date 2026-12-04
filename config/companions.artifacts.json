@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "artifacts": [
+    {
+      "file": "pet_vault-mc1.20.1-v1.8.0-forge.jar",
+      "license": "All Rights Reserved",
+      "sha512": "c2b2fc6b147de02d7733c74691c6407bc482db2e3c83e2a18b67331f0d196f06f15ecbef5e44aec4b63f218859649aa1dea59d89d53b77512ae5bac4795873e8",
+      "id": "pet-vault",
+      "url": "https://cdn.modrinth.com/data/Sm1QteFy/versions/CXjwbzFn/pet_vault-mc1.20.1-v1.8.0-forge.jar",
+      "sourcePath": "local/companions/pet_vault-mc1.20.1-v1.8.0-forge.jar",
+      "version": "1.8.0",
+      "approval": "Lab candidate; representative storage integration passed, GUI/LAN untested",
+      "size": 209266,
+      "runtimeApproved": false,
+      "sha256": "7f424a90fc94617f54af748163bf0fdc33293d9640922499c4d34b8ad681eef9"
+    },
+    {
+      "file": "saintsdragons-0.9.88+forge-1.20.1.jar",
+      "license": "Local use only: project Custom License vs JAR metadata MIT discrepancy; no redistribution approved",
+      "sha512": "94e17d6d675e27bbcc23853fab84f2d249621e11b8ed90e52b2c21c1b156d10066d945a1b9fb82a965fbf4c349c09b186e102e30ebb497d49a6e9780774020e7",
+      "id": "saints-dragons",
+      "url": "https://cdn.modrinth.com/data/rjcsjwEU/versions/GF1ycXQz/saintsdragons-0.9.88%2Bforge-1.20.1.jar",
+      "sourcePath": "local/companions/saintsdragons-0.9.88+forge-1.20.1.jar",
+      "version": "0.9.88",
+      "approval": "Lab candidate; representative storage integration passed, GUI/LAN untested",
+      "size": 29546843,
+      "runtimeApproved": false,
+      "sha256": "289f353515928b888dda0eebd2a67da0c0ebaacdd317f5f27b1548ea7ba9fdd5"
+    },
+    {
+      "file": "swemlite-1.20.1-1.1.4.jar",
+      "license": "All Rights Reserved",
+      "sha512": null,
+      "id": "swem-lite",
+      "url": "https://mediafilez.forgecdn.net/files/8095/332/swemlite-1.20.1-1.1.4.jar",
+      "sourcePath": "local/companions/swemlite-1.20.1-1.1.4.jar",
+      "version": "1.1.4",
+      "approval": "Lab candidate; representative storage integration passed, GUI/LAN untested",
+      "size": 10022795,
+      "runtimeApproved": false,
+      "sha256": "d5ee19a0fc32d350354ae3b221cf53c011ef021470332f1a03fcfdda853f8ab3"
+    }
+  ],
+  "scope": "Bestiary0.8.0 lab candidates only, not redistribution manifest"
+}

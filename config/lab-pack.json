@@ -1,0 +1,75 @@
+{
+  "date": "2026-11-23",
+  "minecraft": "1.20.1",
+  "forge": "47.2.20",
+  "epicFight": "20.6.5",
+  "instance": "Drakomanico DEV - Legado",
+  "clientMods": [
+    {
+      "file": "embeddium-0.3.31+mc1.20.1.jar",
+      "sha256": "eed3d1325f2acc2fd4e69bb495e5ccb91d962126ac5330f0582ebc2a3daf47fb"
+    },
+    {
+      "file": "EpicFight-20.6.5.jar",
+      "sha256": "f152373e23d2714d30bd1e5a3024bb6e77a946ed976a53e09a233f43a023bbf9"
+    },
+    {
+      "file": "EpicSanji-20.1.6.1.jar",
+      "sha256": "a05ad3a6603e50dec38b5c673b68491669b7a35936a16ff233c98a441c013347"
+    },
+    {
+      "file": "ferritecore-6.0.1-forge.jar",
+      "sha256": "9c2c9396a49e796d88497758caa4637d2bcbb433c318e2dd9cebcffbaf0f6c54"
+    },
+    {
+      "file": "impactful-20.6.4.jar",
+      "sha256": "c1013f8f2ff7b649e80755c3b49e52e242ab124e613005372faa7b49a6ff674a"
+    },
+    {
+      "file": "modernfix-forge-5.28.0+mc1.20.1.jar",
+      "sha256": "bf470a500fdb4d9ec83e7efef32a8202fb9dd80ce6eeeb09fa51d948206619fd"
+    },
+    {
+      "file": "spark-1.10.53-forge.jar",
+      "sha256": "eba275ba9bb0cb5b542913c3138c6eeff6a752898266d63d125d185f26ac99ed"
+    }
+  ],
+  "serverMods": [
+    {
+      "file": "EpicFight-20.6.5.jar",
+      "sha256": "f152373e23d2714d30bd1e5a3024bb6e77a946ed976a53e09a233f43a023bbf9"
+    },
+    {
+      "file": "EpicSanji-20.1.6.1.jar",
+      "sha256": "a05ad3a6603e50dec38b5c673b68491669b7a35936a16ff233c98a441c013347"
+    },
+    {
+      "file": "ferritecore-6.0.1-forge.jar",
+      "sha256": "9c2c9396a49e796d88497758caa4637d2bcbb433c318e2dd9cebcffbaf0f6c54"
+    },
+    {
+      "file": "impactful-20.6.4.jar",
+      "sha256": "c1013f8f2ff7b649e80755c3b49e52e242ab124e613005372faa7b49a6ff674a"
+    },
+    {
+      "file": "modernfix-forge-5.28.0+mc1.20.1.jar",
+      "sha256": "bf470a500fdb4d9ec83e7efef32a8202fb9dd80ce6eeeb09fa51d948206619fd"
+    },
+    {
+      "file": "spark-1.10.53-forge.jar",
+      "sha256": "eba275ba9bb0cb5b542913c3138c6eeff6a752898266d63d125d185f26ac99ed"
+    }
+  ],
+  "excluded": [
+    {
+      "file": "InfernalGainer-20.1.8.jar",
+      "reason": "Dedicated server classloading failure: client RenderItemBase",
+      "location": "local/quarantine"
+    }
+  ],
+  "multiplayerValidation": "lan-two-clients-connected-combat-and-reconnect-pending",
+  "performanceBenchmarkCompleted": false,
+  "serverStartupObserved": true,
+  "clientMenuObserved": true,
+  "multiplayerValidationScope": "Two real clients on one PC: LAN join and list confirmed. No measured LAN damage, reconnect, dedicated join or remote PC test approved."
+}

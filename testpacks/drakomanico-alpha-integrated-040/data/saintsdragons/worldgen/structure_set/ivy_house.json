@@ -1,0 +1,18 @@
+{
+  "structures": [
+    {
+      "structure": "saintsdragons:ivy_house",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 60,
+    "separation": 30,
+    "salt": 19472631,
+    "exclusion_zone": {
+      "other_set": "dungeons_arise:major_structures",
+      "chunk_count": 8
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": [
+    "minecraft:windswept_forest"
+  ],
+  "spawners": {
+    "type": "slu:siegmeyer_spawner",
+    "weight": 1,
+    "minCount": 1,
+    "maxCount": 1
+  }
+}

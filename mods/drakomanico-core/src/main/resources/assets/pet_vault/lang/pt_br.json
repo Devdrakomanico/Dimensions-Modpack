@@ -1,0 +1,11 @@
+{
+  "item.pet_vault.pet_necklace": "Medalhão do Guardião",
+  "item.pet_vault.soul_crystal": "Cristal da Alma",
+  "item.pet_vault.life_crystal": "Cristal Vital",
+  "item.pet_vault.keepers_magnifier": "Lente do Guardião",
+  "item.pet_vault.golden_bone": "Osso Dourado",
+  "itemGroup.pet_vault.main": "Companheiros",
+  "key.pet_vault.open_locket": "Abrir coleção de companheiros",
+  "key.pet_vault.unsummon_all": "Recolher todos os companheiros",
+  "key.category.pet_vault.pet_vault": "Companheiros · Pet Vault"
+}

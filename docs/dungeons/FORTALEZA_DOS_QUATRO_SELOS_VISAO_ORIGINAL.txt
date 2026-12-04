@@ -1,0 +1,263 @@
+# DRAKOMANICO — DUNGEON AUTORAL
+## FORTALEZA DOS QUATRO SELOS
+
+Nox, gostaria de apresentar uma das primeiras dungeons autorais que desenvolvi conceitualmente com a Luna.
+
+Nossa referência principal é God of War, especialmente na integração entre combate, exploração, puzzles, mecanismos e progressão por ambientes.
+
+A proposta completa representa nossa visão futura. Como estamos no Alpha, podemos começar com uma versão reduzida para validar nossa tecnologia de criação de dungeons.
+
+## 1. Conceito
+
+Criar uma fortaleza medieval monumental, parcialmente abandonada, construída para aprisionar uma poderosa entidade ancestral.
+
+A fortaleza possui quatro selos responsáveis por proteger o acesso ao seu santuário.
+
+O jogador deverá explorar diferentes setores e andares, resolver mecanismos, enfrentar inimigos e liberar os selos para alcançar o chefe final.
+
+Não queremos simplesmente criar uma construção cheia de spawners.
+
+Queremos uma dungeon que possua progressão, identidade, desafios e propósito.
+
+## 2. Estrutura geral
+
+A fortaleza deverá possuir futuramente:
+
+- Área externa protegida.
+- Pátio de entrada.
+- Hall central.
+- Ala oeste.
+- Ala leste.
+- Cripta subterrânea.
+- Andar intermediário.
+- Andar superior.
+- Santuário.
+- Arena final.
+- Salas secretas.
+- Atalhos desbloqueáveis.
+
+O hall central funcionará como ponto de conexão entre diferentes setores.
+
+Conforme o jogador avança, novos caminhos serão liberados e determinadas partes da fortaleza poderão sofrer transformações.
+
+## 3. Os quatro selos
+
+Cada selo deverá representar um desafio diferente.
+
+### Primeiro selo — Correntes
+
+Puzzle envolvendo correntes, alavancas e mecanismos.
+
+Possibilidades:
+
+- Movimentar plataformas.
+- Erguer portões.
+- Alterar a posição de mecanismos.
+- Acionar alavancas na ordem correta.
+- Liberar caminhos anteriormente bloqueados.
+
+### Segundo selo — Runas
+
+Puzzle envolvendo símbolos e inscrições antigas.
+
+O jogador deverá observar pistas espalhadas pelo ambiente para descobrir a combinação correta.
+
+Evitar soluções totalmente aleatórias.
+
+Utilizar elementos visuais que permitam compreender a lógica do desafio.
+
+### Terceiro selo — Luz e sombras
+
+Puzzle envolvendo espelhos, cristais e direcionamento de feixes luminosos.
+
+O jogador deverá reorganizar determinados mecanismos para iluminar pontos específicos da estrutura.
+
+A resolução poderá liberar passagens ocultas, plataformas ou portas.
+
+### Quarto selo — Peso e cooperação
+
+Puzzle envolvendo plataformas de pressão, distribuição de peso e mecanismos simultâneos.
+
+Para múltiplos jogadores, avaliar desafios em que cada participante assume uma função.
+
+Para jogadores solo, disponibilizar mecanismos equivalentes que possam ser resolvidos individualmente.
+
+Não tornar a dungeon obrigatoriamente multiplayer.
+
+## 4. Combate
+
+Distribuir inimigos de maneira planejada.
+
+Cada setor deverá possuir desafios próprios.
+
+Possibilidades:
+
+- Guardiões.
+- Cavaleiros corrompidos.
+- Criaturas aprisionadas.
+- Arqueiros.
+- Conjuradores.
+- Minibosses.
+- Emboscadas.
+
+Integrar os combates ao Epic Fight e ao nosso sistema RPG.
+
+Alguns encontros poderão ocorrer durante a resolução dos puzzles.
+
+Evitar geração infinita de inimigos sem propósito.
+
+## 5. Miniboss
+
+Criar futuramente um encontro intermediário para testar as habilidades do jogador.
+
+O miniboss poderá proteger um dos selos ou um mecanismo necessário para avançar.
+
+Valorizar:
+
+- Animações.
+- Ataques sinalizados.
+- Padrões de combate.
+- Esquivas.
+- Janelas de vulnerabilidade.
+- Interação com o cenário.
+
+## 6. Boss final — Vigia das Correntes
+
+O chefe final será uma entidade ancestral aprisionada na fortaleza.
+
+Conceito visual:
+
+- Armadura pesada.
+- Correntes gigantescas.
+- Runas luminosas.
+- Aparência de guardião antigo.
+- Movimentos pesados e ameaçadores.
+
+Possibilidades de combate:
+
+- Golpes com correntes.
+- Ataques em área.
+- Ondas de impacto.
+- Aprisionamento temporário.
+- Movimentação de mecanismos da arena.
+- Ativação e desativação de selos.
+- Janelas estratégicas de vulnerabilidade.
+
+O jogador deverá utilizar os conhecimentos adquiridos durante a exploração da fortaleza para compreender determinadas mecânicas do chefe.
+
+Não queremos apenas um inimigo com muita vida.
+
+Queremos um combate memorável.
+
+## 7. Recompensas
+
+Integrar as recompensas ao nosso sistema RPG:
+
+- Equipamentos raros.
+- Armas evolutivas.
+- Artefatos.
+- Materiais de aprimoramento.
+- Experiência.
+- Cosméticos.
+- Recompensas exclusivas do chefe.
+
+Avaliar futuramente recompensas individuais em multiplayer.
+
+## 8. Proteção da dungeon
+
+Impedir que jogadores ignorem os desafios através de:
+
+- Escavação.
+- Quebra indevida de paredes.
+- Voo.
+- Montarias.
+- Teletransporte.
+- Magias.
+- Explosões.
+- Outras habilidades.
+
+Permitir destruição seletiva de elementos planejados.
+
+A proteção deverá afetar exclusivamente a região da dungeon, sem comprometer a liberdade do jogador no restante do mundo.
+
+Não interferir desnecessariamente com nossas montarias, parkour ou habilidades.
+
+## 9. Progressão por setores
+
+Cada setor deverá possuir estados próprios.
+
+Exemplos:
+
+- Bloqueado.
+- Disponível.
+- Em exploração.
+- Combate ativo.
+- Puzzle concluído.
+- Selo liberado.
+- Setor concluído.
+
+Utilizar esses estados para controlar portas, mecanismos, encontros e progressão.
+
+Preservar o progresso após salvar e reabrir o mundo.
+
+## 10. Multiplayer
+
+Planejar a dungeon para um a quatro jogadores.
+
+Adaptar os puzzles e encontros quando necessário.
+
+Avaliar:
+
+- Progressão compartilhada.
+- Sincronização de mecanismos.
+- Ativação de portas.
+- Participação nos combates.
+- Recompensas.
+- Desconexões.
+- Morte de participantes.
+
+## 11. Performance
+
+Evitar manter todos os setores ativos simultaneamente.
+
+Priorizar:
+
+- Ativação de encontros conforme proximidade.
+- Processamento orientado a eventos.
+- Limites de criaturas.
+- Controle de partículas.
+- Descarregamento de regiões inativas.
+- Geração modular.
+- Ausência de verificações redundantes a cada tick.
+
+## 12. Implementação inicial para o Alpha
+
+Não precisamos construir imediatamente toda a fortaleza monumental.
+
+Podemos começar com:
+
+- Uma entrada.
+- Um hall central.
+- Dois setores.
+- Um puzzle de mecanismos.
+- Um puzzle de runas.
+- Alguns encontros de combate.
+- Uma arena.
+- Um chefe provisório.
+- Recompensas funcionais.
+
+O objetivo inicial é validar nossa tecnologia de dungeons.
+
+Posteriormente, expandiremos a fortaleza para sua visão completa.
+
+## 13. Solicitação ao Nox
+
+Avalie as possibilidades de utilizar nosso DEVKIT e as tecnologias já existentes no projeto para desenvolver essa dungeon.
+
+Identifique quais funcionalidades podemos reaproveitar e quais exigem desenvolvimento próprio.
+
+Gostaria especialmente de uma arquitetura que permita reutilizar nossos mecanismos em futuras dungeons.
+
+Não quero desenvolver novamente todo o sistema de portas, alavancas, proteção, combate e recompensas para cada nova estrutura.
+
+Analise a viabilidade técnica, apresente suas sugestões e proponha uma implementação inicial compatível com nosso Alpha.

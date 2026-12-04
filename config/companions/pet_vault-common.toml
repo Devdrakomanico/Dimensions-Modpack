@@ -1,0 +1,48 @@
+#Range: > 1
+configVersion = 1
+
+[storage]
+	#Range: 1 ~ 1024
+	maxPets = 24
+	#Range: -1 ~ 16
+	maxSummonedPets = 2
+	excludedEntities = []
+	extraRideableEntities = []
+	storableEntities = []
+
+[upgrades]
+	enableLifeCrystal = false
+	enableSoulCrystal = true
+
+[healing]
+	#Range: 0.01 ~ 100.0
+	healingRatePercent = 1.0
+	#Range: 1 ~ 1200
+	healIntervalTicks = 60
+
+[cooldowns]
+	#Range: 0 ~ 1200
+	summonCooldownTicks = 40
+	#Range: 0 ~ 1200
+	storeCooldownTicks = 40
+
+[revive]
+	#Range: 0 ~ 86400
+	reviveTimerSeconds = 300
+	notifyPetDeath = true
+	notifyPetRespawn = true
+	#What happens to a pet's drops (loot, saddle, armor, chest contents) when it dies and will be revived.
+	#NONE = nothing drops; the pet keeps its gear and comes back wearing it.
+	#ALL  = vanilla drops; the pet comes back with whatever vanilla left on it (gear that dropped is gone).
+	#Only applies if the owner has the Soul Crystal. Otherwise the pet is gone for good and everything drops
+	#as in vanilla. While the owner is offline this is read from a mark the pet got when it was summoned (or
+	#when the crystal was unlocked); a pet that was in an unloaded chunk at that moment may still drop its
+	#gear until it is summoned again.
+	#Gear from other mods' inventories is not covered.
+	#Allowed Values: NONE, ALL
+	deathDrops = "NONE"
+
+[locket]
+	allowUnequippedLocket = false
+
+

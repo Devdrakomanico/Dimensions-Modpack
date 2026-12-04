@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "status": "prepared-not-executed",
+  "runtimeEnabled": false,
+  "worldScope": "new-disposable-copy-only",
+  "dimension": "drako_fort_test:fortress",
+  "maxActiveExpeditions": 1,
+  "maxPlayersPerExpedition": 4,
+  "difficulty": "normal",
+  "commonEnemies": 7,
+  "bossCount": 1,
+  "footprint": {"minX": 0, "maxX": 95, "minZ": 0, "maxZ": 116, "floorY": 64},
+  "automaticLaunch": false,
+  "automaticTeleport": false,
+  "scenarios": [
+    {"id": "A", "case": "same-fortress-in-overworld", "purpose": "paired baseline; same geometry, enemies and camera"},
+    {"id": "B", "case": "solo-in-own-dimension", "purpose": "measure render/simulation separately; audit remaining overworld tickets"},
+    {"id": "C", "case": "whole-group-in-own-dimension", "purpose": "two players first, four later; no participants outside"},
+    {"id": "D", "case": "split-group", "purpose": "one player outside must keep playing normally; never unload their chunks"},
+    {"id": "E", "case": "last-player-leaves", "purpose": "return saved, reward once, no expedition-owned ticket left"},
+    {"id": "F", "case": "disconnect-restart-return", "purpose": "persistent recovery without void spawn, duplicate reward or item loss"},
+    {"id": "G", "case": "destruction-and-bypass", "purpose": "survival/adventure break/place, explosions, fluids, pistons, magic, buckets and teleport bypass"}
+  ],
+  "measurement": {
+    "warmupSeconds": 60,
+    "sampleSeconds": 60,
+    "pairedRepeats": 3,
+    "order": ["A", "B", "B", "A", "A", "B"],
+    "required": ["fps", "frametime_p95_ms", "tps", "mspt_p95", "heap_mb", "loaded_chunks_per_dimension", "ticking_entities_per_dimension", "forced_chunk_owners", "return_latency_ms"],
+    "optional": ["vram_mb"],
+    "controls": ["same-pinned-mods", "same-resolution-camera", "same-render-simulation-distance", "same-fps-cap-vsync", "pregenerated-terrain", "same-mob-count-and-state", "same-profiler-overhead"]
+  },
+  "blockingAdapters": [
+    "FortressLabBridge assumes overworld for region, exit and data access; existing loot/controller is not dimension-isolated",
+    "Build authoring functions target fixed coordinates in executing dimension; no automatic copy/activation permitted",
+    "persist per-player ReturnPoint before teleport and validate solid destination with emergency fallback",
+    "server protection allowlist for puzzle interactions and audit of indirect mod destruction",
+    "expedition-owned temporary tickets with cleanup/recovery; never globally unforce chunks"
+  ]
+}

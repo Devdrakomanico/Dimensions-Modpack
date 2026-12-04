@@ -1,0 +1,37 @@
+{
+  "category": "fist",
+  "collider": {
+    "number": 3,
+    "size": [
+      0.4,
+      0.4,
+      0.4
+    ],
+    "center": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "usable_in_offhand": true,
+  "styles": {
+    "default": "common",
+    "cases": []
+  },
+  "combos": {
+    "common": [
+      "zenitharts:biped/combat/zenith_box_auto1",
+      "zenitharts:biped/combat/zenith_box_auto2",
+      "zenitharts:biped/combat/zenith_box_auto3",
+      "zenitharts:biped/combat/zenith_box_auto4",
+      "zenitharts:biped/combat/zenith_box_dash",
+      "zenitharts:biped/combat/zenith_air"
+    ]
+  },
+  "livingmotion_modifier": {
+    "common": {
+      "idle": "zenitharts:biped/combat/zenith_box_idle",
+      "walk": "zenitharts:biped/combat/zenith_box_walk"
+    }
+  }
+}

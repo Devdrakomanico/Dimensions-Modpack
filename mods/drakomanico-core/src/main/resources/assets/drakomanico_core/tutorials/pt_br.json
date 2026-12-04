@@ -1,0 +1,265 @@
+{
+  "schema": 1,
+  "guides": [
+    {
+      "id": "register_pet",
+      "label": "Registrar pet",
+      "title": "SEU PRIMEIRO COMPANHEIRO",
+      "target": "BESTIARY",
+      "scene": "PET",
+      "recipe": "pet_vault:pet_necklace",
+      "steps": [
+        {
+          "title": "1. Conquiste um companheiro",
+          "body": "Comece com um lobo vanilla: use ossos até ele ser domesticado por você. Cada espécie tem suas próprias interações. O Bestiário registra criaturas conquistadas; ele não domestica animais.",
+          "note": "Exemplo ilustrado: lobo vanilla. A criatura precisa reconhecer você como dono."
+        },
+        {
+          "title": "2. Prepare o Medalhão do Guardião",
+          "body": "Abra VER RECEITA para consultar o medalhão do Pet Vault, também chamado Keeper's Locket. Fabrique o item e coloque-o na mão principal para registrar seu companheiro.",
+          "note": "A receita consultada é a que está carregada neste mundo."
+        },
+        {
+          "title": "3. Registre a criatura",
+          "body": "Com o medalhão na mão principal, mire no seu pet e use {use}. Aguarde a confirmação. Ao registrar, a criatura é guardada na coleção e desaparece do cenário: isso é o recolhimento esperado.",
+          "note": "Não é necessário agachar para esse registro no Pet Vault 1.8.0."
+        },
+        {
+          "title": "4. Consulte sua coleção",
+          "body": "Abra o Hub com {hub}, escolha Companheiros e depois Bestiário. Use Todos ou Pets e procure pelo nome. Selecione a criatura e confira seu estado antes de equipar.",
+          "note": "Se a lista estiver vazia, confira os filtros e a mensagem recebida no registro."
+        },
+        {
+          "title": "5. Prepare a invocação",
+          "body": "Mova o medalhão para o slot de colar do Curios, no inventário. Selecione o pet no Bestiário, clique EQUIPAR PET e depois INVOCAR. A próxima seção explica a diferença entre as ações.",
+          "note": "Equipar o medalhão e equipar o vínculo são duas etapas diferentes."
+        }
+      ]
+    },
+    {
+      "id": "register_mount",
+      "label": "Registrar montaria",
+      "title": "MONTARIAS NA COLEÇÃO",
+      "target": "BESTIARY",
+      "scene": "MOUNT",
+      "recipe": "pet_vault:pet_necklace",
+      "steps": [
+        {
+          "title": "1. Domestique sua montaria",
+          "body": "No exemplo vanilla, monte um cavalo com a mão vazia até ele aceitar você e mostrar corações. Cavalos SWEM e dragões usam as interações próprias de seus mods: confirme que a criatura pertence a você.",
+          "note": "A ilustração mostra um cavalo vanilla; não ensina a domesticação de todas as espécies."
+        },
+        {
+          "title": "2. Registre com o medalhão",
+          "body": "Desmonte, segure o Medalhão do Guardião na mão principal e use {use} sobre a montaria domesticada. Aguarde a confirmação. A montaria será guardada quando o registro for aceito.",
+          "note": "O registro depende de propriedade, compatibilidade da espécie e espaço na coleção."
+        },
+        {
+          "title": "3. Equipe e invoque",
+          "body": "Equipe o medalhão no colar do Curios. No Bestiário, filtre Montarias, selecione a criatura e clique EQUIPAR MONTARIA. Depois use INVOCAR para solicitar a montaria equipada.",
+          "note": "Sela, equipamento e pilotagem continuam seguindo as regras da espécie."
+        },
+        {
+          "title": "4. E o porquinho inicial?",
+          "body": "O kit inicial oferece um porco vanilla: use o ovo, coloque a sela com {use} e conduza com a vara com cenoura. Ele não entra automaticamente na coleção nem se torna um vínculo do Bestiário.",
+          "note": "Uma montaria vanilla pode funcionar no mundo sem ser um companheiro registrado."
+        }
+      ]
+    },
+    {
+      "id": "equip_summon",
+      "label": "Equipar / invocar",
+      "title": "COLEÇÃO, VÍNCULO E INVOCAÇÃO",
+      "target": "BESTIARY",
+      "scene": "SUMMON",
+      "recipe": "pet_vault:pet_necklace",
+      "steps": [
+        {
+          "title": "1. Registrar é guardar",
+          "body": "A coleção mantém os companheiros que você registrou. Ter uma criatura guardada não escolhe automaticamente seu pet ou sua montaria de vínculo.",
+          "note": "A coleção pertence ao jogador neste save."
+        },
+        {
+          "title": "2. Equipar escolhe o vínculo",
+          "body": "EQUIPAR PET ou EQUIPAR MONTARIA seleciona um vínculo de cada categoria. Os bônus aparecem em SEUS VÍNCULOS e dependem do estado do companheiro. Um vínculo elegível pode conceder bônus mesmo guardado.",
+          "note": "O X do vínculo desequipa; ele não apaga o companheiro da coleção."
+        },
+        {
+          "title": "3. Invocar traz ao mundo",
+          "body": "Com o medalhão equipado no Curios, clique INVOCAR. O pedido se aplica ao companheiro selecionado e equipado. O alfa permite um pet e uma montaria invocados ao mesmo tempo.",
+          "note": "Antes de trocar por outro da mesma categoria, recolha o atual."
+        },
+        {
+          "title": "4. Recolher devolve à coleção",
+          "body": "Selecione o companheiro invocado no Bestiário e use RECOLHER. Aguarde o tempo de espera caso a ação seja recusada. Use esse botão para guardar: clicar no invocado com o medalhão pode liberar seu registro.",
+          "note": "Não use LIBERAR na gestão nativa quando sua intenção for apenas recolher."
+        }
+      ]
+    },
+    {
+      "id": "food_recovery",
+      "label": "Fome / recuperação",
+      "title": "CUIDE DO SEU COMPANHEIRO",
+      "target": "BESTIARY",
+      "scene": "FOOD",
+      "recipe": "",
+      "steps": [
+        {
+          "title": "1. Consulte a ficha",
+          "body": "A ficha mostra vida registrada, fome e estado. Pets em atividade consomem fome; guardados ficam pausados. Montarias não usam a fome de pets. Fome zero suspende o vínculo e bloqueia nova invocação até alimentar.",
+          "note": "Vida, fome e recuperação são recursos diferentes."
+        },
+        {
+          "title": "2. Escolha a comida correta",
+          "body": "Passe o mouse sobre ALIMENTAR para consultar a comida do companheiro selecionado. Exemplos do alfa: lobo usa carnes cozidas, gato usa peixes, papagaio usa sementes e montarias usam vegetais aceitos.",
+          "note": "A comida de recuperação do Bestiário pode ser diferente da comida usada para domesticar."
+        },
+        {
+          "title": "3. Alimente pela coleção",
+          "body": "Recolha o companheiro, coloque comida compatível na mão principal e clique ALIMENTAR. Confira o custo exibido no botão. Se a vida já estiver cheia, um pet faminto ainda pode ser alimentado.",
+          "note": "O servidor verifica alimento, quantidade e estado antes de consumir."
+        },
+        {
+          "title": "4. Recupere um incapacitado",
+          "body": "Se a ficha indicar incapacitado e RECUPERAR estiver disponível, use a comida e a quantidade mostradas. Localização incerta exige localizar/diagnosticar a criatura; o botão não cria outra cópia para substituí-la.",
+          "note": "A recuperação disponível depende do estado preservado pela coleção e das regras do mundo."
+        }
+      ]
+    },
+    {
+      "id": "gear",
+      "label": "Evolução e runas",
+      "title": "A FORJA DO LEGADO",
+      "target": "FORGE",
+      "scene": "FORGE",
+      "recipe": "drakomanico_core:pedra_do_legado",
+      "steps": [
+        {
+          "title": "1. Evolua usando o equipamento",
+          "body": "Armas e armaduras elegíveis ganham XP em derrotas válidas de inimigos hostis. O nível do equipamento é separado do nível RPG e dos níveis de XP vanilla. Consulte o tooltip do item e sua prévia na Forja.",
+          "note": "No alfa, cada nível do equipamento requer 100 XP, até o nível 50."
+        },
+        {
+          "title": "2. Confira os custos",
+          "body": "Abra Ofício, depois Forja. Coloque o equipamento no espaço da esquerda e o material no da direita. O painel informa os requisitos da próxima raridade: nível do item, Pedras do Legado e níveis de XP vanilla.",
+          "note": "VER RECEITA abre a receita carregada da Pedra do Legado."
+        },
+        {
+          "title": "3. Imbua uma runa",
+          "body": "Use uma runa compatível no espaço de material e escolha IMBUIR RUNA. A operação custa uma runa e dois níveis de XP vanilla. Cada equipamento tem um encaixe neste alfa; imbuir substitui a runa anterior sem devolução.",
+          "note": "Brasa, Gelo e Guarda têm receitas consultáveis no Catálogo."
+        },
+        {
+          "title": "4. Retire seu equipamento",
+          "body": "Leia o resultado da operação e retire o equipamento da Forja. A prévia mostra o próprio item colocado no espaço. Raridade, nível, encantamentos e runa acompanham esse equipamento.",
+          "note": "Selecionar uma opção na interface não garante que os requisitos foram atendidos."
+        }
+      ]
+    },
+    {
+      "id": "starter",
+      "label": "Nome e kit inicial",
+      "title": "PREPARE SUA AVENTURA",
+      "target": "STARTER",
+      "scene": "STARTER",
+      "recipe": "",
+      "steps": [
+        {
+          "title": "1. Escolha seu nome",
+          "body": "Na chegada, escolha seu nome. Para revisar depois, abra Poderes, Legado e IDENTIDADE no Hub. Escolha um nome de 1 a 24 caracteres e salve. Nomear o personagem preserva seus equipamentos, nível e vínculos neste mundo.",
+          "note": "O protótipo mantém um personagem por jogador/save, sem customização de aparência."
+        },
+        {
+          "title": "2. Escolha sua preparação",
+          "body": "Abra EQUIPAMENTO INICIAL. Compare espada longa, machado grande ou bastão com arco. Os kits usam armas básicas do Weapons of Miracles e incluem armadura de ferro, suprimentos e o conjunto do porquinho vanilla.",
+          "note": "Escolher um kit não define sua classe RPG."
+        },
+        {
+          "title": "3. Receba uma única vez",
+          "body": "Deixe espaço na bolsa e confirme RECEBER ESTE KIT. Se já recebeu neste mundo, o aviso continuará aparecendo após reentrar. Trocar o nome não libera outro kit.",
+          "note": "Equipamentos que você já usa são preservados; confira os espaços disponíveis."
+        }
+      ]
+    },
+    {
+      "id": "atlas_recipes",
+      "label": "Mapa e receitas",
+      "title": "EXPLORE E DESCUBRA RECEITAS",
+      "target": "CATALOG",
+      "scene": "ATLAS",
+      "recipe": "minecraft:crafting_table",
+      "steps": [
+        {
+          "title": "1. Conheça o Atlas",
+          "body": "Abra Mundo e Mapa. Os filtros de núcleo organizam pontos de interesse por progressão recomendada. Áreas escuras podem ser terreno ainda não registrado na cartografia; trocar o núcleo não revela todo o mundo.",
+          "note": "As descobertas do seu mapa não precisam estar salvas no mapa de outro jogador."
+        },
+        {
+          "title": "2. Marque um destino",
+          "body": "Selecione um ponto para consultar posição e distância. Você também pode nomear e marcar sua posição atual. O traço de orientação é uma linha reta: adapte seu caminho a rios, cavernas e obstáculos.",
+          "note": "O marcador do jogador indica para onde você está olhando."
+        },
+        {
+          "title": "3. Consulte itens e receitas",
+          "body": "Abra Ofício e Catálogo. Busque por nome ou mod e use os filtros Armas, Armaduras ou blocos. Selecione o item e ABRIR RECEITUÁRIO. Estações especiais continuam com os detalhes no JEI.",
+          "note": "Passe o mouse no ingrediente para pausar as alternativas e ler o item."
+        }
+      ]
+    },
+    {
+      "id": "legacy",
+      "label": "Poderes / atributos",
+      "title": "CONSTRUA SEU LEGADO",
+      "target": "LEGACY",
+      "scene": "LEGACY",
+      "recipe": "",
+      "steps": [
+        {
+          "title": "1. Entenda os atributos",
+          "body": "Em Poderes e Legado, clique no i ao lado de Vitalidade, Força, Destreza ou Espírito. O modal explica o efeito atual, o próximo ponto e seu custo antes de evoluir.",
+          "note": "Pontos do Legado e pontos de técnicas não são a mesma reserva."
+        },
+        {
+          "title": "2. Escolha um caminho com atenção",
+          "body": "Vanguarda, Arcanista e Errante são caminhos de especialização. Leia a confirmação: a escolha é permanente pelas regras normais do personagem. O kit inicial não escolhe esse caminho por você.",
+          "note": "O nome do personagem pode mudar sem redefinir a especialização."
+        },
+        {
+          "title": "3. Consulte os sistemas integrados",
+          "body": "Combate mostra técnicas dos sistemas instalados. Magias depende do grimório e das magias reais equipadas. Selecionar uma categoria não concede habilidades nem cria magias que você ainda não possui.",
+          "note": "Use CONTROLES para consultar teclas, compartilhamentos e conflitos."
+        }
+      ]
+    },
+    {
+      "id": "bestiary_help",
+      "label": "Dúvidas comuns",
+      "title": "AJUDA DO BESTIÁRIO",
+      "target": "BESTIARY",
+      "scene": "HELP",
+      "recipe": "pet_vault:pet_necklace",
+      "steps": [
+        {
+          "title": "A criatura não apareceu",
+          "body": "Confira a mensagem do registro, o dono da criatura, o espaço na coleção e os filtros da lista. Nem todo mob pode ser registrado. Use um lobo domesticado ou cavalo vanilla domado como referência inicial.",
+          "note": "SWEM e dragões exigem as interações de propriedade e equipamento de suas espécies."
+        },
+        {
+          "title": "A gestão nativa está desabilitada",
+          "body": "Confira se o Medalhão do Guardião está equipado no colar do Curios. No perfil do laboratório, apenas carregá-lo na bolsa não basta para abrir a gestão de invocação.",
+          "note": "O slot de equipamento precisa aceitar o próprio medalhão do Pet Vault."
+        },
+        {
+          "title": "O companheiro não foi invocado",
+          "body": "Equipe o vínculo correto, recolha outro da mesma categoria e espere o cooldown. Confira fome, vida, estado e espaço livre. Dragões Saint's não podem ser invocados na Ruptura Carmesim pelas regras do alfa.",
+          "note": "INVOCAR EQUIPADO abre a gestão nativa; confirme nela o companheiro escolhido."
+        },
+        {
+          "title": "Como tiro da coleção?",
+          "body": "RECOLHER guarda o companheiro. O X de SEUS VÍNCULOS apenas desequipa. LIBERAR na gestão nativa remove o registro da coleção; use essa opção somente quando for essa a sua intenção.",
+          "note": "Clicar em um companheiro invocado com o medalhão também pode liberar o registro."
+        }
+      ]
+    }
+  ]
+}

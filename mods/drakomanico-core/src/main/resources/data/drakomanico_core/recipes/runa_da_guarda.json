@@ -1,0 +1,23 @@
+{
+  "key": {
+    "B": {
+      "item": "minecraft:obsidian"
+    },
+    "C": {
+      "item": "drakomanico_core:pedra_do_legado"
+    },
+    "A": {
+      "item": "minecraft:iron_ingot"
+    }
+  },
+  "result": {
+    "count": 1,
+    "item": "drakomanico_core:runa_da_guarda"
+  },
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " A ",
+    "BCB",
+    " A "
+  ]
+}

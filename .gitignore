@@ -1,0 +1,56 @@
+# Dados locais e relatórios que podem conter caminhos privados
+/local/
+/reports/
+/backups/
+/DRAKOMANICO_LUNA_CONTEXT/
+/alfa/
+/exports/
+/assets/references/
+/assets/skins/
+**/evidence/
+**/screenshots/
+
+# Jogo e launcher
+/.minecraft/
+/instances/
+/server/
+**/saves/
+**/logs/
+**/crash-reports/
+**/usercache.json
+**/usernamecache.json
+**/launcher_accounts.json
+**/launcher_profiles.json
+**/options.txt
+**/servers.dat*
+**/eula.txt
+*.jar
+*.zip
+*.log
+**/__pycache__/
+*.pyc
+
+# Segredos
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Ferramentas de desenvolvimento
+/devkit/tools/
+/devkit/python/
+/devkit/checks/
+.gradle/
+**/build/
+**/run/
+.idea/
+*.iml
+.vscode/
+Thumbs.db
+desktop.ini
+
+# Referências originais do usuário permanecem locais; guia e manifesto são versionáveis.
+/assets/branding/references/user-2026-11-24/*
+!/assets/branding/references/user-2026-11-24/manifest.json
+!/assets/branding/references/user-2026-11-24/DIRECAO.txt

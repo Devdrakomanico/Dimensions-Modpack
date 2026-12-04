@@ -1,0 +1,19 @@
+{
+  "structures": [
+    {
+      "structure": "saintsdragons:ignivorus_roost",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 90,
+    "separation": 30,
+    "spread_type": "linear",
+    "salt": 14739282,
+    "exclusion_zone": {
+      "other_set": "dungeons_arise:major_structures",
+      "chunk_count": 8
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "minecraft": "1.20.1",
+  "forge": "47.4.28",
+  "selectionReason": "Official recommended release checked on 2026-11-24; satisfies patches requiring >=47.4.20; experimental line only",
+  "source": "https://maven.minecraftforge.net/net/minecraftforge/forge/1.20.1-47.4.28/forge-1.20.1-47.4.28-installer.jar",
+  "publisherSHA1": "585dd6071897becaed3b09bff4c3d9559e0cbc75",
+  "publisherHashMatched": true,
+  "sha256": "d615397a6b2f1e99d4b454e2db2b4ca2e94be91d5e0243c8c7e023d965db39e7",
+  "installed": true,
+  "runtimeTested": false
+}

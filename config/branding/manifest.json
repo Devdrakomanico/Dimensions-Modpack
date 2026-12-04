@@ -1,0 +1,26 @@
+{
+  "reviewedOn": "2026-11-24",
+  "mode": "built-in-image_gen",
+  "artDirection": "provisional-user-review-pending",
+  "animated": false,
+  "assets": [
+    {
+      "file": "drakomanico-intro-v1.png",
+      "sha256": "e808aee90c99bdc8208b7c2618283689b864c7ced3f9d74c0b7070f22c428df1",
+      "size": 2013287
+    },
+    {
+      "file": "drakomanico-menus-v1.png",
+      "sha256": "cb27e0820d2643c5b9d74c75801d1e0ad5b1ced92b3f3faaec2f344bc554ed70",
+      "size": 1711807
+    },
+    {
+      "file": "drakomanico-thumb-v1.png",
+      "sha256": "1c160a3bfafa385ac409bf0ab8b48f6111bdafba3d885a90a8eca66fb0d08e2f",
+      "size": 2540485
+    }
+  ],
+  "promptSet": "assets/branding/v1/GENERATION.txt",
+  "application": "config/branding/fancymenu",
+  "personalSavesChanged": false
+}

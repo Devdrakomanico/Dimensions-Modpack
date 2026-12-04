@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#drako_worlds:souls",
+  "features": "slu:sealstone_world_gen_3",
+  "step": "surface_structures"
+}

@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "drakomanico_core:pedra_do_legado"
+  },
+  "base": {
+    "item": "ef_weapon_extended:iron_knuckles"
+  },
+  "addition": {
+    "item": "minecraft:gold_ingot"
+  },
+  "result": {
+    "item": "ef_weapon_extended:gold_knuckles"
+  }
+}

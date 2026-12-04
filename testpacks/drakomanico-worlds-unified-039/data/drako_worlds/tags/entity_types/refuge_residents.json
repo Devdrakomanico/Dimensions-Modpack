@@ -1,0 +1,16 @@
+{
+  "replace": true,
+  "values": [
+    "minecraft:pig",
+    "minecraft:chicken",
+    "minecraft:cow",
+    "minecraft:sheep",
+    "minecraft:rabbit",
+    "minecraft:horse",
+    "minecraft:donkey",
+    "minecraft:mule",
+    "minecraft:cat",
+    "minecraft:wolf",
+    "minecraft:parrot"
+  ]
+}

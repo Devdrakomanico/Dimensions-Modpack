@@ -1,0 +1,459 @@
+{
+  "schema": 1,
+  "status": "authoring-proposal-not-runtime",
+  "runtimeEnabled": false,
+  "id": "fortaleza_dos_quatro_selos",
+  "name": "Fortaleza dos Quatro Selos",
+  "footprint": [
+    96,
+    24,
+    96
+  ],
+  "placement": {
+    "dimension": null,
+    "origin": null,
+    "policy": "New disposable lab only; no worldgen deployment in this proposal"
+  },
+  "players": {
+    "min": 1,
+    "max": 4,
+    "concurrentRuns": 1
+  },
+  "seals": {
+    "correntes": "damaged",
+    "runas": "damaged",
+    "luz": "intact",
+    "peso": "intact"
+  },
+  "rooms": [
+    {
+      "id": "entrada",
+      "label": "Entrada e pátio",
+      "bounds": {
+        "min": [
+          36,
+          0,
+          80
+        ],
+        "max": [
+          59,
+          15,
+          95
+        ]
+      }
+    },
+    {
+      "id": "hall",
+      "label": "Hall dos quatro selos",
+      "bounds": {
+        "min": [
+          32,
+          0,
+          40
+        ],
+        "max": [
+          63,
+          17,
+          63
+        ]
+      }
+    },
+    {
+      "id": "correntes",
+      "label": "Ala das Correntes",
+      "bounds": {
+        "min": [
+          0,
+          0,
+          32
+        ],
+        "max": [
+          23,
+          13,
+          63
+        ]
+      }
+    },
+    {
+      "id": "runas",
+      "label": "Ala das Runas",
+      "bounds": {
+        "min": [
+          72,
+          0,
+          32
+        ],
+        "max": [
+          95,
+          13,
+          63
+        ]
+      }
+    },
+    {
+      "id": "arena",
+      "label": "Santuário e arena",
+      "bounds": {
+        "min": [
+          28,
+          0,
+          0
+        ],
+        "max": [
+          67,
+          20,
+          31
+        ]
+      }
+    }
+  ],
+  "corridors": [
+    {
+      "id": "entrada_hall",
+      "rooms": [
+        "entrada",
+        "hall"
+      ],
+      "bounds": {
+        "min": [
+          44,
+          0,
+          64
+        ],
+        "max": [
+          51,
+          9,
+          79
+        ]
+      }
+    },
+    {
+      "id": "hall_correntes",
+      "rooms": [
+        "hall",
+        "correntes"
+      ],
+      "bounds": {
+        "min": [
+          24,
+          0,
+          46
+        ],
+        "max": [
+          31,
+          9,
+          53
+        ]
+      }
+    },
+    {
+      "id": "hall_runas",
+      "rooms": [
+        "hall",
+        "runas"
+      ],
+      "bounds": {
+        "min": [
+          64,
+          0,
+          46
+        ],
+        "max": [
+          71,
+          9,
+          53
+        ]
+      }
+    },
+    {
+      "id": "hall_arena",
+      "rooms": [
+        "hall",
+        "arena"
+      ],
+      "bounds": {
+        "min": [
+          44,
+          0,
+          32
+        ],
+        "max": [
+          51,
+          9,
+          39
+        ]
+      }
+    }
+  ],
+  "puzzles": [
+    {
+      "id": "sequencia_correntes",
+      "room": "correntes",
+      "mechanism": "ordered_inputs",
+      "solution": [
+        "menor",
+        "media",
+        "maior"
+      ],
+      "clue": "A menor desperta a seguinte; a mais pesada fecha o pacto.",
+      "inputs": [
+        {
+          "id": "menor",
+          "at": [
+            6,
+            1,
+            42
+          ],
+          "label": "Corrente de um elo"
+        },
+        {
+          "id": "media",
+          "at": [
+            6,
+            1,
+            48
+          ],
+          "label": "Corrente de dois elos"
+        },
+        {
+          "id": "maior",
+          "at": [
+            6,
+            1,
+            56
+          ],
+          "label": "Corrente de três elos"
+        }
+      ],
+      "onMistake": "reset_sequence_only",
+      "restoresSeal": "correntes",
+      "sealAt": [
+        1,
+        1,
+        48
+      ]
+    },
+    {
+      "id": "sequencia_runas",
+      "room": "runas",
+      "mechanism": "ordered_inputs",
+      "solution": [
+        "sol",
+        "chama",
+        "olho"
+      ],
+      "clue": "Sob o Sol, a Chama desperta. O Olho testemunha por último.",
+      "inputs": [
+        {
+          "id": "sol",
+          "at": [
+            86,
+            1,
+            42
+          ],
+          "label": "Sol"
+        },
+        {
+          "id": "chama",
+          "at": [
+            86,
+            1,
+            48
+          ],
+          "label": "Chama"
+        },
+        {
+          "id": "olho",
+          "at": [
+            86,
+            1,
+            58
+          ],
+          "label": "Olho"
+        }
+      ],
+      "onMistake": "reset_sequence_only",
+      "restoresSeal": "runas",
+      "sealAt": [
+        93,
+        1,
+        48
+      ]
+    }
+  ],
+  "encounters": [
+    {
+      "id": "guardas_correntes",
+      "room": "correntes",
+      "trigger": "first_authorized_entry",
+      "entities": [
+        {
+          "type": "minecraft:husk",
+          "at": [
+            14,
+            1,
+            40
+          ]
+        },
+        {
+          "type": "minecraft:husk",
+          "at": [
+            14,
+            1,
+            56
+          ]
+        },
+        {
+          "type": "minecraft:skeleton",
+          "at": [
+            20,
+            1,
+            48
+          ]
+        }
+      ],
+      "repeatOnPuzzleError": false
+    },
+    {
+      "id": "guardas_runas",
+      "room": "runas",
+      "trigger": "first_authorized_entry",
+      "entities": [
+        {
+          "type": "minecraft:husk",
+          "at": [
+            76,
+            1,
+            40
+          ]
+        },
+        {
+          "type": "minecraft:husk",
+          "at": [
+            76,
+            1,
+            56
+          ]
+        },
+        {
+          "type": "minecraft:skeleton",
+          "at": [
+            82,
+            1,
+            44
+          ]
+        },
+        {
+          "type": "minecraft:skeleton",
+          "at": [
+            82,
+            1,
+            52
+          ]
+        }
+      ],
+      "repeatOnPuzzleError": false
+    }
+  ],
+  "doors": [
+    {
+      "id": "relicario_correntes",
+      "room": "correntes",
+      "bounds": {
+        "min": [
+          3,
+          1,
+          46
+        ],
+        "max": [
+          3,
+          4,
+          49
+        ]
+      },
+      "requires": {
+        "puzzles": [
+          "sequencia_correntes"
+        ],
+        "encounters": [
+          "guardas_correntes"
+        ]
+      }
+    },
+    {
+      "id": "relicario_runas",
+      "room": "runas",
+      "bounds": {
+        "min": [
+          90,
+          1,
+          46
+        ],
+        "max": [
+          90,
+          4,
+          49
+        ]
+      },
+      "requires": {
+        "puzzles": [
+          "sequencia_runas"
+        ],
+        "encounters": [
+          "guardas_runas"
+        ]
+      }
+    },
+    {
+      "id": "portao_santuario",
+      "room": "hall_arena",
+      "bounds": {
+        "min": [
+          44,
+          1,
+          32
+        ],
+        "max": [
+          51,
+          5,
+          32
+        ]
+      },
+      "requires": {
+        "seals": {
+          "correntes": "restored",
+          "runas": "restored",
+          "luz": "intact",
+          "peso": "intact"
+        }
+      }
+    }
+  ],
+  "boss": {
+    "room": "arena",
+    "at": [
+      48,
+      1,
+      16
+    ],
+    "candidate": "mowziesmobs:ferrous_wroughtnaut",
+    "modJarObserved": "mowziesmobs-1.8.2.jar",
+    "runtimeValidated": false,
+    "requiresDoor": "portao_santuario",
+    "trigger": "party_confirmation_after_seals",
+    "authoredBossImplemented": false
+  },
+  "rewardProposal": {
+    "completionXp": 80,
+    "balanceValidated": false,
+    "personalItemClaimImplemented": false,
+    "nativeBossLoot": "Preserve native world/mod rules; do not duplicate through completion UI"
+  },
+  "limitsProposed": {
+    "maxMobsPerEncounter": 4,
+    "maxMobsPerRun": 8,
+    "bosses": 1,
+    "alwaysForceAllChunks": false
+  },
+  "source": "docs/dungeons/FORTALEZA_DOS_QUATRO_SELOS_VISAO_ORIGINAL.txt"
+}

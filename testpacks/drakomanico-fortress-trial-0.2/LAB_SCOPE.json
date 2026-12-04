@@ -1,0 +1,31 @@
+{
+  "scope": "Disposable flat laboratory only; no Core change, no production deployment",
+  "datapack": "drakomanico-fortress-lab",
+  "floorY": 64,
+  "origin": [
+    0,
+    64,
+    0
+  ],
+  "spawn": [
+    48,
+    65,
+    108
+  ],
+  "rooms": 5,
+  "corridors": 4,
+  "finalCompletionRewardEnabled": false,
+  "bossCandidate": "mowziesmobs:ferrous_wroughtnaut",
+  "nativeDeathsRequired": true,
+  "maxEncounterEnemies": 7,
+  "maxBosses": 1,
+  "sharedProgress": "world scoreboard; not separate parties",
+  "runtimeTicks": "5 tick interval; region occupants + up to 8 tagged mobs",
+  "constraints": [
+    "No general anti-cheat or regional spell protection",
+    "No multi-run reset command shipped; new disposable world for rerun",
+    "No production worldgen deployment",
+    "Mob disappearance/unload does not count as death",
+    "Boss compatibility and solo/LAN balance need human playtest"
+  ]
+}

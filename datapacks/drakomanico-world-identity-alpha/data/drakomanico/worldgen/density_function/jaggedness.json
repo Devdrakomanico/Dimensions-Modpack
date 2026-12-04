@@ -1,0 +1,5 @@
+{
+  "type": "minecraft:mul",
+  "argument1": "minecraft:overworld/jaggedness",
+  "argument2": "drakomanico:relief_retention"
+}

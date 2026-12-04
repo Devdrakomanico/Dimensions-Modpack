@@ -1,0 +1,12 @@
+{
+  "instance": "Drakomanico DEV - Movimento Oficial",
+  "parcoolVersion": "3.4.3.3",
+  "reason": "Separate parkour's independent Default stamina from Ares combat vigor without changing mechanics.",
+  "values": {
+    "stamina_hud_type": "Normal",
+    "align_h_s_hud": "Left",
+    "align_v_s_hud": "Bottom",
+    "offset_h_stamina_hud": 3,
+    "offset_v_stamina_hud": 3
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "generator": "built-in image_gen; no CLI/API key",
+  "briefings": {
+    "portal-master.png": "Create a production-ready widescreen 16:9 background painting for DIMENSIONAL — Crônicas da Ruptura, a Minecraft voxel dark fantasy action RPG. New illustration, no text, no interface or foreground characters. Obsidian cathedral arches, aged gold, crimson dragon banners; monumental violet-crimson dimensional gateway at the right revealing floating ruined castles and broken worlds. Keep the left third dark and quiet for real menu controls, bottom15percent calm. Voxel geometry, pixel-painted surfaces, no photorealism or anime portrait.",
+    "refuge-master.png": "One widescreen16:9 Minecraft voxel environment illustration for Refúgio. Broad almost perfectly flat green grass plain ready to build, calm dusk, delicate golden-violet horizon, tiny restrained gateway far away. No mountains, existing houses, characters, hostile creatures, UI or text. Soft light, voxel/pixel-painted material style.",
+    "souls-master.png": "One widescreen16:9 Minecraft voxel gothic Souls environment illustration. Gentle rolling woodland/moorland, mist, ruined dark stone fortress distant, ancient blocky trees, damp grass and stone path. Desaturated greens, charcoal, restrained crimson and torchlight. No giant mountains, characters, UI, text or photorealism. Clear readable silhouette."
+  },
+  "role": "menu/loading background and explicitly illustrative previews",
+  "referenceDirection": "Luna Escola de Direção Artística01/12/2026",
+  "gifSource": "Existing Luna portal_de_pedra.gif;16frames, not generated character animation",
+  "gameplayEvidence": "Fortaleza aerial-blockout and Carmesim rifts-arena historical captures retained separately"
+}

@@ -1,0 +1,12 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": [
+    "drako_worlds:souls_moors"
+  ],
+  "spawners": {
+    "type": "wom:lycanth",
+    "weight": 2,
+    "minCount": 1,
+    "maxCount": 1
+  }
+}

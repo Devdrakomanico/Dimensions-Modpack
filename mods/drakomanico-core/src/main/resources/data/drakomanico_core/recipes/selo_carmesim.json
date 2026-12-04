@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    " P ",
+    "PAP",
+    " R "
+  ],
+  "key": {
+    "P": {
+      "item": "minecraft:deepslate_bricks"
+    },
+    "A": {
+      "item": "minecraft:amethyst_shard"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    }
+  },
+  "result": {
+    "item": "drakomanico_core:selo_carmesim"
+  }
+}

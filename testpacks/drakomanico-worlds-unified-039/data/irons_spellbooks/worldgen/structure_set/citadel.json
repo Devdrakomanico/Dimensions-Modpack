@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "irons_spellbooks:citadel",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "salt": 199995600,
+    "spacing": 115,
+    "separation": 92,
+    "type": "minecraft:random_spread"
+  }
+}

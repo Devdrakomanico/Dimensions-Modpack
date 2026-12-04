@@ -1,0 +1,3 @@
+LAB ONLY: static boxing for four Knuckles Extended items. Requires unmodified Knuckles Extended1.0.0, Zenith Arts0.1.1 and Epic Fight20.14.17. References registered animations only; contains no third-party textures/models/animations. Item identity/base stats and capability attributes retained. Does not enforce learned Fighting Style; do not enable in public progression. Remove only this pack to restore native fist mapping. Not human animation/damage/LAN validation.
+
+Credits: Knuckles Extended by Edemstreij; Zenith Arts by HanHoYoung/sho09; Epic Fight by Yesman and team. All external files remain in their original mods. This patch grants no permission to redistribute their code or assets.

@@ -1,0 +1,19 @@
+{
+  "replace": true,
+  "values": [
+    "mowziesmobs:ferrous_wroughtnaut",
+    "wom:hollow",
+    "wom:lycanth",
+    "irons_spellbooks:dead_king",
+    "irons_spellbooks:catacombs_zombie",
+    "irons_spellbooks:necromancer",
+    "irons_spellbooks:spectral_steed",
+    "irons_spellbooks:summoned_zombie",
+    "irons_spellbooks:summoned_skeleton",
+    "irons_spellbooks:summoned_vex",
+    "irons_spellbooks:summoned_polar_bear",
+    "irons_spellbooks:summoned_sword",
+    "irons_spellbooks:summoned_claymore",
+    "irons_spellbooks:summoned_rapier"
+  ]
+}

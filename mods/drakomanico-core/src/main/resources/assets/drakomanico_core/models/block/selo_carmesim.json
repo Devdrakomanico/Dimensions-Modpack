@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "top": "minecraft:block/chiseled_deepslate",
+    "front": "drakomanico_core:block/selo_carmesim",
+    "side": "minecraft:block/polished_blackstone_bricks"
+  }
+}

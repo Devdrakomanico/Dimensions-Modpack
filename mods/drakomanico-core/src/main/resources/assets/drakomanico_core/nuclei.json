@@ -1,0 +1,741 @@
+{
+  "schema": 1,
+  "nuclei": [
+    {
+      "id": "brasas",
+      "order": 1,
+      "name": "Núcleo I — Brasas do Legado",
+      "minLevel": 1,
+      "maxLevel": 9
+    },
+    {
+      "id": "fronteira",
+      "order": 2,
+      "name": "Núcleo II — Fronteira Selvagem",
+      "minLevel": 10,
+      "maxLevel": 24
+    },
+    {
+      "id": "ruinas",
+      "order": 3,
+      "name": "Núcleo III — Ruínas da Ruptura",
+      "minLevel": 25,
+      "maxLevel": 44
+    },
+    {
+      "id": "dominios",
+      "order": 4,
+      "name": "Núcleo IV — Domínios Ancestrais",
+      "minLevel": 45,
+      "maxLevel": 69
+    },
+    {
+      "id": "cataclismo",
+      "order": 5,
+      "name": "Núcleo V — Cataclismo Dracônico",
+      "minLevel": 70,
+      "maxLevel": 100
+    }
+  ],
+  "routes": [
+    {
+      "structure": "ascended_arts:grave_of_regret",
+      "nucleus": "dominios",
+      "branch": "arcana"
+    },
+    {
+      "structure": "ascended_arts:plum_blossom_shrine",
+      "nucleus": "dominios",
+      "branch": "arcana"
+    },
+    {
+      "structure": "betterdeserttemples:desert_temple",
+      "nucleus": "ruinas",
+      "branch": "terrestre"
+    },
+    {
+      "structure": "betterdungeons:skeleton_dungeon",
+      "nucleus": "fronteira",
+      "branch": "subterranea"
+    },
+    {
+      "structure": "betterdungeons:small_dungeon",
+      "nucleus": "fronteira",
+      "branch": "subterranea"
+    },
+    {
+      "structure": "betterdungeons:small_nether_dungeon",
+      "nucleus": "dominios",
+      "branch": "subterranea"
+    },
+    {
+      "structure": "betterdungeons:spider_dungeon",
+      "nucleus": "fronteira",
+      "branch": "subterranea"
+    },
+    {
+      "structure": "betterdungeons:zombie_dungeon",
+      "nucleus": "fronteira",
+      "branch": "subterranea"
+    },
+    {
+      "structure": "betterfortresses:fortress",
+      "nucleus": "dominios",
+      "branch": "terrestre"
+    },
+    {
+      "structure": "betterjungletemples:jungle_temple",
+      "nucleus": "ruinas",
+      "branch": "terrestre"
+    },
+    {
+      "structure": "bettermineshafts:mineshaft_acacia",
+      "nucleus": "fronteira",
+      "branch": "subterranea"
+    },
+    {
+      "structure": "bettermineshafts:mineshaft_desert",
+      "nucleus": "fronteira",
+      "branch": "subterranea"
+    },
+    {
+      "structure": "bettermineshafts:mineshaft_dripstone",
+      "nucleus": "fronteira",
+      "branch": "subterranea"
+    },
+    {
+      "structure": "bettermineshafts:mineshaft_ice",
+      "nucleus": "fronteira",
+      "branch": "subterranea"
+    },
+    {
+      "structure": "bettermineshafts:mineshaft_jungle",
+      "nucleus": "fronteira",
+      "branch": "subterranea"
+    },
+    {
+      "structure": "bettermineshafts:mineshaft_lush",
+      "nucleus": "fronteira",
+      "branch": "subterranea"
+    },
+    {
+      "structure": "bettermineshafts:mineshaft_mesa",
+      "nucleus": "fronteira",
+      "branch": "subterranea"
+    },
+    {
+      "structure": "bettermineshafts:mineshaft_mushroom",
+      "nucleus": "fronteira",
+      "branch": "subterranea"
+    },
+    {
+      "structure": "bettermineshafts:mineshaft_oak",
+      "nucleus": "fronteira",
+      "branch": "subterranea"
+    },
+    {
+      "structure": "bettermineshafts:mineshaft_overgrown",
+      "nucleus": "fronteira",
+      "branch": "subterranea"
+    },
+    {
+      "structure": "bettermineshafts:mineshaft_red_desert",
+      "nucleus": "fronteira",
+      "branch": "subterranea"
+    },
+    {
+      "structure": "bettermineshafts:mineshaft_spruce",
+      "nucleus": "fronteira",
+      "branch": "subterranea"
+    },
+    {
+      "structure": "bettermineshafts:mineshaft_spruce_snowy",
+      "nucleus": "fronteira",
+      "branch": "subterranea"
+    },
+    {
+      "structure": "betteroceanmonuments:ocean_monument",
+      "nucleus": "dominios",
+      "branch": "maritima"
+    },
+    {
+      "structure": "betterstrongholds:stronghold",
+      "nucleus": "dominios",
+      "branch": "subterranea"
+    },
+    {
+      "structure": "betterwitchhuts:witch_circle",
+      "nucleus": "ruinas",
+      "branch": "arcana"
+    },
+    {
+      "structure": "betterwitchhuts:witch_hut",
+      "nucleus": "ruinas",
+      "branch": "arcana"
+    },
+    {
+      "structure": "block_factorys_bosses:dragon_tower",
+      "nucleus": "dominios",
+      "branch": "terrestre"
+    },
+    {
+      "structure": "block_factorys_bosses:kraken_ship",
+      "nucleus": "dominios",
+      "branch": "maritima"
+    },
+    {
+      "structure": "block_factorys_bosses:sandworm_nest",
+      "nucleus": "dominios",
+      "branch": "terrestre"
+    },
+    {
+      "structure": "block_factorys_bosses:underworld_arena",
+      "nucleus": "dominios",
+      "branch": "terrestre"
+    },
+    {
+      "structure": "block_factorys_bosses:yeti_hideout",
+      "nucleus": "dominios",
+      "branch": "terrestre"
+    },
+    {
+      "structure": "cataclysm:abandoned_spire",
+      "nucleus": "cataclismo",
+      "branch": "terrestre"
+    },
+    {
+      "structure": "cataclysm:abandoned_temple",
+      "nucleus": "cataclismo",
+      "branch": "terrestre"
+    },
+    {
+      "structure": "cataclysm:abandoned_village",
+      "nucleus": "cataclismo",
+      "branch": "terrestre"
+    },
+    {
+      "structure": "cataclysm:acropolis",
+      "nucleus": "cataclismo",
+      "branch": "terrestre"
+    },
+    {
+      "structure": "cataclysm:amethyst_nest",
+      "nucleus": "cataclismo",
+      "branch": "terrestre"
+    },
+    {
+      "structure": "cataclysm:ancient_factory",
+      "nucleus": "cataclismo",
+      "branch": "terrestre"
+    },
+    {
+      "structure": "cataclysm:burning_arena",
+      "nucleus": "cataclismo",
+      "branch": "terrestre"
+    },
+    {
+      "structure": "cataclysm:cursed_pyramid",
+      "nucleus": "cataclismo",
+      "branch": "terrestre"
+    },
+    {
+      "structure": "cataclysm:desert_occupied_village",
+      "nucleus": "cataclismo",
+      "branch": "terrestre"
+    },
+    {
+      "structure": "cataclysm:desert_site",
+      "nucleus": "cataclismo",
+      "branch": "terrestre"
+    },
+    {
+      "structure": "cataclysm:frosted_prison",
+      "nucleus": "cataclismo",
+      "branch": "terrestre"
+    },
+    {
+      "structure": "cataclysm:ruined_citadel",
+      "nucleus": "cataclismo",
+      "branch": "terrestre"
+    },
+    {
+      "structure": "cataclysm:soul_black_smith",
+      "nucleus": "cataclismo",
+      "branch": "terrestre"
+    },
+    {
+      "structure": "cataclysm:sunken_city",
+      "nucleus": "cataclismo",
+      "branch": "maritima"
+    },
+    {
+      "structure": "dungeons_arise_seven_seas:corsair_corvette",
+      "nucleus": "ruinas",
+      "branch": "maritima"
+    },
+    {
+      "structure": "dungeons_arise_seven_seas:pirate_junk",
+      "nucleus": "ruinas",
+      "branch": "maritima"
+    },
+    {
+      "structure": "dungeons_arise_seven_seas:small_yacht",
+      "nucleus": "fronteira",
+      "branch": "maritima"
+    },
+    {
+      "structure": "dungeons_arise_seven_seas:unicorn_galleon",
+      "nucleus": "ruinas",
+      "branch": "maritima"
+    },
+    {
+      "structure": "dungeons_arise_seven_seas:victory_frigate",
+      "nucleus": "dominios",
+      "branch": "maritima"
+    },
+    {
+      "structure": "dungeons_arise:abandoned_temple",
+      "nucleus": "ruinas",
+      "branch": "terrestre"
+    },
+    {
+      "structure": "dungeons_arise:aviary",
+      "nucleus": "ruinas",
+      "branch": "aerea"
+    },
+    {
+      "structure": "dungeons_arise:bandit_towers",
+      "nucleus": "ruinas",
+      "branch": "terrestre"
+    },
+    {
+      "structure": "dungeons_arise:bandit_village",
+      "nucleus": "fronteira",
+      "branch": "terrestre"
+    },
+    {
+      "structure": "dungeons_arise:bathhouse",
+      "nucleus": "ruinas",
+      "branch": "terrestre"
+    },
+    {
+      "structure": "dungeons_arise:ceryneian_hind",
+      "nucleus": "ruinas",
+      "branch": "terrestre"
+    },
+    {
+      "structure": "dungeons_arise:coliseum",
+      "nucleus": "dominios",
+      "branch": "terrestre"
+    },
+    {
+      "structure": "dungeons_arise:fishing_hut",
+      "nucleus": "brasas",
+      "branch": "terrestre"
+    },
+    {
+      "structure": "dungeons_arise:foundry",
+      "nucleus": "dominios",
+      "branch": "terrestre"
+    },
+    {
+      "structure": "dungeons_arise:giant_mushroom",
+      "nucleus": "ruinas",
+      "branch": "terrestre"
+    },
+    {
+      "structure": "dungeons_arise:greenwood_pub",
+      "nucleus": "fronteira",
+      "branch": "terrestre"
+    },
+    {
+      "structure": "dungeons_arise:heavenly_challenger",
+      "nucleus": "cataclismo",
+      "branch": "aerea"
+    },
+    {
+      "structure": "dungeons_arise:heavenly_conqueror",
+      "nucleus": "cataclismo",
+      "branch": "aerea"
+    },
+    {
+      "structure": "dungeons_arise:heavenly_rider",
+      "nucleus": "ruinas",
+      "branch": "aerea"
+    },
+    {
+      "structure": "dungeons_arise:illager_campsite",
+      "nucleus": "fronteira",
+      "branch": "terrestre"
+    },
+    {
+      "structure": "dungeons_arise:illager_corsair",
+      "nucleus": "ruinas",
+      "branch": "maritima"
+    },
+    {
+      "structure": "dungeons_arise:illager_fort",
+      "nucleus": "ruinas",
+      "branch": "terrestre"
+    },
+    {
+      "structure": "dungeons_arise:illager_galley",
+      "nucleus": "ruinas",
+      "branch": "maritima"
+    },
+    {
+      "structure": "dungeons_arise:illager_windmill",
+      "nucleus": "ruinas",
+      "branch": "terrestre"
+    },
+    {
+      "structure": "dungeons_arise:infested_temple",
+      "nucleus": "ruinas",
+      "branch": "terrestre"
+    },
+    {
+      "structure": "dungeons_arise:jungle_tree_house",
+      "nucleus": "ruinas",
+      "branch": "terrestre"
+    },
+    {
+      "structure": "dungeons_arise:keep_kayra",
+      "nucleus": "cataclismo",
+      "branch": "terrestre"
+    },
+    {
+      "structure": "dungeons_arise:lighthouse",
+      "nucleus": "brasas",
+      "branch": "terrestre"
+    },
+    {
+      "structure": "dungeons_arise:mechanical_nest",
+      "nucleus": "cataclismo",
+      "branch": "terrestre"
+    },
+    {
+      "structure": "dungeons_arise:merchant_campsite",
+      "nucleus": "fronteira",
+      "branch": "terrestre"
+    },
+    {
+      "structure": "dungeons_arise:mining_system",
+      "nucleus": "ruinas",
+      "branch": "terrestre"
+    },
+    {
+      "structure": "dungeons_arise:monastery",
+      "nucleus": "ruinas",
+      "branch": "terrestre"
+    },
+    {
+      "structure": "dungeons_arise:mushroom_house",
+      "nucleus": "ruinas",
+      "branch": "terrestre"
+    },
+    {
+      "structure": "dungeons_arise:mushroom_mines",
+      "nucleus": "ruinas",
+      "branch": "subterranea"
+    },
+    {
+      "structure": "dungeons_arise:mushroom_village",
+      "nucleus": "ruinas",
+      "branch": "terrestre"
+    },
+    {
+      "structure": "dungeons_arise:plague_asylum",
+      "nucleus": "dominios",
+      "branch": "terrestre"
+    },
+    {
+      "structure": "dungeons_arise:scorched_mines",
+      "nucleus": "ruinas",
+      "branch": "subterranea"
+    },
+    {
+      "structure": "dungeons_arise:shiraz_palace",
+      "nucleus": "dominios",
+      "branch": "terrestre"
+    },
+    {
+      "structure": "dungeons_arise:small_blimp",
+      "nucleus": "ruinas",
+      "branch": "aerea"
+    },
+    {
+      "structure": "dungeons_arise:small_prairie_house",
+      "nucleus": "brasas",
+      "branch": "terrestre"
+    },
+    {
+      "structure": "dungeons_arise:thornborn_towers",
+      "nucleus": "ruinas",
+      "branch": "terrestre"
+    },
+    {
+      "structure": "dungeons_arise:typhon",
+      "nucleus": "ruinas",
+      "branch": "terrestre"
+    },
+    {
+      "structure": "dungeons_arise:undead_pirate_ship",
+      "nucleus": "ruinas",
+      "branch": "maritima"
+    },
+    {
+      "structure": "dungeons_arise:wishing_well",
+      "nucleus": "brasas",
+      "branch": "terrestre"
+    },
+    {
+      "structure": "irons_spellbooks:ancient_battleground",
+      "nucleus": "dominios",
+      "branch": "arcana"
+    },
+    {
+      "structure": "irons_spellbooks:catacombs",
+      "nucleus": "ruinas",
+      "branch": "subterranea"
+    },
+    {
+      "structure": "irons_spellbooks:citadel",
+      "nucleus": "dominios",
+      "branch": "arcana"
+    },
+    {
+      "structure": "irons_spellbooks:evoker_fort",
+      "nucleus": "ruinas",
+      "branch": "arcana"
+    },
+    {
+      "structure": "irons_spellbooks:ice_spider_den",
+      "nucleus": "ruinas",
+      "branch": "arcana"
+    },
+    {
+      "structure": "irons_spellbooks:impaled_icebreaker",
+      "nucleus": "ruinas",
+      "branch": "maritima"
+    },
+    {
+      "structure": "irons_spellbooks:mangrove_hut",
+      "nucleus": "fronteira",
+      "branch": "arcana"
+    },
+    {
+      "structure": "irons_spellbooks:mountain_tower",
+      "nucleus": "ruinas",
+      "branch": "arcana"
+    },
+    {
+      "structure": "irons_spellbooks:pyromancer_tower",
+      "nucleus": "ruinas",
+      "branch": "arcana"
+    },
+    {
+      "structure": "minecraft:ancient_city",
+      "nucleus": "cataclismo",
+      "branch": "subterranea"
+    },
+    {
+      "structure": "minecraft:bastion_remnant",
+      "nucleus": "dominios",
+      "branch": "terrestre"
+    },
+    {
+      "structure": "minecraft:buried_treasure",
+      "nucleus": "fronteira",
+      "branch": "maritima"
+    },
+    {
+      "structure": "minecraft:desert_pyramid",
+      "nucleus": "ruinas",
+      "branch": "terrestre"
+    },
+    {
+      "structure": "minecraft:end_city",
+      "nucleus": "cataclismo",
+      "branch": "terrestre"
+    },
+    {
+      "structure": "minecraft:fortress",
+      "nucleus": "dominios",
+      "branch": "terrestre"
+    },
+    {
+      "structure": "minecraft:igloo",
+      "nucleus": "brasas",
+      "branch": "terrestre"
+    },
+    {
+      "structure": "minecraft:jungle_pyramid",
+      "nucleus": "ruinas",
+      "branch": "terrestre"
+    },
+    {
+      "structure": "minecraft:mansion",
+      "nucleus": "dominios",
+      "branch": "terrestre"
+    },
+    {
+      "structure": "minecraft:mineshaft",
+      "nucleus": "fronteira",
+      "branch": "subterranea"
+    },
+    {
+      "structure": "minecraft:mineshaft_mesa",
+      "nucleus": "fronteira",
+      "branch": "subterranea"
+    },
+    {
+      "structure": "minecraft:monument",
+      "nucleus": "dominios",
+      "branch": "maritima"
+    },
+    {
+      "structure": "minecraft:nether_fossil",
+      "nucleus": "dominios",
+      "branch": "terrestre"
+    },
+    {
+      "structure": "minecraft:ocean_ruin_cold",
+      "nucleus": "ruinas",
+      "branch": "maritima"
+    },
+    {
+      "structure": "minecraft:ocean_ruin_warm",
+      "nucleus": "ruinas",
+      "branch": "maritima"
+    },
+    {
+      "structure": "minecraft:pillager_outpost",
+      "nucleus": "ruinas",
+      "branch": "terrestre"
+    },
+    {
+      "structure": "minecraft:ruined_portal",
+      "nucleus": "brasas",
+      "branch": "terrestre"
+    },
+    {
+      "structure": "minecraft:ruined_portal_desert",
+      "nucleus": "brasas",
+      "branch": "terrestre"
+    },
+    {
+      "structure": "minecraft:ruined_portal_jungle",
+      "nucleus": "brasas",
+      "branch": "terrestre"
+    },
+    {
+      "structure": "minecraft:ruined_portal_mountain",
+      "nucleus": "brasas",
+      "branch": "terrestre"
+    },
+    {
+      "structure": "minecraft:ruined_portal_nether",
+      "nucleus": "dominios",
+      "branch": "terrestre"
+    },
+    {
+      "structure": "minecraft:ruined_portal_ocean",
+      "nucleus": "brasas",
+      "branch": "maritima"
+    },
+    {
+      "structure": "minecraft:ruined_portal_swamp",
+      "nucleus": "brasas",
+      "branch": "terrestre"
+    },
+    {
+      "structure": "minecraft:shipwreck",
+      "nucleus": "fronteira",
+      "branch": "maritima"
+    },
+    {
+      "structure": "minecraft:shipwreck_beached",
+      "nucleus": "fronteira",
+      "branch": "maritima"
+    },
+    {
+      "structure": "minecraft:stronghold",
+      "nucleus": "dominios",
+      "branch": "subterranea"
+    },
+    {
+      "structure": "minecraft:swamp_hut",
+      "nucleus": "ruinas",
+      "branch": "terrestre"
+    },
+    {
+      "structure": "minecraft:trail_ruins",
+      "nucleus": "ruinas",
+      "branch": "terrestre"
+    },
+    {
+      "structure": "minecraft:village_desert",
+      "nucleus": "brasas",
+      "branch": "terrestre"
+    },
+    {
+      "structure": "minecraft:village_plains",
+      "nucleus": "brasas",
+      "branch": "terrestre"
+    },
+    {
+      "structure": "minecraft:village_savanna",
+      "nucleus": "brasas",
+      "branch": "terrestre"
+    },
+    {
+      "structure": "minecraft:village_snowy",
+      "nucleus": "brasas",
+      "branch": "terrestre"
+    },
+    {
+      "structure": "minecraft:village_taiga",
+      "nucleus": "brasas",
+      "branch": "terrestre"
+    },
+    {
+      "structure": "mowziesmobs:frostmaw_spawn",
+      "nucleus": "dominios",
+      "branch": "terrestre"
+    },
+    {
+      "structure": "mowziesmobs:monastery",
+      "nucleus": "dominios",
+      "branch": "terrestre"
+    },
+    {
+      "structure": "mowziesmobs:umvuthana_grove",
+      "nucleus": "dominios",
+      "branch": "terrestre"
+    },
+    {
+      "structure": "mowziesmobs:wrought_chamber",
+      "nucleus": "dominios",
+      "branch": "subterranea"
+    },
+    {
+      "structure": "supplementaries:way_sign",
+      "nucleus": "brasas",
+      "branch": "terrestre"
+    },
+    {
+      "structure": "drakomanico_core:home",
+      "nucleus": "brasas",
+      "branch": "autoral"
+    },
+    {
+      "structure": "drakomanico_core:ruptura_carmesim",
+      "nucleus": "dominios",
+      "branch": "autoral"
+    }
+  ],
+  "maxDiscoveredPerPlayer": 256,
+  "enabled": true,
+  "discoveryIntervalTicks": 40,
+  "discoveryRadius": 24
+}

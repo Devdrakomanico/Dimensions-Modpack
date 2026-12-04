@@ -1,0 +1,6 @@
+[game]
+enable_skill_tree = false
+enable_skill_tree_ui = false
+
+[stamina]
+stamina_type = "epicfight:epicfight"

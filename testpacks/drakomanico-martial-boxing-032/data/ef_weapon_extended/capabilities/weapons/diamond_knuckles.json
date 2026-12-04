@@ -1,0 +1,10 @@
+{
+  "type": "drakomanico_martial:boxing",
+  "attributes": {
+    "common": {
+      "armor_negation": 5.0,
+      "impact": 1.2,
+      "max_strikes": 0
+    }
+  }
+}

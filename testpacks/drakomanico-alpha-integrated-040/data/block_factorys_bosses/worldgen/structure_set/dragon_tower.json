@@ -1,0 +1,18 @@
+{
+  "structures": [
+    {
+      "structure": "block_factorys_bosses:dragon_tower",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 144,
+    "separation": 36,
+    "salt": 178711064,
+    "exclusion_zone": {
+      "other_set": "dungeons_arise:major_structures",
+      "chunk_count": 8
+    }
+  }
+}

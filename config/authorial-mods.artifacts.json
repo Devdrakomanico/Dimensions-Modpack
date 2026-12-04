@@ -1,0 +1,16 @@
+{
+  "artifacts": [
+    {
+      "sourcePath": "mods/drakomanico-core/build/libs/drakomanico-core-0.16.0.jar",
+      "authored": true,
+      "id": "drakomanico-core",
+      "size": 4475432,
+      "file": "drakomanico-core-0.16.0.jar",
+      "sha256": "ad94a26771402ce3d9e799b70eca37083d51551449589d961221745513cca40c",
+      "version": "0.16.0",
+      "runtimeApproved": false
+    }
+  ],
+  "schemaVersion": 1,
+  "scope": "Own compiled experimental mods; runtime evidence is separate"
+}

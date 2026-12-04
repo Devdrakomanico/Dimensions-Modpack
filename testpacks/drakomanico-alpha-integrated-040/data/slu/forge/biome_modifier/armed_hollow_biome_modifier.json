@@ -1,0 +1,12 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": [
+    "drako_worlds:souls_woodland"
+  ],
+  "spawners": {
+    "type": "slu:armed_hollow",
+    "weight": 5,
+    "minCount": 1,
+    "maxCount": 1
+  }
+}

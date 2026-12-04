@@ -1,0 +1,48 @@
+{
+  "type": "drako_worlds:souls",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "drakomanico:terras_do_legado",
+    "biome_source": {
+      "type": "minecraft:multi_noise",
+      "biomes": [
+        {
+          "biome": "drako_worlds:souls_woodland",
+          "parameters": {
+            "temperature": 0,
+            "humidity": 0.7,
+            "continentalness": 0,
+            "erosion": 0,
+            "depth": 0,
+            "weirdness": 0,
+            "offset": 0
+          }
+        },
+        {
+          "biome": "drako_worlds:souls_marches",
+          "parameters": {
+            "temperature": 0,
+            "humidity": 0,
+            "continentalness": 0,
+            "erosion": 0,
+            "depth": 0,
+            "weirdness": 0,
+            "offset": 0
+          }
+        },
+        {
+          "biome": "drako_worlds:souls_moors",
+          "parameters": {
+            "temperature": 0,
+            "humidity": -0.7,
+            "continentalness": 0,
+            "erosion": 0,
+            "depth": 0,
+            "weirdness": 0,
+            "offset": 0
+          }
+        }
+      ]
+    }
+  }
+}

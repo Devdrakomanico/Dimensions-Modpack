@@ -1,0 +1,26 @@
+# Drakomanico: decorative features enabled; unrelated combat/physics changes disabled.
+[fireball]
+dragon_charge = false
+gravity = false
+deflectable = false
+fire_charges_throwable = false
+fire_charges_dispenser_behavior = false
+improved_explosions = false
+
+[snowball]
+freeze_ticks = 0
+
+[cauldron]
+enhanced_cauldron = false
+hand_crafting = false
+in_world_crafting = false
+dye_water = false
+potions_mixing = "OFF"
+consistent_lava_layers = false
+
+[lantern]
+falling_lanterns = "OFF"
+
+[torch]
+torch_fire = false
+torch_fire_offhand = false

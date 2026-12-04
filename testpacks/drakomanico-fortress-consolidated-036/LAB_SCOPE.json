@@ -1,0 +1,38 @@
+{
+  "scope": "Disposable flat laboratory with Core036 bridge; no production deployment",
+  "datapack": "drakomanico-fortress-consolidated-036",
+  "floorY": 64,
+  "origin": [
+    0,
+    64,
+    0
+  ],
+  "spawn": [
+    48,
+    65,
+    108
+  ],
+  "rooms": 5,
+  "corridors": 4,
+  "finalCompletionRewardEnabled": true,
+  "bossCandidate": "mowziesmobs:ferrous_wroughtnaut",
+  "nativeDeathsRequired": true,
+  "maxEncounterEnemies": 9,
+  "maxBosses": 1,
+  "sharedProgress": "one server-validated expedition; not separate concurrent parties",
+  "runtimeTicks": "5 tick datapack puzzle check; Core deferred registered death events",
+  "constraints": [
+    "No general anti-cheat or regional spell protection",
+    "No multi-run reset command shipped; new disposable world for rerun",
+    "No production worldgen deployment",
+    "Mob disappearance/unload does not count as death",
+    "Boss compatibility and solo/LAN balance need human playtest"
+  ],
+  "completionXP": {
+    "normal": 80,
+    "dificil": 100
+  },
+  "requiredCore": "0.36.0-alpha.1",
+  "physicalRegionSource": "manual laboratory base45",
+  "dimensionalProtectionAppliedToFlatLab": false
+}

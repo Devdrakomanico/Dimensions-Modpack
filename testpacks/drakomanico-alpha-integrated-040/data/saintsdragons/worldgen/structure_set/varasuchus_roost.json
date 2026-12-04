@@ -1,0 +1,19 @@
+{
+  "structures": [
+    {
+      "structure": "saintsdragons:varasuchus_roost",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 30,
+    "separation": 15,
+    "spread_type": "triangular",
+    "salt": 14739281,
+    "exclusion_zone": {
+      "other_set": "dungeons_arise:major_structures",
+      "chunk_count": 8
+    }
+  }
+}

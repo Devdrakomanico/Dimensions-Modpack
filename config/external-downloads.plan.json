@@ -1,0 +1,4262 @@
+{
+  "schemaVersion": 1,
+  "status": "download-only-unresolved-candidates",
+  "files": [
+    {
+      "id": "ascended-arts",
+      "source": "https://modrinth.com/mod/ascended-arts/version/yJal9m6e",
+      "version": "0.3-1.20.1",
+      "file": "AscendedArts-0.3-1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/Ys7HpuZF/versions/yJal9m6e/AscendedArts-0.3-1.20.1.jar",
+      "size": 7168715,
+      "sha512": "f7a36520c7e00ed2159e0ba2343902d907f618a6843d7d987d2572934e046fea60eafe586571d2887d3d01db65d10aeb61a45fecfc9608230db79bf62177cadc",
+      "declaredDependencies": [
+        {
+          "version_id": null,
+          "project_id": "vu3NZ5Ma",
+          "file_name": null,
+          "dependency_type": "required"
+        },
+        {
+          "version_id": null,
+          "project_id": "PezbUFun",
+          "file_name": null,
+          "dependency_type": "required"
+        }
+      ],
+      "gameVersions": [
+        "1.20.1"
+      ],
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "id": "born-in-chaos",
+      "source": "https://modrinth.com/mod/borninchaos/version/8wmEhUSt",
+      "version": "1.7.5",
+      "file": "born_in_chaos_[Forge]1.20.1_1.7.5.jar",
+      "url": "https://cdn.modrinth.com/data/1kcHy4de/versions/8wmEhUSt/born_in_chaos_%5BForge%5D1.20.1_1.7.5.jar",
+      "size": 11839865,
+      "sha512": "8b889b43dcbdb4882a4144d41b49f7e14f567abe24041cc9577082fa6f653795796966d203bb2870c55419ee24aaa15a743ae17dc515a33d24e60f3619f5a27f",
+      "declaredDependencies": [
+        {
+          "version_id": null,
+          "project_id": "u6dRKJwZ",
+          "file_name": null,
+          "dependency_type": "optional"
+        },
+        {
+          "version_id": null,
+          "project_id": "8BmcQJ2H",
+          "file_name": null,
+          "dependency_type": "required"
+        },
+        {
+          "version_id": null,
+          "project_id": "5sy6g3kz",
+          "file_name": null,
+          "dependency_type": "optional"
+        }
+      ],
+      "gameVersions": [
+        "1.20.1"
+      ],
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "id": "bosses-rise",
+      "source": "https://modrinth.com/mod/bossesrise/version/jwkdmnrh",
+      "version": "2.1.2",
+      "file": "block_factorys_bosses-2.1.2-forge-1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/q2bV1Tm1/versions/jwkdmnrh/block_factorys_bosses-2.1.2-forge-1.20.1.jar",
+      "size": 23963009,
+      "sha512": "ebd416f8851dbbcd3bbe2fd667d9fb63384053b0f0f7deaffcc0dac583ab943df5b891ebca79113ac32e429fa01cd58230a992e378e79166ee115cd490837df4",
+      "declaredDependencies": [
+        {
+          "version_id": "HVdLnQMI",
+          "project_id": "8BmcQJ2H",
+          "file_name": null,
+          "dependency_type": "required"
+        }
+      ],
+      "gameVersions": [
+        "1.20.1"
+      ],
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "id": "chunky",
+      "source": "https://modrinth.com/mod/chunky/version/4FTDk9wv",
+      "version": "1.3.146",
+      "file": "Chunky-1.3.146.jar",
+      "url": "https://cdn.modrinth.com/data/fALzjamp/versions/4FTDk9wv/Chunky-1.3.146.jar",
+      "size": 341451,
+      "sha512": "13ef9d5bfea1895118eec45aa3071e2d79408241f29990624f67e157d4c525391753b0a1539ff3359dad79a6e5ab5e0b84fffbe528bdefcaaefd579ec794d9c9",
+      "declaredDependencies": [],
+      "gameVersions": [
+        "1.20",
+        "1.20.1",
+        "1.20.2",
+        "1.20.3",
+        "1.20.4"
+      ],
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "id": "compatlink",
+      "source": "https://modrinth.com/mod/compatlink-epic-fight-weapons-compat/version/XEIDxmP3",
+      "version": "1.1.2",
+      "file": "compatlink-1.1.2.jar",
+      "url": "https://cdn.modrinth.com/data/FLUdglmm/versions/XEIDxmP3/compatlink-1.1.2.jar",
+      "size": 49931,
+      "sha512": "1b4167d52f147ee67be156294f812b139e8ed6ec2696f9f5675217a3959ed8159107e9f03a2da9383ac589235724a6e0fc08a1ad10ea0403711406c91b503b09",
+      "declaredDependencies": [],
+      "gameVersions": [
+        "1.20.1"
+      ],
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "id": "dungeons-and-combat",
+      "source": "https://modrinth.com/mod/dungeons-and-combat/version/XgFoh4Su",
+      "version": "1.2.2",
+      "file": "dungeons_and_combat-1.2.2-forge-1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/h7YaLrkk/versions/XgFoh4Su/dungeons_and_combat-1.2.2-forge-1.20.1.jar",
+      "size": 12399294,
+      "sha512": "8adf1d55643d5db7443e2833743019ef31ca3eec901602c8a8793e12e526451b8e00323ad5e5544565bb98a5d8ef0fb04e8926bc0c45668649c5d59d39a3ae16",
+      "declaredDependencies": [
+        {
+          "version_id": null,
+          "project_id": "vvuO3ImH",
+          "file_name": null,
+          "dependency_type": "required"
+        },
+        {
+          "version_id": null,
+          "project_id": "8BmcQJ2H",
+          "file_name": null,
+          "dependency_type": "required"
+        }
+      ],
+      "gameVersions": [
+        "1.20.1"
+      ],
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "id": "efmcompat",
+      "source": "https://modrinth.com/mod/efmcompat/version/AfuFakPO",
+      "version": "2.0",
+      "file": "EFMCompat 2.0.jar",
+      "url": "https://cdn.modrinth.com/data/upBx6tuB/versions/AfuFakPO/EFMCompat%202.0.jar",
+      "size": 6694088,
+      "sha512": "eccac214a5ef2243f685c5fd027da67c42913c68be76958073892856bdd1b62597b50b4805fe4535828606cd9367935b8bceb2f8d0129f88f1e5ee5fbcccde56",
+      "declaredDependencies": [
+        {
+          "version_id": null,
+          "project_id": "vu3NZ5Ma",
+          "file_name": null,
+          "dependency_type": "required"
+        },
+        {
+          "version_id": null,
+          "project_id": "oWx9p4ug",
+          "file_name": null,
+          "dependency_type": "required"
+        },
+        {
+          "version_id": null,
+          "project_id": "Dd6vT4jF",
+          "file_name": null,
+          "dependency_type": "required"
+        }
+      ],
+      "gameVersions": [
+        "1.20.1"
+      ],
+      "loaders": [
+        "forge",
+        "neoforge"
+      ]
+    },
+    {
+      "id": "embeddium",
+      "source": "https://modrinth.com/mod/embeddium/version/UTbfe5d1",
+      "version": "0.3.31+mc1.20.1",
+      "file": "embeddium-0.3.31+mc1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/sk9rgfiA/versions/UTbfe5d1/embeddium-0.3.31%2Bmc1.20.1.jar",
+      "size": 1320675,
+      "sha512": "ffbf2da4685260a4d5c14c621708bd20722563f084f042d3dfb0a7b87f048e39299648c854a93939129da0d23a15a91ec628560d601e76074b08e275f6e132e9",
+      "declaredDependencies": [
+        {
+          "version_id": null,
+          "project_id": "S1tndFDa",
+          "file_name": null,
+          "dependency_type": "incompatible"
+        },
+        {
+          "version_id": null,
+          "project_id": "4ZqxOvjD",
+          "file_name": null,
+          "dependency_type": "incompatible"
+        }
+      ],
+      "gameVersions": [
+        "1.20.1"
+      ],
+      "loaders": [
+        "forge",
+        "neoforge"
+      ]
+    },
+    {
+      "id": "epic-fight",
+      "source": "https://modrinth.com/mod/epic-fight/version/KEBfkBat",
+      "version": "20.14.17-mc1.20.1-forge",
+      "file": "epic-fight-20.14.17-mc1.20.1-forge.jar",
+      "url": "https://cdn.modrinth.com/data/vu3NZ5Ma/versions/KEBfkBat/epic-fight-20.14.17-mc1.20.1-forge.jar",
+      "size": 8071119,
+      "sha512": "cfb8ab5c6f2014ce10dae59947f9f4e35e7bbe88c2ffbb66da9bfe78876d7a0a65de843a62e324971d5a923ec6e96d9b7e5c72248a262a6e220a071c6d05a8cf",
+      "declaredDependencies": [],
+      "gameVersions": [
+        "1.20.1"
+      ],
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "id": "epicfight-mod-compat",
+      "source": "https://modrinth.com/mod/epic-fight-mod-compat/version/jz20JOJO",
+      "version": "1.1.0+1.20.1",
+      "file": "epicfightcompat-1.1.0+1.20.1-mc1.20.1-forge.jar",
+      "url": "https://cdn.modrinth.com/data/hjgBurqe/versions/jz20JOJO/epicfightcompat-1.1.0%2B1.20.1-mc1.20.1-forge.jar",
+      "size": 169717,
+      "sha512": "a1aad833f11bac5a9fcba9db07d033c7e3f189820b8ec56e2f5ae7d4951d49a3ef0ce979be42e8efeab4cea81f555f6cab0b5f03e75a4fb8605679d0ba8d6199",
+      "declaredDependencies": [
+        {
+          "version_id": null,
+          "project_id": "vu3NZ5Ma",
+          "file_name": null,
+          "dependency_type": "required"
+        }
+      ],
+      "gameVersions": [
+        "1.20.1"
+      ],
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "id": "ferritecore",
+      "source": "https://modrinth.com/mod/ferrite-core/version/DG5Fn9Sz",
+      "version": "6.0.1",
+      "file": "ferritecore-6.0.1-forge.jar",
+      "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/DG5Fn9Sz/ferritecore-6.0.1-forge.jar",
+      "size": 123034,
+      "sha512": "a1960a7c03dc32d4ccaccaf28afdd9b078758bbd62d15a91d4039a83fa9397a098e89b69591f6bd5190254d9ee97e502504154b9aec764adb8c65f000b75ba2c",
+      "declaredDependencies": [],
+      "gameVersions": [
+        "1.20",
+        "1.20.1"
+      ],
+      "loaders": [
+        "forge",
+        "neoforge"
+      ]
+    },
+    {
+      "id": "immediatelyfast",
+      "source": "https://modrinth.com/mod/immediatelyfast/version/rvsLEEZU",
+      "version": "1.5.5+1.20.4-forge",
+      "file": "ImmediatelyFast-Forge-1.5.5+1.20.4.jar",
+      "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/rvsLEEZU/ImmediatelyFast-Forge-1.5.5%2B1.20.4.jar",
+      "size": 532063,
+      "sha512": "8fab0605880f6b3875dc6d9d7bc8d69612a3e61a0bfc5adeac3240248715042f04885a09bc4d29383ab809cfc536dff84c6150af56ebd8f08128a1c42909c323",
+      "declaredDependencies": [],
+      "gameVersions": [
+        "1.20",
+        "1.20.1",
+        "1.20.2",
+        "1.20.3",
+        "1.20.4"
+      ],
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "id": "modernfix",
+      "source": "https://modrinth.com/mod/modernfix/version/Jj02bs5k",
+      "version": "5.28.8+mc1.20.1",
+      "file": "modernfix-forge-5.28.8+mc1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/nmDcB62a/versions/Jj02bs5k/modernfix-forge-5.28.8%2Bmc1.20.1.jar",
+      "size": 1045652,
+      "sha512": "acbe9567af8072cb196f81758438d250bf0e8fc2db2b545d74a0e1e4ebd20237bc80b0e8f01c19d6358707ca300977b5925b6176a793b58ccfeaf2a4dc2ecd57",
+      "declaredDependencies": [],
+      "gameVersions": [
+        "1.20.1"
+      ],
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "id": "rapier",
+      "source": "https://modrinth.com/mod/epic-fight-rapier-moveset-addon/version/PL1vYjiu",
+      "version": "0.3.11-1.20.1",
+      "file": "refm-0.3.11-1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/ivpOJhFM/versions/PL1vYjiu/refm-0.3.11-1.20.1.jar",
+      "size": 2850059,
+      "sha512": "79f9f59571249a15f0805cb12eaa62ea2b1e4f556a24ddfe155c9d999d88d01e5b60af4cca30bfa879bb71326c8eaba6441632e2deb032a78ee42761303847c9",
+      "declaredDependencies": [],
+      "gameVersions": [
+        "1.20.1"
+      ],
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "id": "resurrection-fix",
+      "source": "https://modrinth.com/mod/epicfight-resurrection-crash-fix/version/o6xk3Y4O",
+      "version": "1.4.1",
+      "file": "efr_patch-1.4.1.jar",
+      "url": "https://cdn.modrinth.com/data/ysKoi164/versions/o6xk3Y4O/efr_patch-1.4.1.jar",
+      "size": 14630,
+      "sha512": "d1e97e09fc0ea2c3ad4eeba38200d5f027400ce2126a42630b634f5fcc6ad590bb3a323aeb4cbe7f2609bf6b3a966c4a2ccbc630d074074aef01405ee295e982",
+      "declaredDependencies": [
+        {
+          "version_id": null,
+          "project_id": "vu3NZ5Ma",
+          "file_name": null,
+          "dependency_type": "required"
+        }
+      ],
+      "gameVersions": [
+        "1.20.1",
+        "1.20.2",
+        "1.20.3",
+        "1.20.4",
+        "1.20.5",
+        "1.20.6"
+      ],
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "id": "skill-tree",
+      "source": "https://modrinth.com/mod/epic-fight-skill-tree/version/lh9qFKC6",
+      "version": "20.2.9-1.20.1",
+      "file": "epicfight-skilltree-forge-20.2.9-1.20.1.jar",
+      "url": "https://cdn.modrinth.com/data/PezbUFun/versions/lh9qFKC6/epicfight-skilltree-forge-20.2.9-1.20.1.jar",
+      "size": 327927,
+      "sha512": "1f4da6241403721fb57af8ff5badd4b74b6ba241d913474149e8d552c13c1d1d6a662fdcd21efe22a759fccd0be193dc1218a05ef1e78e0990421db6c954bd3a",
+      "declaredDependencies": [],
+      "gameVersions": [
+        "1.20.1"
+      ],
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "id": "spark",
+      "source": "https://modrinth.com/mod/spark/version/4FXHDE9F",
+      "version": "1.10.53-forge",
+      "file": "spark-1.10.53-forge.jar",
+      "url": "https://cdn.modrinth.com/data/l6YH9Als/versions/4FXHDE9F/spark-1.10.53-forge.jar",
+      "size": 3114590,
+      "sha512": "15c6a3753dcba380624643a1e19c856240e8f6bed280f908e1be12c6154a86284ac86405c806273842975e0b7270af93ea9b1db5cf575a3853e54e1088cf7343",
+      "declaredDependencies": [],
+      "gameVersions": [
+        "1.20",
+        "1.20.1"
+      ],
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "id": "sword-soaring",
+      "source": "https://modrinth.com/mod/epic-fight-sword-soaring/version/9qFBIdEx",
+      "version": "20.14.2.8-mc1.20.1-forge",
+      "file": "sword_soaring-20.14.2.8-mc1.20.1-forge.jar",
+      "url": "https://cdn.modrinth.com/data/oP1of4Wn/versions/9qFBIdEx/sword_soaring-20.14.2.8-mc1.20.1-forge.jar",
+      "size": 17017920,
+      "sha512": "443fc14421d779471c09ef1807bb2cfadd7a742f98a8707a9213fdc9600f4f7a71d922bcec669f220ecd7a45d33fc489f68443fbb9d234ead7aca4b515e2c3cc",
+      "declaredDependencies": [
+        {
+          "version_id": null,
+          "project_id": "cdaWrTra",
+          "file_name": null,
+          "dependency_type": "required"
+        },
+        {
+          "version_id": null,
+          "project_id": "vu3NZ5Ma",
+          "file_name": null,
+          "dependency_type": "required"
+        }
+      ],
+      "gameVersions": [
+        "1.20.1"
+      ],
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "id": "true-ending-compat",
+      "source": "https://modrinth.com/mod/epic-fight-x-true-ending-compatibility/version/wk6hAeiy",
+      "version": "1.0.0-forge-1.20.1",
+      "file": "epicfight-trueending-compat-1.0.0.jar",
+      "url": "https://cdn.modrinth.com/data/ATdqeKTG/versions/wk6hAeiy/epicfight-trueending-compat-1.0.0.jar",
+      "size": 2492,
+      "sha512": "77e78acbb70ebbc7b957a3a1d2d05d5da5696b9ef0ef4776433eeceb9968fc30ff568648ae4d3a61305e19a51a5ce292b83da4fc7f8397ab0905854821c6f4f9",
+      "declaredDependencies": [
+        {
+          "version_id": null,
+          "project_id": "vu3NZ5Ma",
+          "file_name": null,
+          "dependency_type": "optional"
+        },
+        {
+          "version_id": null,
+          "project_id": "MCnBYP0b",
+          "file_name": null,
+          "dependency_type": "optional"
+        }
+      ],
+      "gameVersions": [
+        "1.20.1"
+      ],
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "id": "true-ending",
+      "source": "https://modrinth.com/mod/true-ending/version/TO1g4SDa",
+      "version": "1.1.0c+mod",
+      "file": "tru.e-ending-v1.1.0c.jar",
+      "url": "https://cdn.modrinth.com/data/MCnBYP0b/versions/TO1g4SDa/tru.e-ending-v1.1.0c.jar",
+      "size": 5525883,
+      "sha512": "4b4bc616a823fca5e91dd149464f2a92b18797cd4f1517bab73b45a77e2337d480c858a1297ee1bb2e44725725e817e59f904e33df62b32d0b7a2b3fffe92ebd",
+      "declaredDependencies": [
+        {
+          "version_id": null,
+          "project_id": "ZltblCOt",
+          "file_name": null,
+          "dependency_type": "optional"
+        }
+      ],
+      "gameVersions": [
+        "1.20",
+        "1.20.1",
+        "1.20.2",
+        "1.20.3",
+        "1.20.4"
+      ],
+      "loaders": [
+        "fabric",
+        "forge",
+        "quilt"
+      ]
+    },
+    {
+      "id": "weapons-of-miracles",
+      "source": "https://modrinth.com/mod/weapons-of-miracles/version/nf0AyjKh",
+      "version": "2.0.171-mc1.20.1-forge",
+      "file": "WeaponsOfMiracles-2.0.171-mc1.20.1-forge.jar",
+      "url": "https://cdn.modrinth.com/data/oWx9p4ug/versions/nf0AyjKh/WeaponsOfMiracles-2.0.171-mc1.20.1-forge.jar",
+      "size": 20945819,
+      "sha512": "60e2590e521d01338b3f1ae0b7e614c88311e6e4e3f5735f733d49c40b043a16a3832e1f25c75f94bc5702a3f4a2ee299d517fd517c19622371524bf4e42f4da",
+      "declaredDependencies": [
+        {
+          "version_id": null,
+          "project_id": "vu3NZ5Ma",
+          "file_name": null,
+          "dependency_type": "required"
+        }
+      ],
+      "gameVersions": [
+        "1.20.1"
+      ],
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "id": "cataclysmic-arsenal",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/cataclysmic-arsenal-epic-fight/files/8671453",
+      "version": "CataclysmicArsenal-0.6.1.4+1.20.1[Forge].jar",
+      "file": "CataclysmicArsenal-0.6.1.4+1.20.1[Forge].jar",
+      "url": "https://www.curseforge.com/api/v1/mods/1282968/files/8671453/download",
+      "size": 84580685,
+      "sha512": null,
+      "gameVersions": [
+        "Client",
+        "1.20.1",
+        "Forge",
+        "Server"
+      ],
+      "loaders": [
+        "forge"
+      ],
+      "declaredDependencies": []
+    },
+    {
+      "id": "p1nero-cataclysm",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/p1neros-epic-x-cataclysm/files/8212859",
+      "version": "20.14.0.9-mc1.20.1-forge",
+      "file": "p1nero_ec-20.14.0.9.jar",
+      "url": "https://www.curseforge.com/api/v1/mods/1325059/files/8212859/download",
+      "size": 4080772,
+      "sha512": null,
+      "gameVersions": [
+        "1.20.1",
+        "Forge"
+      ],
+      "loaders": [
+        "forge"
+      ],
+      "declaredDependencies": []
+    },
+    {
+      "id": "cataclysm-stun",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/cataclysm-epicfight-stun-compat/files/8854969",
+      "version": "cataclysm_epicfight_stun_compat-1.0.jar",
+      "file": "cataclysm_epicfight_stun_compat-1.0.jar",
+      "url": "https://www.curseforge.com/api/v1/mods/1690660/files/8854969/download",
+      "size": 42485,
+      "sha512": null,
+      "gameVersions": [
+        "Client",
+        "1.20.1",
+        "Forge",
+        "Server"
+      ],
+      "loaders": [
+        "forge"
+      ],
+      "declaredDependencies": []
+    },
+    {
+      "id": "nightfall",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/epicfight-nightfall/files/9015395",
+      "version": "EpicFight Nightfall-3.4.2-all.jar",
+      "file": "EpicFight Nightfall-3.4.2-all.jar",
+      "url": "https://www.curseforge.com/api/v1/mods/1307848/files/9015395/download",
+      "size": 53821862,
+      "sha512": null,
+      "gameVersions": [
+        "Client",
+        "1.20.1",
+        "Forge",
+        "Server"
+      ],
+      "loaders": [
+        "forge"
+      ],
+      "declaredDependencies": []
+    },
+    {
+      "id": "resurrection",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/epicfight-resurrection/files/6931390",
+      "version": "EpicFight-Resurrection-forge1.20.1-0.20.12.2-hot-fix.jar",
+      "file": "EpicFight-Resurrection-forge1.20.1-0.20.12.2.jar",
+      "url": "https://www.curseforge.com/api/v1/mods/1151542/files/6931390/download",
+      "size": 19348884,
+      "sha512": null,
+      "gameVersions": [
+        "Client",
+        "1.20.1",
+        "Forge",
+        "Server"
+      ],
+      "loaders": [
+        "forge"
+      ],
+      "declaredDependencies": []
+    },
+    {
+      "id": "battle-arts",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/battle-arts/files/7936159",
+      "version": "Battle Arts 20.14.16.10",
+      "file": "BattleArts-20.14.16.10.jar",
+      "url": "https://www.curseforge.com/api/v1/mods/933502/files/7936159/download",
+      "size": 11414761,
+      "sha512": null,
+      "gameVersions": [
+        "Client",
+        "1.20.1",
+        "Forge",
+        "Server"
+      ],
+      "loaders": [
+        "forge"
+      ],
+      "declaredDependencies": []
+    },
+    {
+      "id": "mobs-epicfied",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/mobs-epicfied/files/9379693",
+      "version": "mobs_epicfied-1.0.25.jar",
+      "file": "mobs_epicfied-1.0.25.jar",
+      "url": "https://www.curseforge.com/api/v1/mods/1693939/files/9379693/download",
+      "size": 164371,
+      "sha512": null,
+      "gameVersions": [
+        "Client",
+        "1.20.1",
+        "Forge",
+        "Server"
+      ],
+      "loaders": [
+        "forge"
+      ],
+      "declaredDependencies": []
+    },
+    {
+      "id": "awakened-mobs",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/awakened-mobs/files/9640979",
+      "version": "Awakened Mobs 1.1.6",
+      "file": "awakenedmobs-1.1.6.jar",
+      "url": "https://www.curseforge.com/api/v1/mods/1571679/files/9640979/download",
+      "size": 51252,
+      "sha512": null,
+      "gameVersions": [
+        "Client",
+        "1.20.1",
+        "Forge",
+        "Server"
+      ],
+      "loaders": [
+        "forge"
+      ],
+      "declaredDependencies": []
+    },
+    {
+      "id": "mobs-plus",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/epic-fight-mobs-plus/files/8152400",
+      "version": "MobsPlus-Forge-1.1.5",
+      "file": "MobsPlus-Forge-EFM-20.14.11-1.1.5.jar",
+      "url": "https://www.curseforge.com/api/v1/mods/1540142/files/8152400/download",
+      "size": 2392589,
+      "sha512": null,
+      "gameVersions": [
+        "Client",
+        "1.20.1",
+        "Forge",
+        "Server"
+      ],
+      "loaders": [
+        "forge"
+      ],
+      "declaredDependencies": []
+    },
+    {
+      "id": "slu-updated",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/souls-like-universe-epic-fight-updated/files/7945773",
+      "version": "slu_9990.3.1.20.1-remade",
+      "file": "slu_9990.3.1.20.1-remade.jar",
+      "url": "https://www.curseforge.com/api/v1/mods/1084847/files/7945773/download",
+      "size": 101509029,
+      "sha512": null,
+      "gameVersions": [
+        "Client",
+        "1.20.1",
+        "Forge",
+        "Server"
+      ],
+      "loaders": [
+        "forge"
+      ],
+      "declaredDependencies": []
+    },
+    {
+      "id": "slu-rework",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/souls-like-universe-entities-rework/files/8207206",
+      "version": "slu_9999.3.1.20.1-remade (boss update).jar",
+      "file": "slu_9990.3.1.20.1-remade (boss update).jar",
+      "url": "https://www.curseforge.com/api/v1/mods/1563597/files/8207206/download",
+      "size": 101406510,
+      "sha512": null,
+      "gameVersions": [
+        "1.20.1",
+        "Forge"
+      ],
+      "loaders": [
+        "forge"
+      ],
+      "declaredDependencies": []
+    },
+    {
+      "id": "infernal-gainer",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/epic-fight-infernal-gainer/files/5093617",
+      "version": "InfernalGainer-20.1.8.jar",
+      "file": "InfernalGainer-20.1.8.jar",
+      "url": "https://www.curseforge.com/api/v1/mods/950270/files/5093617/download",
+      "size": 1278408,
+      "sha512": null,
+      "gameVersions": [
+        "Client",
+        "1.20.1",
+        "Forge",
+        "Server"
+      ],
+      "loaders": [
+        "forge"
+      ],
+      "declaredDependencies": []
+    },
+    {
+      "id": "epic-sanji",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/epic-sanji/files/5107570",
+      "version": "EpicSanji-20.1.6.1.jar",
+      "file": "EpicSanji-20.1.6.1.jar",
+      "url": "https://www.curseforge.com/api/v1/mods/690400/files/5107570/download",
+      "size": 848925,
+      "sha512": null,
+      "gameVersions": [
+        "Client",
+        "1.20.1",
+        "Forge",
+        "Server"
+      ],
+      "loaders": [
+        "forge"
+      ],
+      "declaredDependencies": []
+    },
+    {
+      "id": "wukong-compact",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/epic-fight-wukong-moveset-compact-unofficial-port/files/8739029",
+      "version": "wukong_compact-forge-1.20.1-1.0.0.jar",
+      "file": "wukong_compact-forge-1.20.1-1.0.0.jar",
+      "url": "https://www.curseforge.com/api/v1/mods/1669141/files/8739029/download",
+      "size": 5936297,
+      "sha512": null,
+      "gameVersions": [
+        "Client",
+        "1.20.1",
+        "Forge",
+        "Server"
+      ],
+      "loaders": [
+        "forge"
+      ],
+      "declaredDependencies": []
+    },
+    {
+      "id": "guard-villagers-compat",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/epic-fight-guard-villagers/files/6321115",
+      "version": "Epic fight - Guard villagers",
+      "file": "epic_fight_villages_guard-1.1-forge-1.20.1.jar",
+      "url": "https://www.curseforge.com/api/v1/mods/1221292/files/6321115/download",
+      "size": 62210,
+      "sha512": null,
+      "gameVersions": [
+        "Client",
+        "1.20.1",
+        "Forge",
+        "Server"
+      ],
+      "loaders": [
+        "forge"
+      ],
+      "declaredDependencies": []
+    },
+    {
+      "id": "super-golem",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/epic-fight-super-golem/files/7090178",
+      "version": "super_golem-20.12.2.jar",
+      "file": "super_golem-20.12.2.jar",
+      "url": "https://www.curseforge.com/api/v1/mods/1236331/files/7090178/download",
+      "size": 2168184,
+      "sha512": null,
+      "gameVersions": [
+        "Client",
+        "1.20.1",
+        "Forge",
+        "Server"
+      ],
+      "loaders": [
+        "forge"
+      ],
+      "declaredDependencies": []
+    },
+    {
+      "id": "super-warden",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/epic-fight-super-warden/files/7144759",
+      "version": "super_warden-20.13.0.jar",
+      "file": "super_warden-20.13.0.jar",
+      "url": "https://www.curseforge.com/api/v1/mods/1272352/files/7144759/download",
+      "size": 1089990,
+      "sha512": null,
+      "gameVersions": [
+        "Client",
+        "1.20.1",
+        "Forge",
+        "Server"
+      ],
+      "loaders": [
+        "forge"
+      ],
+      "declaredDependencies": []
+    },
+    {
+      "id": "recruits-epic-overdrive",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/recruits-epic-overdrive/files/8609774",
+      "version": "RecruitsEpicOverdrive-1.20.1-1.0.3.jar",
+      "file": "RecruitsEpicOverdrive-1.20.1-1.0.3.jar",
+      "url": "https://www.curseforge.com/api/v1/mods/1625630/files/8609774/download",
+      "size": 40295,
+      "sha512": null,
+      "gameVersions": [
+        "Client",
+        "1.20.1",
+        "Forge",
+        "Server"
+      ],
+      "loaders": [
+        "forge"
+      ],
+      "declaredDependencies": []
+    },
+    {
+      "id": "cataclysm",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/lendercataclysm/files/8246047",
+      "version": "L_Enders_Cataclysm-3.31.jar",
+      "file": "L_Enders_Cataclysm-3.31.jar",
+      "url": "https://www.curseforge.com/api/v1/mods/551586/files/8246047/download",
+      "size": 73916104,
+      "sha512": null,
+      "declaredDependencies": [
+        {
+          "id": 309927,
+          "name": "Curios API",
+          "authorName": "TheIllusiveC4",
+          "logoUrl": "https://media.forgecdn.net/avatars/195/772/636881112930494939.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "RequiredDependency",
+          "slug": "curios"
+        },
+        {
+          "id": 1001614,
+          "name": "Lionfish API",
+          "authorName": "mcl_ender",
+          "logoUrl": "https://media.forgecdn.net/avatars/978/896/638484152344379944.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "RequiredDependency",
+          "slug": "lionfish-api"
+        }
+      ],
+      "gameVersions": [
+        "Client",
+        "1.20.1",
+        "Forge",
+        "Server"
+      ],
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "id": "merlin-cataclysm",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/merlins-epic-boss-cataclysm/files/7412082",
+      "version": "meb_cataclysm-1.0.1.jar",
+      "file": "meb_cataclysm-1.0.1.jar",
+      "url": "https://www.curseforge.com/api/v1/mods/1410944/files/7412082/download",
+      "size": 3157632,
+      "sha512": null,
+      "declaredDependencies": [
+        {
+          "id": 1268823,
+          "name": "Epic Fight - Avalon",
+          "authorName": "merlin204",
+          "logoUrl": "https://media.forgecdn.net/avatars/1279/667/638832140329395685.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "RequiredDependency",
+          "slug": "epic-fight-avalon"
+        },
+        {
+          "id": 551586,
+          "name": "L_Ender 's Cataclysm",
+          "authorName": "mcl_ender",
+          "logoUrl": "https://media.forgecdn.net/avatars/460/870/637739722679428303.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "RequiredDependency",
+          "slug": "lendercataclysm"
+        }
+      ],
+      "gameVersions": [
+        "Client",
+        "1.20.1",
+        "Forge",
+        "Server"
+      ],
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "id": "epic-bosses-rise",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/epic-bossesrise-bossesrise-x-epic-fight-mod-compat/files/9130693",
+      "version": "bossesrise_epicfight-1.0.1.jar",
+      "file": "bossesrise_epicfight-1.0.1.jar",
+      "url": "https://www.curseforge.com/api/v1/mods/1736096/files/9130693/download",
+      "size": 279297,
+      "sha512": null,
+      "declaredDependencies": [
+        {
+          "id": 1314084,
+          "name": "Bosses'Rise - Epic Souls like boss fights",
+          "authorName": "blockfactorystudio",
+          "logoUrl": "https://media.forgecdn.net/avatars/1375/408/638892543923088005.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "RequiredDependency",
+          "slug": "bossesrise"
+        },
+        {
+          "id": 405076,
+          "name": "Epic Fight",
+          "authorName": "maninthe_home",
+          "logoUrl": "https://media.forgecdn.net/avatars/2037/703/639246060366881564.webp",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "RequiredDependency",
+          "slug": "epic-fight-mod"
+        },
+        {
+          "id": 1463482,
+          "name": "Epic Fight: Dawn Day",
+          "authorName": "Nexo",
+          "logoUrl": "https://media.forgecdn.net/avatars/1718/873/639092958733787637.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "RequiredDependency",
+          "slug": "epic-fight-dawn-day"
+        },
+        {
+          "id": 1434276,
+          "name": "EpicFight-Extra",
+          "authorName": "asanginxst",
+          "logoUrl": "https://media.forgecdn.net/avatars/1621/734/639042755186476394.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "RequiredDependency",
+          "slug": "epicfight-extra"
+        }
+      ],
+      "gameVersions": [
+        "Client",
+        "1.20.1",
+        "Forge",
+        "Server"
+      ],
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "id": "mowzies-mobs",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/mowzies-mobs/files/7815705",
+      "version": "Mowzie's Mobs - 1.8.2 (1.20.1)",
+      "file": "mowziesmobs-1.8.2.jar",
+      "url": "https://www.curseforge.com/api/v1/mods/250498/files/7815705/download",
+      "size": 36033850,
+      "sha512": null,
+      "declaredDependencies": [
+        {
+          "id": 388172,
+          "name": "GeckoLib",
+          "authorName": "Gecko",
+          "logoUrl": "https://media.forgecdn.net/avatars/1081/393/638621132937140582.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "RequiredDependency",
+          "slug": "geckolib"
+        }
+      ],
+      "gameVersions": [
+        "Client",
+        "1.20.1",
+        "Forge",
+        "Server"
+      ],
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "id": "mowzie-compat",
+      "source": "https://www.curseforge.com/minecraft/data-packs/mowzies-mobs-epic-fight-compat/files/9426635",
+      "version": "mowzies mobs - epic fight compat - WOM INTEGRATION_1.6-1.20.1.zip",
+      "file": "mowzies-mobs-epic-fight-compat-WOM-INTEGRATION_1.6-1.20.1.zip",
+      "url": "https://www.curseforge.com/api/v1/mods/1064184/files/9426635/download",
+      "size": 4718,
+      "sha512": null,
+      "declaredDependencies": [],
+      "gameVersions": [
+        "1.20.1",
+        "1.19.2"
+      ],
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "id": "fighting-styles",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/epic-fight-fighting-styles/files/5526412",
+      "version": "EFFS: Kokusen added.",
+      "file": "effs-1.1.0.jar",
+      "url": "https://www.curseforge.com/api/v1/mods/1030071/files/5526412/download",
+      "size": 1626108,
+      "sha512": null,
+      "declaredDependencies": [],
+      "gameVersions": [
+        "1.20.1",
+        "Forge"
+      ],
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "id": "animation-studio",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/epic-fight-animation-studio/files/9472356",
+      "version": "efas-0.13.0-beta.1.jar",
+      "file": "efas-0.13.0-beta.1.jar",
+      "url": "https://www.curseforge.com/api/v1/mods/1786845/files/9472356/download",
+      "size": 491215,
+      "sha512": null,
+      "declaredDependencies": [
+        {
+          "id": 405076,
+          "name": "Epic Fight",
+          "authorName": "maninthe_home",
+          "logoUrl": "https://media.forgecdn.net/avatars/2037/703/639246060366881564.webp",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "RequiredDependency",
+          "slug": "epic-fight-mod"
+        },
+        {
+          "id": 1268823,
+          "name": "Epic Fight - Avalon",
+          "authorName": "merlin204",
+          "logoUrl": "https://media.forgecdn.net/avatars/1279/667/638832140329395685.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "RequiredDependency",
+          "slug": "epic-fight-avalon"
+        },
+        {
+          "id": 1184379,
+          "name": "Epic Fight - Invincible Lib",
+          "authorName": "P1nero",
+          "logoUrl": "https://media.forgecdn.net/avatars/1161/824/638730712096024241.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "RequiredDependency",
+          "slug": "epic-fight-invincible"
+        }
+      ],
+      "gameVersions": [
+        "Client",
+        "1.20.1",
+        "Forge"
+      ],
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "id": "epic-spells-wizards",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/epic-spells-n-wizards-epic-fight-x-irons-spells/files/9669348",
+      "version": "epicspellsnwizards-1.0.1.jar",
+      "file": "epicspellsnwizards-1.0.1.jar",
+      "url": "https://www.curseforge.com/api/v1/mods/1715710/files/9669348/download",
+      "size": 163536,
+      "sha512": null,
+      "declaredDependencies": [
+        {
+          "id": 405076,
+          "name": "Epic Fight",
+          "authorName": "maninthe_home",
+          "logoUrl": "https://media.forgecdn.net/avatars/2037/703/639246060366881564.webp",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "RequiredDependency",
+          "slug": "epic-fight-mod"
+        },
+        {
+          "id": 1036425,
+          "name": "Epic Fight - Rapier Moveset Addon",
+          "authorName": "YonchiChikito",
+          "logoUrl": "https://media.forgecdn.net/avatars/1287/41/638836988287936265.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "RequiredDependency",
+          "slug": "epic-fight-mod-rapier-moveset-addon"
+        },
+        {
+          "id": 1454101,
+          "name": "Epic Fight Skill - Iron's Spells 'n Spellbooks",
+          "authorName": "merlin204",
+          "logoUrl": "https://media.forgecdn.net/avatars/1661/685/639058343731008611.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "RequiredDependency",
+          "slug": "epic-fight-skill-irons-spells-n-spellbooks"
+        },
+        {
+          "id": 1109064,
+          "name": "Epic Fight x Iron's Spells: Enhanced Animations",
+          "authorName": "YukamiNeeSan",
+          "logoUrl": "https://media.forgecdn.net/avatars/1086/405/638628574369991281.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "RequiredDependency",
+          "slug": "epic-fight-x-irons-spells-enhanced-animations"
+        },
+        {
+          "id": 1434276,
+          "name": "EpicFight-Extra",
+          "authorName": "asanginxst",
+          "logoUrl": "https://media.forgecdn.net/avatars/1621/734/639042755186476394.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "OptionalDependency",
+          "slug": "epicfight-extra"
+        },
+        {
+          "id": 1352485,
+          "name": "GTBC's Geomancy Plus - Iron's Spells Addon",
+          "authorName": "GameTechBC",
+          "logoUrl": "https://media.forgecdn.net/avatars/1453/132/638942924630042879.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "OptionalDependency",
+          "slug": "gtbcs-geomancy-plus"
+        },
+        {
+          "id": 1664976,
+          "name": "Iron Spells  X Epic Fight",
+          "authorName": "tmfritz_",
+          "logoUrl": "https://media.forgecdn.net/avatars/2001/981/639230778759440027.jpg",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "RequiredDependency",
+          "slug": "irons-x-epic-comp"
+        },
+        {
+          "id": 855414,
+          "name": "Iron's Spells 'n Spellbooks",
+          "authorName": "Iron431",
+          "logoUrl": "https://media.forgecdn.net/avatars/871/265/638288661913483053.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "RequiredDependency",
+          "slug": "irons-spells-n-spellbooks"
+        },
+        {
+          "id": 1690865,
+          "name": "Iron's Spells 'n Spellbooks: Elden Ring",
+          "authorName": "shuimo0413",
+          "logoUrl": "https://media.forgecdn.net/avatars/2039/913/639247064119856358.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "OptionalDependency",
+          "slug": "irons-spells-n-spellbooks-elden-ring"
+        },
+        {
+          "id": 1224162,
+          "name": "Magic From The East",
+          "authorName": "WarFhran",
+          "logoUrl": "https://media.forgecdn.net/avatars/1203/196/638780611703268926.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "OptionalDependency",
+          "slug": "magic-from-the-east"
+        },
+        {
+          "id": 1046916,
+          "name": "T.O Magic 'n Extras - Iron's Spells Addon",
+          "authorName": "GameTechBC",
+          "logoUrl": "https://media.forgecdn.net/avatars/1354/691/638880147819701225.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "OptionalDependency",
+          "slug": "to-tweaks-irons-spells"
+        },
+        {
+          "id": 1519158,
+          "name": "Wind's Spellbooks : Iron's Spells 'n Spellbooks Addon",
+          "authorName": "raptorzizi",
+          "logoUrl": "https://media.forgecdn.net/avatars/1765/416/639122265656524294.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "OptionalDependency",
+          "slug": "winds-spellbooks-irons-spells-n-spellbooks-addon"
+        },
+        {
+          "id": 1739816,
+          "name": "[CS] Curse Spells  - Iron's Spells Addon",
+          "authorName": "iriririri",
+          "logoUrl": "https://media.forgecdn.net/avatars/2110/883/639273427687065750.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "OptionalDependency",
+          "slug": "cs-curse-spells-irons-spells-addon"
+        }
+      ],
+      "gameVersions": [
+        "Client",
+        "1.20.1",
+        "Forge",
+        "Server"
+      ],
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "id": "irons-spells",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/irons-spells-n-spellbooks/files/9702213",
+      "version": "v1.20.1-3.16.4",
+      "file": "irons_spellbooks-1.20.1-3.16.4.jar",
+      "url": "https://www.curseforge.com/api/v1/mods/855414/files/9702213/download",
+      "size": 15553271,
+      "sha512": null,
+      "declaredDependencies": [
+        {
+          "id": 309927,
+          "name": "Curios API",
+          "authorName": "TheIllusiveC4",
+          "logoUrl": "https://media.forgecdn.net/avatars/195/772/636881112930494939.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "RequiredDependency",
+          "slug": "curios"
+        },
+        {
+          "id": 388172,
+          "name": "GeckoLib",
+          "authorName": "Gecko",
+          "logoUrl": "https://media.forgecdn.net/avatars/1081/393/638621132937140582.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "RequiredDependency",
+          "slug": "geckolib"
+        },
+        {
+          "id": 1492763,
+          "name": "Iron's Lib",
+          "authorName": "Iron431",
+          "logoUrl": "https://media.forgecdn.net/avatars/1751/340/639114646834174687.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "RequiredDependency",
+          "slug": "irons-lib"
+        },
+        {
+          "id": 658587,
+          "name": "playerAnimator",
+          "authorName": "KosmX",
+          "logoUrl": "https://media.forgecdn.net/avatars/588/418/637958435315527412.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "RequiredDependency",
+          "slug": "playeranimator"
+        }
+      ],
+      "gameVersions": [
+        "Client",
+        "1.20.1",
+        "Forge",
+        "Server"
+      ],
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "id": "jujutsucraft",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/sorceryfight/files/9146690",
+      "version": "JujutsuCraft-ver51-forge-1.20.1.jar",
+      "file": "JujutsuCraft-ver51-forge-1.20.1.jar",
+      "url": "https://www.curseforge.com/api/v1/mods/471288/files/9146690/download",
+      "size": 16810987,
+      "sha512": null,
+      "declaredDependencies": [
+        {
+          "id": 388172,
+          "name": "GeckoLib",
+          "authorName": "Gecko",
+          "logoUrl": "https://media.forgecdn.net/avatars/1081/393/638621132937140582.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "RequiredDependency",
+          "slug": "geckolib"
+        },
+        {
+          "id": 658587,
+          "name": "playerAnimator",
+          "authorName": "KosmX",
+          "logoUrl": "https://media.forgecdn.net/avatars/588/418/637958435315527412.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "RequiredDependency",
+          "slug": "playeranimator"
+        }
+      ],
+      "gameVersions": [
+        "Client",
+        "1.20.1",
+        "Forge",
+        "Server"
+      ],
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "id": "jujutsu-compat",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/epic-fight-x-jujutsucraft-compatability-mod/files/5900123",
+      "version": "EpicJujutsuVer20.9.40.jar",
+      "file": "EpicJujutsuVer20.9.40.jar",
+      "url": "https://www.curseforge.com/api/v1/mods/994606/files/5900123/download",
+      "size": 272053,
+      "sha512": null,
+      "declaredDependencies": [],
+      "gameVersions": [
+        "1.20.1",
+        "Forge"
+      ],
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "id": "jujutsu-epic",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/jujutsu-epic-jujutsu-craft-x-epic-fight/files/9576146",
+      "version": "jujutsuepic-6.3.jar",
+      "file": "jujutsuepic-6.3.jar",
+      "url": "https://www.curseforge.com/api/v1/mods/1539110/files/9576146/download",
+      "size": 319714,
+      "sha512": null,
+      "declaredDependencies": [
+        {
+          "id": 918614,
+          "name": "Weapons of Miracles - epic fight",
+          "authorName": "reascer",
+          "logoUrl": "https://media.forgecdn.net/avatars/884/152/638318074504658168.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "RequiredDependency",
+          "slug": "weapons-of-miracles-epicfight"
+        }
+      ],
+      "gameVersions": [
+        "1.20.1",
+        "Forge",
+        "Server"
+      ],
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "id": "epic-foes",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/epic-foes/files/8679180",
+      "version": "epic_mobs-1.5.4.jar",
+      "file": "epic_mobs-1.5.4.jar",
+      "url": "https://www.curseforge.com/api/v1/mods/1520332/files/8679180/download",
+      "size": 96021896,
+      "sha512": null,
+      "declaredDependencies": [
+        {
+          "id": 1339577,
+          "name": "Epic Fight - Better lock on",
+          "authorName": "ShelMarow",
+          "logoUrl": "https://media.forgecdn.net/avatars/1426/315/638923886666820508.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "OptionalDependency",
+          "slug": "better-lock-on"
+        },
+        {
+          "id": 1511653,
+          "name": "Epic Fight x Better Lock On: Movement & Camera Fixes",
+          "authorName": "Seramicx",
+          "logoUrl": "https://media.forgecdn.net/avatars/1776/512/639127883547515031.gif",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "OptionalDependency",
+          "slug": "epic-fight-x-better-lock-on-better-third-person-qol-fixes"
+        },
+        {
+          "id": 1151542,
+          "name": "EpicFight : Resurrection",
+          "authorName": "Corrupt_Dog",
+          "logoUrl": "https://media.forgecdn.net/avatars/1164/136/638733920756676228.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "RequiredDependency",
+          "slug": "epicfight-resurrection"
+        },
+        {
+          "id": 1307848,
+          "name": "EpicFight-Nightfall",
+          "authorName": "Super_Awesome_Baby",
+          "logoUrl": "https://media.forgecdn.net/avatars/1675/881/639065584997575940.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "RequiredDependency",
+          "slug": "epicfight-nightfall"
+        },
+        {
+          "id": 918614,
+          "name": "Weapons of Miracles - epic fight",
+          "authorName": "reascer",
+          "logoUrl": "https://media.forgecdn.net/avatars/884/152/638318074504658168.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "RequiredDependency",
+          "slug": "weapons-of-miracles-epicfight"
+        }
+      ],
+      "gameVersions": [
+        "Client",
+        "1.20.1",
+        "Forge",
+        "1.20",
+        "Server"
+      ],
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "id": "dungeons-combat-epicfied",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/dungeons-and-combat-epicfied/files/9638003",
+      "version": "dac_epicfied-2.0.1.jar",
+      "file": "dac_epicfied-2.0.1.jar",
+      "url": "https://www.curseforge.com/api/v1/mods/1729231/files/9638003/download",
+      "size": 2570786,
+      "sha512": null,
+      "declaredDependencies": [
+        {
+          "id": 1377795,
+          "name": "Combat Evolution",
+          "authorName": "ShelMarow",
+          "logoUrl": "https://media.forgecdn.net/avatars/1505/282/638977634682418918.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "RequiredDependency",
+          "slug": "combat-evolution"
+        },
+        {
+          "id": 1128235,
+          "name": "Dungeons And Combat",
+          "authorName": "Tohirogosu",
+          "logoUrl": "https://media.forgecdn.net/avatars/1149/19/638716122315634730.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "RequiredDependency",
+          "slug": "dungeons-and-combat"
+        },
+        {
+          "id": 1286233,
+          "name": "Dungeons And Combat x Iron's Spells",
+          "authorName": "skydude_",
+          "logoUrl": "https://media.forgecdn.net/avatars/1318/269/638857058045768079.webp",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "RequiredDependency",
+          "slug": "dungeons-and-combat-x-irons-spells"
+        },
+        {
+          "id": 405076,
+          "name": "Epic Fight",
+          "authorName": "maninthe_home",
+          "logoUrl": "https://media.forgecdn.net/avatars/2037/703/639246060366881564.webp",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "RequiredDependency",
+          "slug": "epic-fight-mod"
+        },
+        {
+          "id": 1109064,
+          "name": "Epic Fight x Iron's Spells: Enhanced Animations",
+          "authorName": "YukamiNeeSan",
+          "logoUrl": "https://media.forgecdn.net/avatars/1086/405/638628574369991281.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "RequiredDependency",
+          "slug": "epic-fight-x-irons-spells-enhanced-animations"
+        },
+        {
+          "id": 1729266,
+          "name": "Epic Fight: EWP",
+          "authorName": "Dhaseal",
+          "logoUrl": "https://media.forgecdn.net/avatars/2095/914/639268402273139779.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "OptionalDependency",
+          "slug": "epic-fight-ewp"
+        },
+        {
+          "id": 1587633,
+          "name": "Epic Fight: Weapons of Miracles Expansion (wom plus)",
+          "authorName": "Nexo",
+          "logoUrl": "https://media.forgecdn.net/avatars/1889/843/639182313185774542.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "RequiredDependency",
+          "slug": "epic-fight-weapons-of-miracles-expansion-wom-plus"
+        },
+        {
+          "id": 1151542,
+          "name": "EpicFight : Resurrection",
+          "authorName": "Corrupt_Dog",
+          "logoUrl": "https://media.forgecdn.net/avatars/1164/136/638733920756676228.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "RequiredDependency",
+          "slug": "epicfight-resurrection"
+        },
+        {
+          "id": 1434276,
+          "name": "EpicFight-Extra",
+          "authorName": "asanginxst",
+          "logoUrl": "https://media.forgecdn.net/avatars/1621/734/639042755186476394.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "RequiredDependency",
+          "slug": "epicfight-extra"
+        },
+        {
+          "id": 1307848,
+          "name": "EpicFight-Nightfall",
+          "authorName": "Super_Awesome_Baby",
+          "logoUrl": "https://media.forgecdn.net/avatars/1675/881/639065584997575940.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "RequiredDependency",
+          "slug": "epicfight-nightfall"
+        },
+        {
+          "id": 855414,
+          "name": "Iron's Spells 'n Spellbooks",
+          "authorName": "Iron431",
+          "logoUrl": "https://media.forgecdn.net/avatars/871/265/638288661913483053.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "RequiredDependency",
+          "slug": "irons-spells-n-spellbooks"
+        },
+        {
+          "id": 918614,
+          "name": "Weapons of Miracles - epic fight",
+          "authorName": "reascer",
+          "logoUrl": "https://media.forgecdn.net/avatars/884/152/638318074504658168.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "RequiredDependency",
+          "slug": "weapons-of-miracles-epicfight"
+        }
+      ],
+      "gameVersions": [
+        "Client",
+        "1.20.1",
+        "Forge",
+        "Server"
+      ],
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "id": "wukong",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/epic-fight-wukong-moveset/files/6451882",
+      "version": "wukong-forge1.20.1-20.2.0.jar",
+      "file": "wukong-forge1.20.1-20.2.0.jar",
+      "url": "https://www.curseforge.com/api/v1/mods/1114622/files/6451882/download",
+      "size": 6900522,
+      "sha512": null,
+      "declaredDependencies": [
+        {
+          "id": 405076,
+          "name": "Epic Fight",
+          "authorName": "maninthe_home",
+          "logoUrl": "https://media.forgecdn.net/avatars/2037/703/639246060366881564.webp",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "RequiredDependency",
+          "slug": "epic-fight-mod"
+        },
+        {
+          "id": 388172,
+          "name": "GeckoLib",
+          "authorName": "Gecko",
+          "logoUrl": "https://media.forgecdn.net/avatars/1081/393/638621132937140582.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "RequiredDependency",
+          "slug": "geckolib"
+        }
+      ],
+      "gameVersions": [
+        "Client",
+        "1.20.1",
+        "Forge",
+        "Server"
+      ],
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "id": "warriors-of-world-2",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/guerreros-del-mundo-2/files/7008014",
+      "version": "WarriorsOfWorld2-1.1.1-forge-1.20.1.jar",
+      "file": "WarriorsOfWorld2-1.1.1-forge-1.20.1.jar",
+      "url": "https://www.curseforge.com/api/v1/mods/1239499/files/7008014/download",
+      "size": 22925964,
+      "sha512": null,
+      "declaredDependencies": [
+        {
+          "id": 1289060,
+          "name": "Warriors Of World  2 - Samurais",
+          "authorName": "DarkShadowWarrior",
+          "logoUrl": "https://media.forgecdn.net/avatars/1464/252/638950460151463251.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "RequiredDependency",
+          "slug": "warriors-of-world-2-samurais"
+        },
+        {
+          "id": 1307070,
+          "name": "Warriors Of World 2 - Knights",
+          "authorName": "DarkShadowWarrior",
+          "logoUrl": "https://media.forgecdn.net/avatars/1464/247/638950457736324983.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "RequiredDependency",
+          "slug": "warriors-of-world-2-knights"
+        }
+      ],
+      "gameVersions": [
+        "Client",
+        "1.20.1",
+        "Forge"
+      ],
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "id": "dependency-309927",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/curios/files/6418456",
+      "version": "curios-forge-5.14.1+1.20.1.jar",
+      "file": "curios-forge-5.14.1+1.20.1.jar",
+      "url": "https://www.curseforge.com/api/v1/mods/309927/files/6418456/download",
+      "size": 398066,
+      "sha512": null,
+      "declaredDependencies": [],
+      "gameVersions": [
+        "NeoForge",
+        "1.20.1",
+        "Forge",
+        "1.20"
+      ],
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "id": "dependency-1001614",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/lionfish-api/files/8095554",
+      "version": "lionfishapi-3.0.jar",
+      "file": "lionfishapi-3.0.jar",
+      "url": "https://www.curseforge.com/api/v1/mods/1001614/files/8095554/download",
+      "size": 101931,
+      "sha512": null,
+      "declaredDependencies": [],
+      "gameVersions": [
+        "Client",
+        "1.20.1",
+        "Forge",
+        "Server"
+      ],
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "id": "dependency-1268823",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/epic-fight-avalon/files/8849430",
+      "version": "epic_fight_avalon-20.12.6.5.jar",
+      "file": "epic_fight_avalon-20.12.6.5.jar",
+      "url": "https://www.curseforge.com/api/v1/mods/1268823/files/8849430/download",
+      "size": 645350,
+      "sha512": null,
+      "declaredDependencies": [
+        {
+          "id": 405076,
+          "name": "Epic Fight",
+          "authorName": "maninthe_home",
+          "logoUrl": "https://media.forgecdn.net/avatars/2037/703/639246060366881564.webp",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "RequiredDependency",
+          "slug": "epic-fight-mod"
+        }
+      ],
+      "gameVersions": [
+        "Client",
+        "1.20.1",
+        "Forge",
+        "Server"
+      ],
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "id": "dependency-1497274",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/sl-library/files/9380290",
+      "version": "SL-Library-PRE-2.0-1.20.1+[Forge].jar",
+      "file": "SL-Library-PRE-2.0-1.20.1-Forge.jar",
+      "url": "https://www.curseforge.com/api/v1/mods/1497274/files/9380290/download",
+      "size": 510111,
+      "sha512": null,
+      "declaredDependencies": [
+        {
+          "id": 243190,
+          "name": "Shoulder Surfing Reloaded",
+          "authorName": "_ForgeUser21552638",
+          "logoUrl": "https://media.forgecdn.net/avatars/1184/546/638758448093002750.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "OptionalDependency",
+          "slug": "shoulder-surfing-reloaded"
+        }
+      ],
+      "gameVersions": [
+        "Client",
+        "1.20.1",
+        "Forge",
+        "Server"
+      ],
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "id": "dependency-1497320",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/slm-codex/files/9120994",
+      "version": "SLM-Codex-1.5-1.20.1+[Forge].jar",
+      "file": "SLM-Codex-1.5-1.20.1+[Forge].jar",
+      "url": "https://www.curseforge.com/api/v1/mods/1497320/files/9120994/download",
+      "size": 240516,
+      "sha512": null,
+      "declaredDependencies": [
+        {
+          "id": 309927,
+          "name": "Curios API",
+          "authorName": "TheIllusiveC4",
+          "logoUrl": "https://media.forgecdn.net/avatars/195/772/636881112930494939.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "OptionalDependency",
+          "slug": "curios"
+        },
+        {
+          "id": 405076,
+          "name": "Epic Fight",
+          "authorName": "maninthe_home",
+          "logoUrl": "https://media.forgecdn.net/avatars/2037/703/639246060366881564.webp",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "OptionalDependency",
+          "slug": "epic-fight-mod"
+        },
+        {
+          "id": 1497274,
+          "name": "SL Library",
+          "authorName": "Sleys",
+          "logoUrl": "https://media.forgecdn.net/avatars/1733/18/639103079675965597.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "RequiredDependency",
+          "slug": "sl-library"
+        }
+      ],
+      "gameVersions": [
+        "Client",
+        "1.20.1",
+        "Forge",
+        "Server"
+      ],
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "id": "dependency-1497964",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/slm-elements/files/9120979",
+      "version": "SLM-Elements-1.2-1.20.1+[Forge].jar",
+      "file": "SLM-Elements-1.2-1.20.1+[Forge].jar",
+      "url": "https://www.curseforge.com/api/v1/mods/1497964/files/9120979/download",
+      "size": 521022,
+      "sha512": null,
+      "declaredDependencies": [],
+      "gameVersions": [
+        "Client",
+        "1.20.1",
+        "Forge",
+        "Server"
+      ],
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "id": "dependency-1499933",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/slm-epic-fight/files/9380296",
+      "version": "SLM-EpicFight-1.4.1-1.20.1+[Forge].jar",
+      "file": "SLM-EpicFight-1.4.1-1.20.1-Forge.jar",
+      "url": "https://www.curseforge.com/api/v1/mods/1499933/files/9380296/download",
+      "size": 289015,
+      "sha512": null,
+      "declaredDependencies": [
+        {
+          "id": 405076,
+          "name": "Epic Fight",
+          "authorName": "maninthe_home",
+          "logoUrl": "https://media.forgecdn.net/avatars/2037/703/639246060366881564.webp",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "RequiredDependency",
+          "slug": "epic-fight-mod"
+        },
+        {
+          "id": 1497274,
+          "name": "SL Library",
+          "authorName": "Sleys",
+          "logoUrl": "https://media.forgecdn.net/avatars/1733/18/639103079675965597.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "RequiredDependency",
+          "slug": "sl-library"
+        }
+      ],
+      "gameVersions": [
+        "Client",
+        "1.20.1",
+        "Forge",
+        "Server"
+      ],
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "id": "dependency-1497920",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/slm-shader/files/9202391",
+      "version": "SLM-Shaders-3.0.1-1.20.1+[Forge].jar",
+      "file": "SLM-Shaders-3.0.1-1.20.1+[Forge].jar",
+      "url": "https://www.curseforge.com/api/v1/mods/1497920/files/9202391/download",
+      "size": 634928,
+      "sha512": null,
+      "declaredDependencies": [
+        {
+          "id": 455508,
+          "name": "Iris Shaders",
+          "authorName": "coderbot",
+          "logoUrl": "https://media.forgecdn.net/avatars/1002/450/638522657871453967.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "OptionalDependency",
+          "slug": "irisshaders"
+        },
+        {
+          "id": 581495,
+          "name": "Oculus",
+          "authorName": "Asek3",
+          "logoUrl": "https://media.forgecdn.net/avatars/495/526/637808944989585825.jpeg",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "OptionalDependency",
+          "slug": "oculus"
+        },
+        {
+          "id": 1497274,
+          "name": "SL Library",
+          "authorName": "Sleys",
+          "logoUrl": "https://media.forgecdn.net/avatars/1733/18/639103079675965597.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "RequiredDependency",
+          "slug": "sl-library"
+        }
+      ],
+      "gameVersions": [
+        "Client",
+        "1.20.1",
+        "Forge",
+        "Server"
+      ],
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "id": "dependency-1654577",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/epicfight-global-stun/files/9089709",
+      "version": "epicfight_globalstun-1.20.1-1.1.jar",
+      "file": "epicfight_globalstun-1.20.1-1.1.jar",
+      "url": "https://www.curseforge.com/api/v1/mods/1654577/files/9089709/download",
+      "size": 26944,
+      "sha512": null,
+      "declaredDependencies": [],
+      "gameVersions": [
+        "Client",
+        "1.20.1",
+        "Forge",
+        "Server"
+      ],
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "id": "dependency-1314084",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/bossesrise/files/8123166",
+      "version": "[2.1.2 - Forge 1.20.1]",
+      "file": "block_factorys_bosses-2.1.2-forge-1.20.1.jar",
+      "url": "https://www.curseforge.com/api/v1/mods/1314084/files/8123166/download",
+      "size": 23963009,
+      "sha512": null,
+      "declaredDependencies": [
+        {
+          "id": 388172,
+          "name": "GeckoLib",
+          "authorName": "Gecko",
+          "logoUrl": "https://media.forgecdn.net/avatars/1081/393/638621132937140582.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "RequiredDependency",
+          "slug": "geckolib"
+        }
+      ],
+      "gameVersions": [
+        "Client",
+        "1.20.1",
+        "Forge",
+        "Server"
+      ],
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "id": "dependency-1463482",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/epic-fight-dawn-day/files/9755754",
+      "version": "Epicfight - DawnDay: 20.15.1.20.1",
+      "file": "EpicfightDawnDay-20.15.1.20.1.jar",
+      "url": "https://www.curseforge.com/api/v1/mods/1463482/files/9755754/download",
+      "size": 43402868,
+      "sha512": null,
+      "declaredDependencies": [
+        {
+          "id": 1377795,
+          "name": "Combat Evolution",
+          "authorName": "ShelMarow",
+          "logoUrl": "https://media.forgecdn.net/avatars/1505/282/638977634682418918.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "OptionalDependency",
+          "slug": "combat-evolution"
+        },
+        {
+          "id": 405076,
+          "name": "Epic Fight",
+          "authorName": "maninthe_home",
+          "logoUrl": "https://media.forgecdn.net/avatars/2037/703/639246060366881564.webp",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "RequiredDependency",
+          "slug": "epic-fight-mod"
+        }
+      ],
+      "gameVersions": [
+        "Client",
+        "1.20.1",
+        "Forge",
+        "Server"
+      ],
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "id": "dependency-1434276",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/epicfight-extra/files/8681446",
+      "version": "1.2.1-mc1.20.1-hotfix.jar",
+      "file": "epicfight-extra-1.2.1-mc1.20.1-forge-all.jar",
+      "url": "https://www.curseforge.com/api/v1/mods/1434276/files/8681446/download",
+      "size": 23712049,
+      "sha512": null,
+      "declaredDependencies": [
+        {
+          "id": 405076,
+          "name": "Epic Fight",
+          "authorName": "maninthe_home",
+          "logoUrl": "https://media.forgecdn.net/avatars/2037/703/639246060366881564.webp",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "RequiredDependency",
+          "slug": "epic-fight-mod"
+        }
+      ],
+      "gameVersions": [
+        "Client",
+        "1.20.1",
+        "Forge",
+        "Server"
+      ],
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "id": "dependency-388172",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/geckolib/files/9730442",
+      "version": "geckolib-forge-1.20.1-4.8.5.jar",
+      "file": "geckolib-forge-1.20.1-4.8.5.jar",
+      "url": "https://www.curseforge.com/api/v1/mods/388172/files/9730442/download",
+      "size": 1044857,
+      "sha512": null,
+      "declaredDependencies": [
+        {
+          "id": 959388,
+          "name": "Iris/Oculus & GeckoLib Compat (Deprecated)",
+          "authorName": "ElocinDev",
+          "logoUrl": "https://media.forgecdn.net/avatars/930/61/638402549909663881.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "Incompatible",
+          "slug": "geckoanimfix"
+        }
+      ],
+      "gameVersions": [
+        "Client",
+        "1.20.1",
+        "Forge",
+        "Server"
+      ],
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "id": "dependency-1184379",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/epic-fight-invincible/files/7679941",
+      "version": "20.14.8.2-mc1.20.1-forge",
+      "file": "epic-fight-invincible-lib-20.14.8.2-mc1.20.1-forge.jar",
+      "url": "https://www.curseforge.com/api/v1/mods/1184379/files/7679941/download",
+      "size": 268536,
+      "sha512": null,
+      "declaredDependencies": [
+        {
+          "id": 405076,
+          "name": "Epic Fight",
+          "authorName": "maninthe_home",
+          "logoUrl": "https://media.forgecdn.net/avatars/2037/703/639246060366881564.webp",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "RequiredDependency",
+          "slug": "epic-fight-mod"
+        }
+      ],
+      "gameVersions": [
+        "1.20.1",
+        "Forge"
+      ],
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "id": "dependency-1091499",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/battle-arts-api/files/7935961",
+      "version": "Battle Arts API 20.14.16.5",
+      "file": "BattleartsApi-20.14.16.5.jar",
+      "url": "https://www.curseforge.com/api/v1/mods/1091499/files/7935961/download",
+      "size": 237072,
+      "sha512": null,
+      "declaredDependencies": [
+        {
+          "id": 405076,
+          "name": "Epic Fight",
+          "authorName": "maninthe_home",
+          "logoUrl": "https://media.forgecdn.net/avatars/2037/703/639246060366881564.webp",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "RequiredDependency",
+          "slug": "epic-fight-mod"
+        }
+      ],
+      "gameVersions": [
+        "Client",
+        "1.20.1",
+        "Forge",
+        "Server"
+      ],
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "id": "dependency-1036425",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/epic-fight-mod-rapier-moveset-addon/files/8078907",
+      "version": "refm-0.3.11-20.14.jar",
+      "file": "refm-0.3.11-1.20.1.jar",
+      "url": "https://www.curseforge.com/api/v1/mods/1036425/files/8078907/download",
+      "size": 2850059,
+      "sha512": null,
+      "declaredDependencies": [
+        {
+          "id": 405076,
+          "name": "Epic Fight",
+          "authorName": "maninthe_home",
+          "logoUrl": "https://media.forgecdn.net/avatars/2037/703/639246060366881564.webp",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "RequiredDependency",
+          "slug": "epic-fight-mod"
+        }
+      ],
+      "gameVersions": [
+        "Client",
+        "1.20.1",
+        "Forge",
+        "Server"
+      ],
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "id": "dependency-1454101",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/epic-fight-skill-irons-spells-n-spellbooks/files/7644948",
+      "version": "efs_iss-1.0.3.jar",
+      "file": "efs_iss-1.0.3.jar",
+      "url": "https://www.curseforge.com/api/v1/mods/1454101/files/7644948/download",
+      "size": 299741,
+      "sha512": null,
+      "declaredDependencies": [
+        {
+          "id": 405076,
+          "name": "Epic Fight",
+          "authorName": "maninthe_home",
+          "logoUrl": "https://media.forgecdn.net/avatars/2037/703/639246060366881564.webp",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "RequiredDependency",
+          "slug": "epic-fight-mod"
+        },
+        {
+          "id": 855414,
+          "name": "Iron's Spells 'n Spellbooks",
+          "authorName": "Iron431",
+          "logoUrl": "https://media.forgecdn.net/avatars/871/265/638288661913483053.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "RequiredDependency",
+          "slug": "irons-spells-n-spellbooks"
+        }
+      ],
+      "gameVersions": [
+        "Client",
+        "1.20.1",
+        "Forge",
+        "Server"
+      ],
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "id": "dependency-1109064",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/epic-fight-x-irons-spells-enhanced-animations/files/7424091",
+      "version": "efiscompat-2.6.0-forge.jar",
+      "file": "efiscompat-2.6.0.jar",
+      "url": "https://www.curseforge.com/api/v1/mods/1109064/files/7424091/download",
+      "size": 247739,
+      "sha512": null,
+      "declaredDependencies": [],
+      "gameVersions": [
+        "Client",
+        "1.20.1",
+        "Forge",
+        "Server"
+      ],
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "id": "dependency-1664976",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/irons-x-epic-comp/files/9747485",
+      "version": "Iron Spells X Epic Fight 1.6.3 - Forge 1.20.1",
+      "file": "irons-spells-epicfight-armor-compat-1.6.3-mc1.20.1-forge.jar",
+      "url": "https://www.curseforge.com/api/v1/mods/1664976/files/9747485/download",
+      "size": 64674,
+      "sha512": null,
+      "declaredDependencies": [
+        {
+          "id": 405076,
+          "name": "Epic Fight",
+          "authorName": "maninthe_home",
+          "logoUrl": "https://media.forgecdn.net/avatars/2037/703/639246060366881564.webp",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "RequiredDependency",
+          "slug": "epic-fight-mod"
+        },
+        {
+          "id": 388172,
+          "name": "GeckoLib",
+          "authorName": "Gecko",
+          "logoUrl": "https://media.forgecdn.net/avatars/1081/393/638621132937140582.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "RequiredDependency",
+          "slug": "geckolib"
+        },
+        {
+          "id": 855414,
+          "name": "Iron's Spells 'n Spellbooks",
+          "authorName": "Iron431",
+          "logoUrl": "https://media.forgecdn.net/avatars/871/265/638288661913483053.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "RequiredDependency",
+          "slug": "irons-spells-n-spellbooks"
+        }
+      ],
+      "gameVersions": [
+        "Client",
+        "1.20.1",
+        "Forge",
+        "Server"
+      ],
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "id": "dependency-1492763",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/irons-lib/files/9687937",
+      "version": "irons_lib-1.20.1-2.4.0",
+      "file": "irons_lib-1.20.1-2.4.0.jar",
+      "url": "https://www.curseforge.com/api/v1/mods/1492763/files/9687937/download",
+      "size": 1152936,
+      "sha512": null,
+      "declaredDependencies": [
+        {
+          "id": 388172,
+          "name": "GeckoLib",
+          "authorName": "Gecko",
+          "logoUrl": "https://media.forgecdn.net/avatars/1081/393/638621132937140582.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "RequiredDependency",
+          "slug": "geckolib"
+        }
+      ],
+      "gameVersions": [
+        "Client",
+        "1.20.1",
+        "Forge",
+        "Server"
+      ],
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "id": "dependency-658587",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/playeranimator/files/4587214",
+      "version": "player-animation-lib-forge-1.0.2-rc1+1.20.jar",
+      "file": "player-animation-lib-forge-1.0.2-rc1+1.20.jar",
+      "url": "https://www.curseforge.com/api/v1/mods/658587/files/4587214/download",
+      "size": 181437,
+      "sha512": null,
+      "declaredDependencies": [
+        {
+          "id": 623373,
+          "name": "bendy-lib",
+          "authorName": "KosmX",
+          "logoUrl": "https://media.forgecdn.net/avatars/546/337/637881438724303278.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "OptionalDependency",
+          "slug": "bendy-lib"
+        }
+      ],
+      "gameVersions": [
+        "1.20.1",
+        "Forge",
+        "1.20"
+      ],
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "id": "dependency-1377795",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/combat-evolution/files/9745809",
+      "version": "CombatEvolution-2.3.7-Forge-1.20.1.jar",
+      "file": "CombatEvolution-2.3.7-Forge-1.20.1.jar",
+      "url": "https://www.curseforge.com/api/v1/mods/1377795/files/9745809/download",
+      "size": 3263643,
+      "sha512": null,
+      "declaredDependencies": [
+        {
+          "id": 405076,
+          "name": "Epic Fight",
+          "authorName": "maninthe_home",
+          "logoUrl": "https://media.forgecdn.net/avatars/2037/703/639246060366881564.webp",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "RequiredDependency",
+          "slug": "epic-fight-mod"
+        }
+      ],
+      "gameVersions": [
+        "Client",
+        "1.20.1",
+        "Forge",
+        "Server"
+      ],
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "id": "dependency-1128235",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/dungeons-and-combat/files/7193486",
+      "version": "dungeons_and_combat-1.2.4-forge-1.20.1.jar",
+      "file": "dungeons_and_combat-1.2.4-forge-1.20.1.jar",
+      "url": "https://www.curseforge.com/api/v1/mods/1128235/files/7193486/download",
+      "size": 12598772,
+      "sha512": null,
+      "declaredDependencies": [
+        {
+          "id": 309927,
+          "name": "Curios API",
+          "authorName": "TheIllusiveC4",
+          "logoUrl": "https://media.forgecdn.net/avatars/195/772/636881112930494939.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "RequiredDependency",
+          "slug": "curios"
+        },
+        {
+          "id": 388172,
+          "name": "GeckoLib",
+          "authorName": "Gecko",
+          "logoUrl": "https://media.forgecdn.net/avatars/1081/393/638621132937140582.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "RequiredDependency",
+          "slug": "geckolib"
+        }
+      ],
+      "gameVersions": [
+        "1.20.1",
+        "Forge"
+      ],
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "id": "dependency-1286233",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/dungeons-and-combat-x-irons-spells/files/8021301",
+      "version": "dacxirons-1.5.4.jar",
+      "file": "dacxirons-1.5.4.jar",
+      "url": "https://www.curseforge.com/api/v1/mods/1286233/files/8021301/download",
+      "size": 423500,
+      "sha512": null,
+      "declaredDependencies": [
+        {
+          "id": 1128235,
+          "name": "Dungeons And Combat",
+          "authorName": "Tohirogosu",
+          "logoUrl": "https://media.forgecdn.net/avatars/1149/19/638716122315634730.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "RequiredDependency",
+          "slug": "dungeons-and-combat"
+        },
+        {
+          "id": 855414,
+          "name": "Iron's Spells 'n Spellbooks",
+          "authorName": "Iron431",
+          "logoUrl": "https://media.forgecdn.net/avatars/871/265/638288661913483053.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "RequiredDependency",
+          "slug": "irons-spells-n-spellbooks"
+        }
+      ],
+      "gameVersions": [
+        "Client",
+        "1.20.1",
+        "Forge",
+        "Server"
+      ],
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "id": "dependency-1587633",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/epic-fight-weapons-of-miracles-expansion-wom-plus/files/9670069",
+      "version": "WomPlus: 1.3.5",
+      "file": "womplus-20.14.1.3.5.jar",
+      "url": "https://www.curseforge.com/api/v1/mods/1587633/files/9670069/download",
+      "size": 9259923,
+      "sha512": null,
+      "declaredDependencies": [
+        {
+          "id": 1377795,
+          "name": "Combat Evolution",
+          "authorName": "ShelMarow",
+          "logoUrl": "https://media.forgecdn.net/avatars/1505/282/638977634682418918.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "OptionalDependency",
+          "slug": "combat-evolution"
+        },
+        {
+          "id": 405076,
+          "name": "Epic Fight",
+          "authorName": "maninthe_home",
+          "logoUrl": "https://media.forgecdn.net/avatars/2037/703/639246060366881564.webp",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "RequiredDependency",
+          "slug": "epic-fight-mod"
+        },
+        {
+          "id": 918614,
+          "name": "Weapons of Miracles - epic fight",
+          "authorName": "reascer",
+          "logoUrl": "https://media.forgecdn.net/avatars/884/152/638318074504658168.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "RequiredDependency",
+          "slug": "weapons-of-miracles-epicfight"
+        }
+      ],
+      "gameVersions": [
+        "Client",
+        "1.20.1",
+        "Forge",
+        "Server"
+      ],
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "id": "dependency-1289060",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/warriors-of-world-2-samurais/files/6819930",
+      "version": "warriors_of_world__samurais-1.0.2-forge-1.20.1.jar",
+      "file": "warriors_of_world__samurais-1.0.2-forge-1.20.1.jar",
+      "url": "https://www.curseforge.com/api/v1/mods/1289060/files/6819930/download",
+      "size": 15556545,
+      "sha512": null,
+      "declaredDependencies": [],
+      "gameVersions": [
+        "Client",
+        "1.20.1",
+        "Forge"
+      ],
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "id": "dependency-1307070",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/warriors-of-world-2-knights/files/7004921",
+      "version": "warriors_of_world__caballeros-1.0.2-forge-1.20.1.jar",
+      "file": "warriors_of_world__caballeros-1.0.2-forge-1.20.1.jar",
+      "url": "https://www.curseforge.com/api/v1/mods/1307070/files/7004921/download",
+      "size": 2495102,
+      "sha512": null,
+      "declaredDependencies": [
+        {
+          "id": 900642,
+          "name": "Epic Fight - Guandao Moveset",
+          "authorName": "namelesslk",
+          "logoUrl": "https://media.forgecdn.net/avatars/862/853/638271674802985984.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "RequiredDependency",
+          "slug": "epic-fight-guandao-moveset"
+        },
+        {
+          "id": 1151542,
+          "name": "EpicFight : Resurrection",
+          "authorName": "Corrupt_Dog",
+          "logoUrl": "https://media.forgecdn.net/avatars/1164/136/638733920756676228.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "RequiredDependency",
+          "slug": "epicfight-resurrection"
+        },
+        {
+          "id": 388172,
+          "name": "GeckoLib",
+          "authorName": "Gecko",
+          "logoUrl": "https://media.forgecdn.net/avatars/1081/393/638621132937140582.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "RequiredDependency",
+          "slug": "geckolib"
+        },
+        {
+          "id": 918614,
+          "name": "Weapons of Miracles - epic fight",
+          "authorName": "reascer",
+          "logoUrl": "https://media.forgecdn.net/avatars/884/152/638318074504658168.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "RequiredDependency",
+          "slug": "weapons-of-miracles-epicfight"
+        }
+      ],
+      "gameVersions": [
+        "Client",
+        "1.20.1",
+        "Forge"
+      ],
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "id": "dependency-523860",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/recruits/files/8339846",
+      "version": "recruits-1.20.1-1.15.2.jar",
+      "file": "recruits-1.20.1-1.15.2.jar",
+      "url": "https://www.curseforge.com/api/v1/mods/523860/files/8339846/download",
+      "size": 2811101,
+      "sha512": null,
+      "declaredDependencies": [
+        {
+          "id": 316582,
+          "name": "Corpse",
+          "authorName": "henkelmax",
+          "logoUrl": "https://media.forgecdn.net/avatars/194/489/636873305017840968.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "OptionalDependency",
+          "slug": "corpse"
+        },
+        {
+          "id": 925866,
+          "name": "Epic Knights: Addon",
+          "authorName": "magistu_",
+          "logoUrl": "https://media.forgecdn.net/avatars/892/693/638335183690820532.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "OptionalDependency",
+          "slug": "epic-knights-addon"
+        },
+        {
+          "id": 404828,
+          "name": "RpgZ",
+          "authorName": "Globox_Z",
+          "logoUrl": "https://media.forgecdn.net/avatars/296/536/637340907375896569.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "OptionalDependency",
+          "slug": "rpgz"
+        },
+        {
+          "id": 450659,
+          "name": "Small Ships",
+          "authorName": "talhanation",
+          "logoUrl": "https://media.forgecdn.net/avatars/2092/28/639267223718623163.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "OptionalDependency",
+          "slug": "small-ships"
+        },
+        {
+          "id": 567450,
+          "name": "Villager Workers 2",
+          "authorName": "talhanation",
+          "logoUrl": "https://media.forgecdn.net/avatars/1834/668/639157212334719947.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "OptionalDependency",
+          "slug": "workers"
+        },
+        {
+          "id": 354562,
+          "name": "ewewukek's Musket Mod",
+          "authorName": "ewewukek",
+          "logoUrl": "https://media.forgecdn.net/avatars/296/332/637340115631688453.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "OptionalDependency",
+          "slug": "ewewukeks-musket-mod"
+        },
+        {
+          "id": 1259343,
+          "name": "siegeweapons",
+          "authorName": "talhanation",
+          "logoUrl": "https://media.forgecdn.net/avatars/1260/110/638820485024222880.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2025-06-04T11:43:32.103Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 1,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "OptionalDependency",
+          "slug": "siegeweapons"
+        }
+      ],
+      "gameVersions": [
+        "Client",
+        "1.20.1",
+        "Forge",
+        "Server"
+      ],
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "id": "dependency-900642",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/epic-fight-guandao-moveset/files/7416260",
+      "version": "falchionmoveset-20.14.0.jar",
+      "file": "falchionmoveset-20.14.0.jar",
+      "url": "https://www.curseforge.com/api/v1/mods/900642/files/7416260/download",
+      "size": 127553,
+      "sha512": null,
+      "declaredDependencies": [
+        {
+          "id": 405076,
+          "name": "Epic Fight",
+          "authorName": "maninthe_home",
+          "logoUrl": "https://media.forgecdn.net/avatars/2037/703/639246060366881564.webp",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "RequiredDependency",
+          "slug": "epic-fight-mod"
+        }
+      ],
+      "gameVersions": [
+        "Client",
+        "1.20.1",
+        "Forge",
+        "Server"
+      ],
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "id": "born-chaos-compat",
+      "source": "https://www.curseforge.com/minecraft/texture-packs/compat-born-in-chaos-epic-fight-1-20-1/files/8635488",
+      "version": "Born_fight_v4.zip",
+      "file": "Born_fight.zip",
+      "url": "https://www.curseforge.com/api/v1/mods/1118984/files/8635488/download",
+      "size": 7935,
+      "sha512": null,
+      "declaredDependencies": [],
+      "gameVersions": [
+        "1.20.1"
+      ],
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "id": "mca-epicfight",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/mca-x-ef/files/9192471",
+      "version": "mcaefcompat-1.1.0.jar",
+      "file": "mcaefcompat-1.1.0.jar",
+      "url": "https://www.curseforge.com/api/v1/mods/1725918/files/9192471/download",
+      "size": 55098,
+      "sha512": null,
+      "declaredDependencies": [
+        {
+          "id": 405076,
+          "name": "Epic Fight",
+          "authorName": "maninthe_home",
+          "logoUrl": "https://media.forgecdn.net/avatars/2037/703/639246060366881564.webp",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "RequiredDependency",
+          "slug": "epic-fight-mod"
+        },
+        {
+          "id": 535291,
+          "name": "MCA Reborn [Fabric/Forge]",
+          "authorName": "jahx_senpoopie",
+          "logoUrl": "https://media.forgecdn.net/avatars/2014/179/639235975956016717.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "RequiredDependency",
+          "slug": "minecraft-comes-alive-reborn"
+        },
+        {
+          "id": 1464195,
+          "name": "Townstead",
+          "authorName": "AetherianArtificer",
+          "logoUrl": "https://media.forgecdn.net/avatars/2157/55/639288427931442122.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "OptionalDependency",
+          "slug": "townstead"
+        }
+      ],
+      "gameVersions": [
+        "Client",
+        "1.20.1",
+        "Forge",
+        "Server"
+      ],
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "id": "dependency-535291",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/minecraft-comes-alive-reborn/files/9616432",
+      "version": "[Universal 1.20.1] MCA Reborn - 7.7.1-beta.6",
+      "file": "minecraft-comes-alive-7.7.1-beta.6-1.20.1-universal.jar",
+      "url": "https://www.curseforge.com/api/v1/mods/535291/files/9616432/download",
+      "size": 13386200,
+      "sha512": null,
+      "declaredDependencies": [
+        {
+          "id": 306612,
+          "name": "Fabric API",
+          "authorName": "modmuss50",
+          "logoUrl": "https://media.forgecdn.net/avatars/185/822/636829723898798601.png",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "OptionalDependency",
+          "slug": "fabric-api"
+        }
+      ],
+      "gameVersions": [
+        "Client",
+        "Fabric",
+        "1.20.1",
+        "Forge",
+        "Server"
+      ],
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "id": "sanji-fork",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/epic-sanji-fork/files/8841105",
+      "version": "V1.0.2",
+      "file": "epic_sanji_fork-20.14.16-beta17.jar",
+      "url": "https://www.curseforge.com/api/v1/mods/1653955/files/8841105/download",
+      "size": 898460,
+      "sha512": null,
+      "declaredDependencies": [],
+      "gameVersions": [
+        "Client",
+        "1.20.1",
+        "Forge",
+        "Server"
+      ],
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "id": "huge-structure-blocks",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/huge-structure-blocks/files/8465155",
+      "version": "Huge Structure Blocks 1.1.10 for 1.20.1",
+      "file": "huge-structure-blocks-forge-1.1.10.jar",
+      "url": "https://www.curseforge.com/api/v1/mods/474114/files/8465155/download",
+      "size": 102150,
+      "sha512": null,
+      "declaredDependencies": [],
+      "gameVersions": [
+        "Client",
+        "1.20.1",
+        "Forge",
+        "Server"
+      ],
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "id": "indestructible",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/epic-fight-indestructible/files/6915161",
+      "version": "indestructible-20.12.0.jar",
+      "file": "indestructible-20.12.0.jar",
+      "url": "https://www.curseforge.com/api/v1/mods/915201/files/6915161/download",
+      "size": 264947,
+      "sha512": null,
+      "declaredDependencies": [
+        {
+          "id": 405076,
+          "name": "Epic Fight",
+          "authorName": "maninthe_home",
+          "logoUrl": "https://media.forgecdn.net/avatars/2037/703/639246060366881564.webp",
+          "categoryClass": {
+            "id": 6,
+            "dateModified": "2026-05-03T12:03:33.26Z",
+            "gameId": 432,
+            "iconUrl": "https://media.forgecdn.net/avatars/52/101/636111139584399357.png",
+            "name": "Mods",
+            "slug": "mc-mods",
+            "url": "https://www.curseforge.com/minecraft/mc-mods",
+            "classId": null,
+            "displayIndex": 5,
+            "isClass": true,
+            "parentCategoryId": null
+          },
+          "type": "RequiredDependency",
+          "slug": "epic-fight-mod"
+        }
+      ],
+      "gameVersions": [
+        "Client",
+        "1.20.1",
+        "Forge",
+        "Server"
+      ],
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "id": "infernal-fix",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/epic-fight-infernal-gainer-compatibility-fix/files/9030739",
+      "version": "InfernalGainer-EF20.14.17-1.0.6-Paxon03.jar",
+      "file": "InfernalGainer-EF20.14.17-1.0.6-Paxon03.jar",
+      "url": "https://edge.forgecdn.net/files/9030/739/InfernalGainer-EF20.14.17-1.0.6-Paxon03.jar",
+      "size": 240791,
+      "sha512": null,
+      "gameVersions": [
+        "Client",
+        "1.20.1",
+        "Forge",
+        "Server"
+      ],
+      "loaders": [
+        "forge"
+      ],
+      "declaredDependencies": []
+    },
+    {
+      "id": "sanji-fix",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/epic-sanji-compatibility-fix-unofficial/files/9009252",
+      "version": "EpicSanji-Compatibility-Fix-1.0.0.jar",
+      "file": "EpicSanji-Compatibility-Fix-1.0.0.jar",
+      "url": "https://edge.forgecdn.net/files/9009/252/EpicSanji-Compatibility-Fix-1.0.0.jar",
+      "size": 189498,
+      "sha512": null,
+      "gameVersions": [
+        "Client",
+        "1.20.1",
+        "Forge",
+        "Server"
+      ],
+      "loaders": [
+        "forge"
+      ],
+      "declaredDependencies": []
+    },
+    {
+      "id": "wow2-fix",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/warriors-of-world-2-compatibility-fix-unofficial/files/9001903",
+      "version": "WOW2-Compatibility-Fix-1.0.0-beta.1.jar",
+      "file": "WOW2-Compatibility-Fix-1.0.0-beta.1.jar",
+      "url": "https://edge.forgecdn.net/files/9001/903/WOW2-Compatibility-Fix-1.0.0-beta.1.jar",
+      "size": 5455,
+      "sha512": null,
+      "gameVersions": [
+        "Client",
+        "1.20.1",
+        "Forge",
+        "Server"
+      ],
+      "loaders": [
+        "forge"
+      ],
+      "declaredDependencies": []
+    },
+    {
+      "id": "mca-7-6-candidate",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/minecraft-comes-alive-mca/files/8547749",
+      "version": "[Universal 1.20.1] MCA Reborn - 7.6.28-beta.10",
+      "file": "minecraft-comes-alive-7.6.28-beta.10+1.20.1-universal.jar",
+      "url": "https://www.curseforge.com/api/v1/mods/535291/files/8547749/download",
+      "size": 13898632,
+      "sha512": null,
+      "declaredDependencies": [],
+      "loaders": [
+        "forge"
+      ],
+      "gameVersions": [
+        "Client",
+        "Fabric",
+        "1.20.1",
+        "Forge",
+        "Server",
+        "Quilt"
+      ]
+    },
+    {
+      "id": "caelus",
+      "file": "caelus-forge-3.2.0+1.20.1.jar",
+      "source": "https://modrinth.com/mod/caelus/version/mRry0DgY",
+      "version": "3.2.0+1.20.1",
+      "url": "https://cdn.modrinth.com/data/40FYwb4z/versions/mRry0DgY/caelus-forge-3.2.0%2B1.20.1.jar",
+      "size": 40125,
+      "sha512": "906baad404c33288d8daf8937bc6a85d3bcc03db67a4a68395b8f01eea57f773420ff97919aadb08a7618b62b0c6c3db72270f9c3af836b822385464f509cf78",
+      "declaredDependencies": [],
+      "gameVersions": [
+        "1.20",
+        "1.20.1"
+      ],
+      "loaders": [
+        "forge",
+        "neoforge"
+      ]
+    },
+    {
+      "id": "wow2-fix",
+      "file": "WOW2-Compatibility-Fix-1.0.0-beta.4-resourcefix.jar",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/warriors-of-world-2-compatibility-fix-unofficial/files/9207282",
+      "version": "WOW2-Compatibility-Fix-1.0.0-beta.4-resourcefix.jar",
+      "url": "https://edge.forgecdn.net/files/9207/282/WOW2-Compatibility-Fix-1.0.0-beta.4-resourcefix.jar",
+      "size": 7355,
+      "sha512": null,
+      "declaredDependencies": [],
+      "gameVersions": [
+        "Client",
+        "1.20.1",
+        "Forge",
+        "Server"
+      ],
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "id": "avalon-studio-pinned",
+      "file": "epic_fight_avalon-20.12.6.4.jar",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/epic-fight-avalon/files/7619938",
+      "version": "epic_fight_avalon-20.12.6.4.jar",
+      "url": "https://edge.forgecdn.net/files/7619/938/epic_fight_avalon-20.12.6.4.jar",
+      "size": 645196,
+      "sha512": null,
+      "declaredDependencies": [],
+      "gameVersions": [
+        "Client",
+        "1.20.1",
+        "Forge",
+        "Server"
+      ],
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "id": "excap",
+      "file": "ExCap-20.14.8.2.jar",
+      "version": "20.14.8.2",
+      "source": "https://www.curseforge.com/minecraft/mc-mods/ex-cap/files/7538099",
+      "url": "https://www.curseforge.com/api/v1/mods/1074178/files/7538099/download",
+      "size": 212761,
+      "sha512": null,
+      "gameVersions": [
+        "1.20.1"
+      ],
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "id": "architectury",
+      "file": "architectury-9.2.14-forge.jar",
+      "version": "9.2.14+forge",
+      "source": "https://modrinth.com/mod/architectury-api/version/1MKTLiiG",
+      "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/1MKTLiiG/architectury-9.2.14-forge.jar",
+      "size": 580602,
+      "sha512": "cf67f2050cafa00f0bee42e6d7bef77fdb808ac4f71742f7b4d6d5c1e6ffb49561a5a252f332d2b78a9767bdb5faa284611790dba303fbdc736ae36d794f61c7",
+      "declaredDependencies": [],
+      "gameVersions": [
+        "1.20",
+        "1.20.1"
+      ],
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "id": "fancymenu",
+      "file": "fancymenu_forge_3.11.0_MC_1.20.1.jar",
+      "version": "3.11.0-1.20.1-forge",
+      "source": "https://modrinth.com/mod/Wq5SjeWM/version/4VcHUFQp",
+      "url": "https://cdn.modrinth.com/data/Wq5SjeWM/versions/4VcHUFQp/fancymenu_forge_3.11.0_MC_1.20.1.jar",
+      "size": 38125824,
+      "sha512": "6e05b304858cdf80e2eee2b5f27c88d50f1f77c4b075191f388dc80355607da1ad272974f5b1a334b80559bbd6d63d4926ebc4c3b6f7ebbcb3fb0a1b3fbc333b",
+      "declaredDependencies": [
+        {
+          "version_id": null,
+          "project_id": "CVT4pFB2",
+          "file_name": null,
+          "dependency_type": "required"
+        },
+        {
+          "version_id": null,
+          "project_id": "J81TRJWm",
+          "file_name": null,
+          "dependency_type": "required"
+        }
+      ],
+      "gameVersions": [
+        "1.20.1"
+      ],
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "id": "melody",
+      "file": "melody_forge_1.0.3_MC_1.20.1-1.20.4.jar",
+      "version": "1.0.3-1.20.1-1.20.4-forge",
+      "source": "https://modrinth.com/mod/CVT4pFB2/version/lJlW5r8R",
+      "url": "https://cdn.modrinth.com/data/CVT4pFB2/versions/lJlW5r8R/melody_forge_1.0.3_MC_1.20.1-1.20.4.jar",
+      "size": 37178,
+      "sha512": "43c60d0cb98b1642d663e3cea68d50c01e9be82361851bf40c5c869e6593499aaf4b410d891d07a083f3c4b2df7fc06b2f8fbaa3c661a5061d46e250c017d30f",
+      "declaredDependencies": [],
+      "gameVersions": [
+        "1.20.1",
+        "1.20.2",
+        "1.20.3",
+        "1.20.4"
+      ],
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "id": "konkrete",
+      "file": "konkrete_forge_1.8.0_MC_1.20-1.20.1.jar",
+      "version": "1.8.0-1.20-1.20.1-forge",
+      "source": "https://modrinth.com/mod/J81TRJWm/version/skYziQQL",
+      "url": "https://cdn.modrinth.com/data/J81TRJWm/versions/skYziQQL/konkrete_forge_1.8.0_MC_1.20-1.20.1.jar",
+      "size": 625185,
+      "sha512": "df79a0c64da14ca2b27dc04a72d85ce5c8e7c498e7b72da4d7bfddd592bb4bac165e70afe33fac97446e4996fffd8003350df07ede2a77233dddec77b8ff0ee7",
+      "declaredDependencies": [],
+      "gameVersions": [
+        "1.20",
+        "1.20.1"
+      ],
+      "loaders": [
+        "forge"
+      ]
+    },
+    {
+      "id": "drippy-loading-screen",
+      "file": "drippyloadingscreen_forge_3.1.5_MC_1.20.1.jar",
+      "version": "3.1.5-1.20.1-forge",
+      "source": "https://modrinth.com/mod/drippy-loading-screen/version/Nof419YS",
+      "url": "https://cdn.modrinth.com/data/v3CYg2V9/versions/Nof419YS/drippyloadingscreen_forge_3.1.5_MC_1.20.1.jar",
+      "size": 281881,
+      "sha512": "82af17d140f9ca4d3b827e764b26456d7665e7f997c0cd15b61ab6d165d1bc51425eb9f9759b1aeb6b8c5337ce0355958c7beb9b4bf3c207337000183666dd11",
+      "declaredDependencies": [
+        {
+          "version_id": null,
+          "project_id": "Wq5SjeWM",
+          "file_name": null,
+          "dependency_type": "required"
+        },
+        {
+          "version_id": null,
+          "project_id": "CVT4pFB2",
+          "file_name": null,
+          "dependency_type": "required"
+        },
+        {
+          "version_id": null,
+          "project_id": "J81TRJWm",
+          "file_name": null,
+          "dependency_type": "required"
+        }
+      ],
+      "gameVersions": [
+        "1.20.1"
+      ],
+      "loaders": [
+        "forge"
+      ]
+    }
+  ]
+}
