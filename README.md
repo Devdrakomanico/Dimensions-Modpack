@@ -6,7 +6,7 @@
 
 ![Minecraft: Java 1.20.1](https://img.shields.io/badge/Minecraft-Java%201.20.1-69479b?style=flat-square) ![Forge: 47.4.28](https://img.shields.io/badge/Forge-47.4.28-69479b?style=flat-square) ![Java: 17](https://img.shields.io/badge/Java-17-69479b?style=flat-square) ![Estado: Alpha · Beta Lab](https://img.shields.io/badge/Estado-Alpha%20%C2%B7%20Beta%20Lab-69479b?style=flat-square)
 
-[Portfólio Drakomanico](https://github.com/Devdrakomanico) · [YouTube](https://www.youtube.com/@drakomanico)
+[Portfólio Drakomanico](https://github.com/Devdrakomanico) · [YouTube](https://www.youtube.com/@drakomanico) · [Instagram](https://www.instagram.com/drakomanico/)
 
 </div>
 
